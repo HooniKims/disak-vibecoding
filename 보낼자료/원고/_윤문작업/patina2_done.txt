@@ -1,0 +1,8 @@
+q_교안3 exit 0
+q_카톡_본문 exit 1
+q_교안1 exit 1
+q_안내서A exit 1
+q_영상_자막 exit 1
+q_안내서B exit 1
+q_안내서C exit 1
+q_교안2 exit 1

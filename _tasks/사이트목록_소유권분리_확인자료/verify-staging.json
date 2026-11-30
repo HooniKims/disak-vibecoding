@@ -1,0 +1,67 @@
+{
+ "base": "http://192.168.x.x:18090",
+ "at": "2026-11-16T10:27:22.533Z",
+ "checks": {
+  "admin_login_with_user_password": {
+   "pass": true,
+   "status": 200
+  },
+  "cookie_flags": true,
+  "admin_list": {
+   "pass": true,
+   "total": 6,
+   "byOwner": {
+    "legacy": 6
+   }
+  },
+  "home_has_no_site_names": {
+   "pass": true,
+   "checked": 6
+  },
+  "admin_page_has_no_site_names": true,
+  "all_sites_public_200": {
+   "pass": true,
+   "statuses": [
+    200
+   ]
+  },
+  "no_admin_without_session": true,
+  "wrong_password_401": true,
+  "upload_code_is_not_admin_password": true,
+  "new_site_gets_key": true,
+  "reupload_without_key_409": true,
+  "reupload_with_key_200": true,
+  "served_new_content": true,
+  "my_sites_only_own": true,
+  "code_check_new_and_mine": true,
+  "legacy_site_blocked_for_code": {
+   "pass": true,
+   "slug": "ui폴더시험"
+  },
+  "legacy_site_upload_409": true,
+  "admin_issue_key": true,
+  "old_key_dead_after_issue": true,
+  "new_key_works": true,
+  "csrf_required": true,
+  "build_202_with_key": true,
+  "build_status_needs_key": true,
+  "real_build_done": {
+   "pass": true,
+   "seconds": 23,
+   "status": "done"
+  },
+  "built_route_200": true,
+  "change_password_204": true,
+  "all_sessions_ended": true,
+  "old_password_rejected": true,
+  "restore_user_password": true,
+  "user_password_works_again": true,
+  "cleanup_zz키시험dbty": true,
+  "cleanup_zz빌드키dbty": true,
+  "logout_204": true
+ },
+ "cleanup": [
+  "zz빌드키dbty"
+ ],
+ "allPass": true
+}

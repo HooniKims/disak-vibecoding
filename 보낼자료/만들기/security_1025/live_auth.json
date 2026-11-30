@@ -1,0 +1,15 @@
+{
+  "disable_signup": false,
+  "external_email_enabled": true,
+  "mailer_autoconfirm": false,
+  "site_url": "https://hy.alluser.kr",
+  "uri_allow_list": "https://hy.alluser.kr/**,https://hy-ai.vercel.app/**,http://localhost:4310/**",
+  "password_min_length": 6,
+  "security_captcha_enabled": false,
+  "rate_limit_email_sent": 2,
+  "rate_limit_verify": 30,
+  "rate_limit_token_refresh": 600,
+  "jwt_exp": 3600,
+  "mfa_totp_enroll_enabled": true,
+  "external_anonymous_users_enabled": true
+}

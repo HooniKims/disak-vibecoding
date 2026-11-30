@@ -1,0 +1,47 @@
+{
+  "urls": {
+    "gaon": "https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress",
+    "nara": "https://example.org/1107k-nara",
+    "maru": "https://example.net/1107k-maru"
+  },
+  "same": {
+    "rows": [
+      {
+        "text": "가온https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress ↗",
+        "href": "https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress?v=1794031765009"
+      },
+      {
+        "text": "나 · 나래https://example.org/1107k-nara ↗",
+        "href": "https://example.org/1107k-nara?v=1794031765009"
+      },
+      {
+        "text": "다온아직 올리지 않았어요."
+      },
+      {
+        "text": "라온아직 올리지 않았어요."
+      }
+    ]
+  },
+  "afterOther": {
+    "rows": [
+      {
+        "text": "나 · 가온https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress ↗",
+        "href": "https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress?v=1794031765871"
+      },
+      {
+        "text": "나래https://example.org/1107k-nara ↗",
+        "href": "https://example.org/1107k-nara?v=1794031765871"
+      },
+      {
+        "text": "다온아직 올리지 않았어요."
+      },
+      {
+        "text": "라온아직 올리지 않았어요."
+      }
+    ],
+    "links": [
+      "https://example.com/1107k-longaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddresslongaddress?v=1794031765871",
+      "https://example.org/1107k-nara?v=1794031765871"
+    ]
+  }
+}

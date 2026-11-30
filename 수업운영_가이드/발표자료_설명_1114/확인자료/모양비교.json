@@ -1,0 +1,12 @@
+[
+  {
+    "name": "밤하늘",
+    "same": true,
+    "urlColor": "rgb(143, 211, 255)"
+  },
+  {
+    "name": "회로",
+    "same": true,
+    "urlColor": "rgb(143, 223, 255)"
+  }
+]

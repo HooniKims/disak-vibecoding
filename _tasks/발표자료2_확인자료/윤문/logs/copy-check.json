@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "13_strings": true,
+    "exact_preservation": true,
+    "numbers": true,
+    "pdf": true,
+    "no_long_dashes": true,
+    "haeyo_sentences": true,
+    "one_summary": true
+  },
+  "all_pass": true,
+  "characters_including_whitespace": 199,
+  "characters_without_whitespace": 145,
+  "line_lengths": [
+    7,
+    5,
+    6,
+    11,
+    9,
+    5,
+    5,
+    23,
+    11,
+    29,
+    21,
+    23,
+    31
+  ],
+  "sha256": "b082a3093574f12de2eca9d6f840cf740650f16a7e735667ae0b3ba382e2382f"
+}

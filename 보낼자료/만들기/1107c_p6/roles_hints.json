@@ -1,0 +1,120 @@
+{
+  "roles": {
+    "text": "역할은 이렇게 나눠요기획: 우리 팀이 풀 불편을 함께 고르도록 이야기를 이끌어요. 1·2단계 팀 기록을 챙겨요.디자인: 화면에 무엇을 어디에 둘지 의견을 모아요. 3단계 팀 기록을 챙겨요.개발: AI에게 부탁하고 나온 화면을 확인해요. 4단계 팀 기록을 챙겨요.발표: 우리 앱과 고른 이유를 소개해요. 6단계 팀 기록을 챙겨요.",
+    "emphasis": [
+      {
+        "text": "디자인: 화면에 무엇을 어디에 둘지 의견을 모아요. 3단계 팀 기록을 챙겨요.",
+        "font": "700"
+      }
+    ],
+    "forbidden": false
+  },
+  "checks": [
+    {
+      "step": 1,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 984.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 984.9453125,
+        "right": 289.0390625,
+        "bottom": 1331.4453125,
+        "left": 54.0390625
+      }
+    },
+    {
+      "step": 2,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "sharedDisabled": true,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 984.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 984.9453125,
+        "right": 289.0390625,
+        "bottom": 1331.4453125,
+        "left": 54.0390625
+      }
+    },
+    {
+      "step": 3,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "sharedDisabled": false,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 984.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 984.9453125,
+        "right": 289.0390625,
+        "bottom": 1331.4453125,
+        "left": 54.0390625
+      }
+    },
+    {
+      "step": 4,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "sharedDisabled": true,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 984.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 984.9453125,
+        "right": 289.0390625,
+        "bottom": 1331.4453125,
+        "left": 54.0390625
+      }
+    },
+    {
+      "step": 5,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "sharedDisabled": false,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 984.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 984.9453125,
+        "right": 289.0390625,
+        "bottom": 1331.4453125,
+        "left": 54.0390625
+      }
+    },
+    {
+      "step": 6,
+      "allHints": true,
+      "count": 3,
+      "overflow": false,
+      "sharedDisabled": true,
+      "guideBounds": {
+        "x": 54.0390625,
+        "y": 532.9453125,
+        "width": 235,
+        "height": 346.5,
+        "top": 532.9453125,
+        "right": 289.0390625,
+        "bottom": 879.4453125,
+        "left": 54.0390625
+      }
+    }
+  ],
+  "locked": {
+    "disabled": true,
+    "button": "true",
+    "text": "🔒 팀 약속 저장기획 담당 친구가 써요"
+  }
+}

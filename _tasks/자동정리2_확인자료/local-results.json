@@ -1,0 +1,35 @@
+[
+  {
+    "url": "http://127.0.0.1:8097/fix2-a/",
+    "text": "안녕\n\n본문이 그대로 보여요.",
+    "jsReady": "yes"
+  },
+  {
+    "key": "b",
+    "upload": "페이지를 올렸어요!\nhttps://alluser.kr/fix2-b/\n주소 복사하기\n올린 파일 내려받기(zip)\n\n파일 2개를 올렸어요.\n\n자동으로 정리한 내용\nHTML 파일이 없어서 AI가 첫 화면(index.html)을 만들었어요. 열어서 꼭 확인해요.\n\n고치고 싶으면 같은 주소로 다시 올려요. 새 파일로 바뀌어요.",
+    "url": "http://127.0.0.1:8097/fix2-b/",
+    "text": "준비물 안내\n\n로컬 가짜 AI 응답으로 업로드 경로를 확인해요.\n\n# 준비물 안내\n\n필통과 공책을 챙겨요.",
+    "imageOK": true
+  },
+  {
+    "key": "jsx",
+    "upload": "페이지를 올렸어요!\nhttps://alluser.kr/fix2-jsx/\n주소 복사하기\n올린 파일 내려받기(zip)\n\n파일 2개를 올렸어요.\n\n자동으로 정리한 내용\nHTML 파일이 없어서 AI가 첫 화면(index.html)을 만들었어요. 열어서 꼭 확인해요.\n\n고치고 싶으면 같은 주소로 다시 올려요. 새 파일로 바뀌어요.",
+    "url": "http://127.0.0.1:8097/fix2-jsx/",
+    "text": "우리 반 준비물\n\n로컬 가짜 AI 응답으로 업로드 경로를 확인해요.\n\nexport default function App(){ return <h1>우리 반 준비물</h1> }",
+    "imageOK": true
+  },
+  {
+    "key": "python",
+    "upload": "페이지를 올렸어요!\nhttps://alluser.kr/fix2-python/\n주소 복사하기\n올린 파일 내려받기(zip)\n\n파일 2개를 올렸어요.\n\n자동으로 정리한 내용\nHTML 파일이 없어서 AI가 첫 화면(index.html)을 만들었어요. 열어서 꼭 확인해요.\n\n고치고 싶으면 같은 주소로 다시 올려요. 새 파일로 바뀌어요.",
+    "url": "http://127.0.0.1:8097/fix2-python/",
+    "text": "오늘의 준비물\n\n로컬 가짜 AI 응답으로 업로드 경로를 확인해요.\n\nprint(\"오늘의 준비물\")",
+    "imageOK": true
+  },
+  {
+    "key": "image",
+    "upload": "페이지를 올렸어요!\nhttps://alluser.kr/fix2-image/\n주소 복사하기\n올린 파일 내려받기(zip)\n\n파일 2개를 올렸어요.\n\n자동으로 정리한 내용\n그림을 볼 수 있는 첫 화면(index.html)을 만들었어요.\n\n고치고 싶으면 같은 주소로 다시 올려요. 새 파일로 바뀌어요.",
+    "url": "http://127.0.0.1:8097/fix2-image/",
+    "text": "",
+    "imageOK": true
+  }
+]

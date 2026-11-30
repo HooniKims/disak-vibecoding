@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "/Users/hoonikim/.codex/skills/humanize-korean/scripts/verify_gates.py",
+    "--before",
+    "_workspace/2026-11-14-003-809b/01_input.txt",
+    "--after",
+    "_workspace/2026-11-14-003-809b/final.md",
+    "--genre",
+    "essay",
+    "--json"
+  ],
+  "exit_code": 0,
+  "stderr": ""
+}

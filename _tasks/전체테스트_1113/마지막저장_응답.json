@@ -1,0 +1,158 @@
+[
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405406.639844
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405406.664375
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405406.696553
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405406.697066
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405407.923188
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405407.967391
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405407.990753
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405407.998641
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405408.021487
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405408.044055
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405408.069777
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405408.072232
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405408.225881
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405408.246794
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405408.270113
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405408.273993
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405408.29519
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405408.338198
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405408.362093
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405408.367196
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication",
+    "time": 405408.941107
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students",
+    "time": 405408.997435
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace",
+    "time": 405409.02301
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405409.025132
+  },
+  {
+    "kind": "response",
+    "status": 201,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405409.046257
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries",
+    "time": 405409.197107
+  }
+]

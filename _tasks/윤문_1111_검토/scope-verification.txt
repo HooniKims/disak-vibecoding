@@ -1,0 +1,4 @@
+9개 대상 파일을 작업 시작 스냅샷과 대조: 기록된 화면 문구 치환만 변경.
+ai-help-copy.ts: waiting, intro, unsureHelp, exampleHelp, askLabel만 변경.
+student-sites.ts: validateSiteFiles 바깥은 동일.
+ResumeKit.tsx: 동일(참조하는 resumeCopy만 수정).

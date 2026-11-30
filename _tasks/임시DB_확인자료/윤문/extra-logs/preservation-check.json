@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "only_three_proposals": true,
+    "source_files_unchanged": true,
+    "previous_final_copy_unchanged": true,
+    "numeric_tokens_preserved": true,
+    "function_example_lines_preserved": true,
+    "final_matches_draft": true
+  },
+  "all_pass": true
+}

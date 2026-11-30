@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>선생님 전체 사이트 관리</title>
+<link rel="stylesheet" href="/upload/style.css">
+<script src="/admin/app.js" defer></script>
+</head>
+<body>
+<main>
+<header class="page-head">
+<a href="/" class="back-link">← 안내 화면으로</a> · <a href="/upload" class="back-link">학생 올리기 화면</a>
+<h1>선생님 전체 사이트 관리</h1>
+<p class="lead">학생들이 올린 전체 웹페이지를 확인하고, 수정 키 발급·재설정과 사이트 삭제를 관리해요.</p>
+</header>
+
+<section id="admin-login-box" class="step">
+<h2>관리자 로그인</h2>
+<p class="hint">학생 공통 업로드 코드와 다른 선생님 전용 관리자 비밀번호를 입력해요.</p>
+<form id="admin-login-form" class="row" novalidate>
+<label>관리자 비밀번호<input id="admin-password" type="password" autocomplete="current-password" placeholder="관리자 비밀번호 입력"></label>
+<button id="admin-login-submit" type="submit" class="btn-primary">로그인</button>
+</form>
+<p id="admin-login-status" role="status" aria-live="polite"></p>
+<p class="hint scope-note">비밀번호를 잊어버렸다면 NAS 관리자가 서버에서 재설정해요. (학생 업로드 코드나 웹 화면에서는 초기화할 수 없어요)</p>
+</section>
+
+<div id="admin-main-box" hidden>
+<section class="step">
+<div class="admin-toolbar">
+<div class="admin-summary">
+<span id="admin-site-count" class="badge">전체 0개</span>
+<span id="admin-session-info" class="hint"></span>
+</div>
+<div class="picks">
+<button type="button" id="admin-refresh" class="ghost">목록 새로고침</button>
+<button type="button" id="admin-pw-toggle" class="ghost">비밀번호 변경</button>
+<button type="button" id="admin-logout" class="ghost">로그아웃</button>
+</div>
+</div>
+<p id="admin-status" role="status" aria-live="polite"></p>
+
+<div id="admin-issued-box" class="key-callout" hidden aria-live="polite">
+<h3>새 수정 키를 발급했어요 (지금 한 번만 보여 줘요)</h3>
+<p class="hint"><b id="admin-issued-slug"></b> 주소의 새 수정 키예요. 이전에 쓰던 수정 키는 즉시 무효가 되었어요. 학생에게 아래 키를 복사해 전달해 주세요.</p>
+<div class="key-row">
+<code id="admin-issued-key" class="key-code"></code>
+<button type="button" id="admin-copy-key">수정 키 복사</button>
+<button type="button" id="admin-close-key" class="ghost">닫기</button>
+</div>
+</div>
+
+<div id="admin-pw-box" class="sub-panel" hidden>
+<h3>관리자 비밀번호 변경</h3>
+<p class="hint scope-note">바꾼 비밀번호는 NAS 서버에 암호화된 형태(해시)로만 저장돼요. 새 비밀번호는 선생님이 직접 기억하거나 안전한 곳에 적어 두세요. 비밀번호를 바꾸면 모든 세션이 로그아웃돼요.</p>
+<form id="admin-pw-form" novalidate>
+<div class="row">
+<label>현재 비밀번호<input id="admin-pw-current" type="password" autocomplete="current-password" placeholder="현재 비밀번호"></label>
+<label>새 비밀번호 (10글자 이상)<input id="admin-pw-next" type="password" autocomplete="new-password" placeholder="새 비밀번호 (10자 이상)"></label>
+</div>
+<div class="picks">
+<button type="submit" id="admin-pw-submit">비밀번호 바꾸기</button>
+<button type="button" id="admin-pw-cancel" class="ghost">취소</button>
+</div>
+</form>
+<p id="admin-pw-status" role="status" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="step">
+<h2>전체 사이트 목록</h2>
+<div class="row admin-filter-row">
+<label>주소 찾기<input id="admin-search" type="search" autocomplete="off" placeholder="주소 이름 검색"></label>
+<label>소유 방식<select id="admin-filter">
+<option value="all">전체 보기</option>
+<option value="key">수정 키 보호 (key)</option>
+<option value="legacy">기존 코드 주소 (legacy · 키 미발급)</option>
+<option value="account">수업 계정 (account)</option>
+</select></label>
+</div>
+<p id="admin-empty" class="hint" hidden>표시할 사이트가 없어요.</p>
+<ul id="admin-sites-list" class="site-card-list"></ul>
+</section>
+</div>
+<noscript>자바스크립트를 켜고 다시 열어요.</noscript>
+</main>
+</body>
+</html>

@@ -1,0 +1,277 @@
+{
+  "mode": "local deterministic analysis only; CLI rewrite not run; no CLI verification",
+  "before": {
+    "whole": {
+      "file": "",
+      "lang": "ko",
+      "paragraphCount": 1,
+      "hotCount": 0,
+      "score": 0,
+      "signalScore": 0,
+      "flooredScore": 0,
+      "gate": 30,
+      "overGate": false,
+      "skipped": false,
+      "analysisSkipped": true,
+      "skipReason": "paragraphs<=2",
+      "proseLength": 72,
+      "markupLeakage": {
+        "leaked": false,
+        "hits": 0
+      },
+      "discourseTells": {
+        "hot": false,
+        "fakeCandor": false,
+        "thematicBreaks": false
+      },
+      "patternHits": 0
+    },
+    "items": [
+      {
+        "id": 1,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 19,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 2,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 16,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 3,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 26,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 4,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 8,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      }
+    ]
+  },
+  "after": {
+    "whole": {
+      "file": "",
+      "lang": "ko",
+      "paragraphCount": 1,
+      "hotCount": 1,
+      "score": 100,
+      "signalScore": 14.052991481291988,
+      "flooredScore": 100,
+      "gate": 30,
+      "overGate": true,
+      "skipped": false,
+      "analysisSkipped": true,
+      "skipReason": "paragraphs<=2",
+      "proseLength": 79,
+      "markupLeakage": {
+        "leaked": false,
+        "hits": 0
+      },
+      "discourseTells": {
+        "hot": false,
+        "fakeCandor": false,
+        "thematicBreaks": false
+      },
+      "patternHits": 0
+    },
+    "items": [
+      {
+        "id": 1,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 19,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 2,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 17,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 3,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 32,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      },
+      {
+        "id": 4,
+        "file": "",
+        "lang": "ko",
+        "paragraphCount": 1,
+        "hotCount": 0,
+        "score": 0,
+        "signalScore": 0,
+        "flooredScore": 0,
+        "gate": 30,
+        "overGate": false,
+        "skipped": false,
+        "analysisSkipped": true,
+        "skipReason": "paragraphs<=2",
+        "proseLength": 8,
+        "markupLeakage": {
+          "leaked": false,
+          "hits": 0
+        },
+        "discourseTells": {
+          "hot": false,
+          "fakeCandor": false,
+          "thematicBreaks": false
+        },
+        "patternHits": 0,
+        "matchedTerms": []
+      }
+    ]
+  }
+}

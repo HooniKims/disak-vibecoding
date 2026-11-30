@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "fix2-b",
+    "files": [
+      "readme.md"
+    ],
+    "assets": []
+  },
+  {
+    "slug": "fix2-jsx",
+    "files": [
+      "App.jsx"
+    ],
+    "assets": []
+  },
+  {
+    "slug": "fix2-python",
+    "files": [
+      "main.py"
+    ],
+    "assets": []
+  }
+]

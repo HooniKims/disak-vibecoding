@@ -1,0 +1,104 @@
+[p1 "해피 패밀리 AI 챌린지 · 함께 만드는 교실" | space "전체테스트 1113"(48): 2 managed, 0 untracked — p1* "해피 패밀리 AI 챌린지 · 함께 만드는 교실", p2 "내 웹페이지 올리기"]
+root
+  container
+    anchor [ref=295, loc=href:/classroom?week=2, url=https://hy.alluser.kr/classroom?week=2]
+      text "행복한 AI 만들기"
+      text "우리의 선택이, 작품으로."
+    container
+      button [ref=296]
+        text "선생님 화면으로 돌아가기"
+      button [ref=297]
+        text "내 웹페이지 올리기"
+      button [ref=298]
+        text "도우미"
+        text "켜기"
+      anchor [ref=299, loc=href:/preview/motion?live, url=https://hy.alluser.kr/preview/motion?live]
+        text "선생님 프로젝터 화면 ↗"
+  container
+    button [ref=300]
+      text "게임·함께 만들기"
+    button [ref=301]
+      text "우리 팀 공간"
+    button [ref=302]
+      text "우리 반 모아 보기"
+    button [ref=303]
+      text "우리 앱 전시"
+    button [ref=304]
+      text "나의 기록장"
+    button [ref=305]
+      text "이야기 질문"
+  container
+    text "수업 주차"
+    combobox "수업 주차" [ref=306, loc=css:select[aria-label="수업 주차"]]
+      text "2주차"
+  container
+    status
+      text "선생님 화면을 봐요"
+      text "·"
+      text "선생님이 넘겨요"
+    heading
+      text "이야기에서 답을 찾아요"
+    container
+      text "지금 듣는 장"
+      combobox [ref=393]
+        text "1장"
+    container
+      container
+        text "1"
+        text "장 · 그림을 다시 보며"
+      heading
+        text "AI는 무엇을 가져다 쓸까?"
+      paragraph
+        text "하나를 고르고, 왜 골랐는지 한 줄 쓴 뒤 '내 답 저장하기'를 눌러요."
+      button [ref=394]
+        text "눌러요"
+        text "자료와 숫자"
+        text "✓"
+      button [ref=395]
+        text "아무것도 안 써요"
+      container
+        text "내가 고른 이유"
+        textbox [ref=396, loc=css:input[placeholder="예: 자료가 늦게 와서요"]]
+          text "점검1113 AI가 자료와 숫자를 가져다 쓴다고 생각해요."
+      button [ref=397]
+        text "내 답 저장하기"
+      status
+        text "저장했어요 ✓ 다른 장도 골라 볼 수 있어요."
+      status
+        text "그림과 맞아요."
+        text "AI는 자료를 가져와 계산해요."
+    container
+      heading
+        text "함께 층 올리기"
+      paragraph
+        text "한 번 누르면 한 층이 더 올라가요."
+      paragraph
+        text "HBM = 자료를 저장하는 메모리 칩을 층층이 쌓은 것"
+      status
+        text "HBM 한 개를 12층까지 채웠어요. 다음 HBM을 쌓아요."
+        text "실제 HBM은 12단(12층)·16단(16층)으로도 쌓아요."
+      paragraph
+        text "함께 쌓는 연습 그림이에요. 전체 층 수가 HBM 한 개의 높이는 아니에요."
+      button [ref=398]
+        text "🔒"
+        text "층 올리기"
+        text "· 우리 반"
+        text "27"
+        text "번"
+        text "선생님 화면을 봐요"
+  container
+    text "코드는? AI가! 결정은? 내가!"
+    text "내 생각을 저장하고, 직접 확인해요."
+  container "약관 및 방침"
+    anchor [ref=346, loc=href:/terms, url=https://hy.alluser.kr/terms]
+      text "이용약관"
+    anchor [ref=347, loc=href:/privacy, url=https://hy.alluser.kr/privacy]
+      text "개인정보처리방침"
+    text "개인정보 보호책임자"
+    text "김형훈 교사"
+    text "("
+    text "등촌중학교"
+    text ") · 문의"
+    text "02-6380-8339"
+    text "·"
+    text "(메일 주소)"

@@ -1,0 +1,29 @@
+{
+  "note": "All writes used local server and synthetic auth; displayed alluser.kr links were not followed.",
+  "records": [
+    {
+      "slug": "local-folder",
+      "url": "http://127.0.0.1:8097/local-folder/",
+      "status": 200,
+      "html": "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"></head><body><h1>폴더 자동 정리</h1><link href=\"style.css\"><img src=\"missing.png\"></body></html>"
+    },
+    {
+      "slug": "local-zip",
+      "url": "http://127.0.0.1:8097/local-zip/",
+      "status": 200,
+      "html": "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"></head><body><h1>zip 자동 정리</h1>\n</body></html>"
+    },
+    {
+      "slug": "local-cssjs",
+      "url": "http://127.0.0.1:8097/local-cssjs/",
+      "status": 200,
+      "html": "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>local-cssjs</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><script src=\"app.js\"></script></body></html>"
+    },
+    {
+      "slug": "local-platform",
+      "url": "http://127.0.0.1:8097/local-platform/",
+      "status": 200,
+      "html": "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>local-platform</title><link rel=\"stylesheet\" href=\"style.css\"></head><body><script src=\"app.js\"></script></body></html>"
+    }
+  ]
+}

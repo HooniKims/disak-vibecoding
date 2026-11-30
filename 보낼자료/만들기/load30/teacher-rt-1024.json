@@ -1,0 +1,31 @@
+{
+ "teacherUserId": "f85a8613-c93b-4e24-884b-eb7df680081d",
+ "log": [
+  {
+   "name": "class-60fc3919-7827-4259-8265-8548c3a7c10e",
+   "s": "SUBSCRIBED"
+  },
+  {
+   "full": "SUBSCRIBED"
+  },
+  {
+   "name": "room-only-60fc3919-7827-4259-8265-8548c3a7c10e",
+   "s": "SUBSCRIBED"
+  },
+  {
+   "roomOnly": "SUBSCRIBED"
+  },
+  {
+   "name": "nobooks-60fc3919-7827-4259-8265-8548c3a7c10e",
+   "s": "SUBSCRIBED"
+  },
+  {
+   "noBooks": "SUBSCRIBED"
+  }
+ ],
+ "variants": {
+  "class-60fc3919-7827-4259-8265-8548c3a7c10e": 5,
+  "room-only-60fc3919-7827-4259-8265-8548c3a7c10e": 5,
+  "nobooks-60fc3919-7827-4259-8265-8548c3a7c10e": 5
+ }
+}

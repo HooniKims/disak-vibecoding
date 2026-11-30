@@ -1,0 +1,7 @@
+QR BarcodeDetector(qr_code) 실제 디코드: https://alluser.kr/%EC%A0%90%EA%B2%80-1113c/
+발표 fullscreen=true, 시작1장 → ArrowRight2장 → Space3장 → ArrowLeft2장 → 5회 ArrowRight7장
+마지막 장 링크 target=_blank; popup p2 URL 위 주소; title 준비물 알리미
+Esc 뒤 presentation=false, fullscreen=false
+PDF 버튼: 임시 window.print 무동작 함수 호출수 1, .deck-print .deck-slide 7개. 실제 window.print 호출 안 함. afterprint로 청소.
+수정 입력: CDP Input.imeSetComposition + Input.insertText, 결과 동생이 준비물을 자꾸 빠뜨려요
+새로 고침 뒤 회로 aria-pressed=true; 수정 제목 .deck-chunk 하나, 재생성 후 두 묶음.

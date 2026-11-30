@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "two_strings": true,
+    "exact_preservation": true,
+    "final_body_matches": true,
+    "existing_nine_preserved": true
+  },
+  "all_pass": true
+}

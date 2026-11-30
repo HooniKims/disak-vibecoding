@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "9_strings": true,
+    "only_approved_edit": true,
+    "labels_preserved": true,
+    "live_copy_preserved": true,
+    "preview_copy_preserved": true,
+    "unsaved_state_preserved": true,
+    "final_matches_gate_body": true
+  },
+  "all_pass": true,
+  "before_chars": 201,
+  "after_chars": 199
+}

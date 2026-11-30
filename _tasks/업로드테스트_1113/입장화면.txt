@@ -1,0 +1,117 @@
+[p1 "해피 패밀리 AI 챌린지 · 함께 만드는 교실" | space "업로드테스트 1113"(56): 1 managed, 0 untracked — p1* "해피 패밀리 AI 챌린지 · 함께 만드는 교실"]
+root
+  container
+    anchor [ref=1, loc=href:/classroom?week=2, url=https://hy.alluser.kr/classroom?week=2]
+      text "행복한 AI 만들기"
+      text "우리의 선택이, 작품으로."
+    container
+      button [ref=14]
+        text "선생님 화면으로 돌아가기"
+      button [ref=15]
+        text "내 웹페이지 올리기"
+      button [ref=2]
+        text "도우미"
+        text "켜기"
+      anchor [ref=3, loc=href:/preview/motion?live, url=https://hy.alluser.kr/preview/motion?live]
+        text "선생님 프로젝터 화면 ↗"
+  container
+    button [ref=4]
+      text "게임·함께 만들기"
+    button [ref=5]
+      text "우리 팀 공간"
+    button [ref=6]
+      text "우리 반 모아 보기"
+    button [ref=7]
+      text "우리 앱 전시"
+    button [ref=8]
+      text "나의 기록장"
+    button [ref=9]
+      text "이야기 질문"
+  container
+    text "수업 주차"
+    combobox "수업 주차" [ref=10, loc=css:select[aria-label="수업 주차"]]
+      text "2주차"
+  container
+    status
+      text "선생님 화면을 봐요"
+      text "·"
+      text "선생님이 넘겨요"
+    container "내 캐릭터 고르기"
+      paragraph
+        text "테스트학생"
+        text "·"
+        text "9"
+        text "팀"
+      heading
+        text "내 캐릭터 고르기"
+      paragraph
+        text "내 이름 옆에 보일 캐릭터를 골라요. 팀 공간에서 바꿀 수 있어요."
+      container
+        button [ref=16]
+          image
+          text "헤드폰"
+        button [ref=17]
+          image
+          text "모자"
+        button [ref=18]
+          image
+          text "안경"
+        button [ref=19]
+          image
+          text "책"
+        button [ref=20]
+          image
+          text "축구공"
+        button [ref=21]
+          image
+          text "붓"
+        button [ref=22]
+          image
+          text "카메라"
+        button [ref=23]
+          image
+          text "게임패드"
+        button [ref=24]
+          image
+          text "보드"
+        button [ref=25]
+          image
+          text "별"
+        button [ref=26]
+          image
+          text "음악"
+        button [ref=27]
+          image
+          text "우주"
+        button [ref=28]
+          image
+          text "새싹"
+        button [ref=29]
+          image
+          text "농구공"
+        button [ref=30]
+          image
+          text "노트북"
+          text "✓"
+        button [ref=31]
+          image
+          text "탐험"
+      button [ref=32]
+        text "눌러요"
+        text "이 캐릭터로 우리 팀에 들어가요 →"
+  container
+    text "코드는? AI가! 결정은? 내가!"
+    text "내 생각을 저장하고, 직접 확인해요."
+  container "약관 및 방침"
+    anchor [ref=12, loc=href:/terms, url=https://hy.alluser.kr/terms]
+      text "이용약관"
+    anchor [ref=13, loc=href:/privacy, url=https://hy.alluser.kr/privacy]
+      text "개인정보처리방침"
+    text "개인정보 보호책임자"
+    text "김형훈 교사"
+    text "("
+    text "등촌중학교"
+    text ") · 문의"
+    text "02-6380-8339"
+    text "·"
+    text "(메일 주소)"

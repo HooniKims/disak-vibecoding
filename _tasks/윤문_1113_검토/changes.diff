@@ -1,0 +1,77 @@
+--- src/v3/DeckMaker.tsx
++++ src/v3/DeckMaker.tsx
+@@ -23,12 +23,12 @@
+   const version=++revision.current;const problem=validateEditedDeck(next);if(problem){setError(problem);return}
+   pending.current++;setError('');setNotice('저장하고 있어요.');
+   const job=queue.current.catch(()=>{}).then(()=>source.dispatch({type:'deck',id:p.id,deck:next,template:choice}));queue.current=job;
+-  try{await job;if(version===revision.current){dirtyRef.current=false;setDirty(false);setNotice('팀 발표 자료를 저장했어요.')}}catch(e){if(version===revision.current){setError(e instanceof Error?e.message:'저장하지 못했어요. 다시 눌러요.');setNotice('')}}finally{pending.current--}
++  try{await job;if(version===revision.current){dirtyRef.current=false;setDirty(false);setNotice('팀 발표 자료를 저장했어요.')}}catch(e){if(version===revision.current){setError(e instanceof Error?e.message:'저장하지 못했어요. [다시 저장]을 눌러요.');setNotice('')}}finally{pending.current--}
+  }
+- async function make(){if(deck&&!confirm('고친 글이 사라져요. 다시 만들까요?'))return;setBusy(true);setError('');setNotice('우리 팀 글로 발표 자료를 만들고 있어요.');try{
+-  const answer=source.deckAI?await source.deckAI():source.live?(()=>{throw Error('잠시 뒤 다시 만들어요.')})():{deck:fallbackDeck(Array.from({length:6},(_,i)=>s.activities[`team${team}:${i}`]||''),s.activities[`team${team}:0`]||'우리 팀 앱을 소개해요.'),source:'fallback'};
++ async function make(){if(deck&&!confirm('다시 만들면 고친 글이 사라져요. 다시 만들까요?'))return;setBusy(true);setError('');setNotice('우리 팀 글로 발표 자료를 만들고 있어요.');try{
++  const answer=source.deckAI?await source.deckAI():source.live?(()=>{throw Error('잠시 뒤에 발표 자료를 다시 만들어요.')})():{deck:fallbackDeck(Array.from({length:6},(_,i)=>s.activities[`team${team}:${i}`]||''),s.activities[`team${team}:0`]||'우리 팀 앱을 소개해요.'),source:'fallback'};
+   setIndex(0);await save(answer.deck,template);if(answer.source==='fallback')setNotice('AI가 바빠서 우리 팀 글을 그대로 넣었어요. 글자를 눌러 고쳐요.');
+- }catch(e){setError(e instanceof Error?e.message:'자료를 만들지 못했어요. 다시 눌러요.')}finally{setBusy(false)}}
++ }catch(e){setError(e instanceof Error?e.message:'발표 자료를 만들지 못했어요. 다시 만들어요.')}finally{setBusy(false)}}
+  async function choose(t:DeckTemplate){setTemplate(t);if(deck)await save(deck,t)}
+  useEffect(()=>{if(!printing||!deck)return;let active=true;const reset=()=>{document.body.classList.remove('printing-deck');setPrinting(false);printBusy.current=false};window.addEventListener('afterprint',reset);
+  (async()=>{try{await document.fonts.ready;await Promise.all(['cover','body'].map(kind=>new Promise<void>(resolve=>{const im=new Image();im.onload=()=>resolve();im.onerror=()=>resolve();im.src=`/deck/${template}-${kind}.webp`})));
+@@ -36,7 +36,7 @@
+  if(!active)return;document.body.classList.add('printing-deck');window.print();
+  }catch{setError('인쇄 창을 열지 못했어요. 다시 눌러요.');reset()}})();return()=>{active=false;window.removeEventListener('afterprint',reset);document.body.classList.remove('printing-deck')}} ,[printing]);
+  return <section className="deck-maker" aria-label={`${team}팀 발표 자료`}>
+- {readOnly?<><button onClick={()=>setOpen(!open)} disabled={!saved}>{team}팀 발표 자료 열기</button>{!saved&&<p>아직 만들지 않았어요.</p>}</>:<h3>발표 자료 만들기</h3>}
++ {readOnly?<><button onClick={()=>setOpen(!open)} disabled={!saved}>{team}팀 발표 자료 열기</button>{!saved&&<p>아직 발표 자료를 만들지 않았어요.</p>}</>:<h3>발표 자료 만들기</h3>}
+  {open&&<>{!readOnly&&<><p>모양을 고르고 우리 팀 글로 발표 자료를 만들어요.</p><div className="deck-choices">{deckTemplates.map(t=><button key={t.id} aria-pressed={template===t.id} aria-label={`${t.name} 모양`} disabled={busy} onClick={()=>void choose(t.id)}><DeckView deck={deck||sample} index={0} template={t.id} {...props}/><span>{t.name}</span></button>)}</div><button disabled={busy} onClick={()=>void make()}>{busy?'만들고 있어요.':deck?'다시 만들기':'발표 자료 만들기'}</button></>}
+  {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
+  {deck&&<><div className="deck-stage" onClick={e=>{if(!readOnly&&(e.target as HTMLElement).closest('.deck-ttl,.deck-li,.deck-card,.deck-sub,.deck-pair'))setEditRequest(n=>n+1)}}><DeckView key={`${index}:${template}`} deck={deck} index={index} template={template} {...props}/></div>
+@@ -55,7 +55,7 @@
+  function update(field:'name'|'tagline'|'title'|'line',value:string,line=0){setDraft(d=>{const next=structuredClone(d);if(field==='name'||field==='tagline')next[field]=value.replaceAll('|',' ');else if(field==='title')next.slides[index-1].title=value.replaceAll('|',' ');else next.slides[index-1].lines[line]=value.replaceAll('|',' ');return next})}
+  function commit(){const error=validateEditedDeck(draft);setError(error);if(error)return;onSave(draft);setEditing(false)}
+  const input=(text:string,label:string,field:'name'|'tagline'|'title'|'line',line=0)=><label key={label}>{label}<textarea rows={1} aria-label={label} value={text.replaceAll('|',' ')} onChange={e=>update(field,e.target.value,line)}/></label>;
+- return <div className="deck-editor">{!editing?<button disabled={disabled} onClick={()=>{setDraft(structuredClone(deck));setEditing(true)}}>이 장의 글 고치기</button>:<fieldset disabled={disabled} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget as Node))commit()}}><p>글을 고친 뒤 저장해요.</p>{index===0?<>{input(draft.name,'앱 이름 · 16자','name')}{input(draft.tagline,'한 줄 소개 · 34자','tagline')}</>:<>{input(draft.slides[index-1].title,'장 제목 · 24자','title')}{draft.slides[index-1].lines.map((l,i)=>input(l,`본문 ${i+1} · 34자`,'line',i))}{draft.slides[index-1].lines.length<3&&<button onClick={()=>setDraft(d=>{const next=structuredClone(d);next.slides[index-1].lines.push('');return next})}>줄 더하기</button>}</>}{error&&<p role="alert">{error}</p>}<button onClick={commit}>고친 글 저장</button><button onClick={()=>{setEditing(false);setError('')}}>취소</button></fieldset>}</div>
++ return <div className="deck-editor">{!editing?<button disabled={disabled} onClick={()=>{setDraft(structuredClone(deck));setEditing(true)}}>이 장의 글 고치기</button>:<fieldset disabled={disabled} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget as Node))commit()}}><p>글을 고친 뒤 [고친 글 저장]을 눌러요.</p>{index===0?<>{input(draft.name,'앱 이름 · 16자까지','name')}{input(draft.tagline,'한 줄 소개 · 34자까지','tagline')}</>:<>{input(draft.slides[index-1].title,'장 제목 · 24자까지','title')}{draft.slides[index-1].lines.map((l,i)=>input(l,`본문 ${i+1} · 34자까지`,'line',i))}{draft.slides[index-1].lines.length<3&&<button onClick={()=>setDraft(d=>{const next=structuredClone(d);next.slides[index-1].lines.push('');return next})}>줄 더하기</button>}</>}{error&&<p role="alert">{error}</p>}<button onClick={commit}>고친 글 저장</button><button onClick={()=>{setEditing(false);setError('')}}>취소</button></fieldset>}</div>
+ }
+ export function DeckPresentation({onClose,...props}:Omit<React.ComponentProps<typeof DeckView>,'index'> & {onClose:()=>void}){
+  const [index,setIndex]=useState(0),ref=useRef<HTMLDivElement>(null);
+--- src/v3/DeckSlide.tsx
++++ src/v3/DeckSlide.tsx
+@@ -13,5 +13,5 @@
+  const pairWords=(text:string,other:string,i:number,after:boolean)=><span contentEditable={editable} suppressContentEditableWarning onBlur={e=>{const value=e.currentTarget.textContent||'';if(editable&&value!==text.replaceAll('|',' '))edit('line',after?`${other}→${value}`:`${value}→${other}`,i)}}><Words text={text}/></span>;
+  const shownLines=shape==='link'?lines.slice(0,2):lines;
+  const lineNodes=shownLines.map((l,i)=>shape==='pairs'?<div className="deck-pair" key={i}><div>{pairWords(l.split('→')[0],l.split('→').slice(1).join('→'),i,false)}</div><em>→</em><div>{pairWords(l.split('→').slice(1).join('→'),l.split('→')[0],i,true)}</div></div>:<React.Fragment key={i}>{shape==='flow'&&i>0&&<em>→</em>}<div className={shape==='cards'||shape==='flow'?'deck-card':'deck-li'}>{shape==='cards'&&<i>{i+1}</i>}{words(l,'line',i)}</div></React.Fragment>);
+- return <article className={`deck-slide ${shape} ${deckSize(title)}`} data-t={template} data-index={index} aria-label={`${index+1}장 ${title.replaceAll('|',' ')}`}><div className="deck-in"><div className="deck-kick">{index===0?`${team}팀 발표`:`${index} · ${deckKickers[index-1]}`}</div><h2 className="deck-ttl">{words(title,index===0?'name':'title')}</h2>{index===0?<><div className="deck-sub">{words(deck.tagline,'tagline')}</div><div className="deck-who">{members.map(m=>`${m.role} ${m.name}`).join(' · ')}</div></>:<><div className={`deck-body ${deckSize('',lines)}`}>{lines.length?<div className={`deck-lines deck-${shape}`} style={{gridTemplateColumns:shape==='cards'?`repeat(${lines.length},minmax(0,1fr))`:shape==='flow'?Array.from({length:lines.length},()=>'minmax(0,1fr)').join(' auto '):undefined}}>{lineNodes}</div>:<p className="deck-empty">아직 쓰지 않았어요.</p>}{shape==='link'&&<div className="deck-link"><div>{links.main?<a className={`deck-url ${readableDeckUrl(links.main).length>30?'is-long-url':''}`} href={links.main} target="_blank" rel="noreferrer">{readableDeckUrl(links.main)}</a>:<p>아직 올린 주소가 없어요.</p>}{links.sites.length>0&&<div className="deck-sites">팀원 페이지{links.sites.map((u,i)=><a key={i} href={u} target="_blank" rel="noreferrer">{readableDeckUrl(u)}</a>)}{links.extra>0&&<span>외 {links.extra}개</span>}</div>}</div>{links.main&&<QR url={links.main}/>}</div>}</div><footer className="deck-foot"><span>{team}팀 · {deck.name.replaceAll('|',' ')}</span><span>{index+1} / 7</span></footer></>}</div></article>
++ return <article className={`deck-slide ${shape} ${deckSize(title)}`} data-t={template} data-index={index} aria-label={`${index+1}장 ${title.replaceAll('|',' ')}`}><div className="deck-in"><div className="deck-kick">{index===0?`${team}팀 발표`:`${index} · ${deckKickers[index-1]}`}</div><h2 className="deck-ttl">{words(title,index===0?'name':'title')}</h2>{index===0?<><div className="deck-sub">{words(deck.tagline,'tagline')}</div><div className="deck-who">{members.map(m=>`${m.role} ${m.name}`).join(' · ')}</div></>:<><div className={`deck-body ${deckSize('',lines)}`}>{lines.length?<div className={`deck-lines deck-${shape}`} style={{gridTemplateColumns:shape==='cards'?`repeat(${lines.length},minmax(0,1fr))`:shape==='flow'?Array.from({length:lines.length},()=>'minmax(0,1fr)').join(' auto '):undefined}}>{lineNodes}</div>:<p className="deck-empty">아직 쓰지 않았어요.</p>}{shape==='link'&&<div className="deck-link"><div>{links.main?<a className={`deck-url ${readableDeckUrl(links.main).length>30?'is-long-url':''}`} href={links.main} target="_blank" rel="noreferrer">{readableDeckUrl(links.main)}</a>:<p>아직 올린 앱의 주소가 없어요.</p>}{links.sites.length>0&&<div className="deck-sites">팀원 페이지{links.sites.map((u,i)=><a key={i} href={u} target="_blank" rel="noreferrer">{readableDeckUrl(u)}</a>)}{links.extra>0&&<span>외 {links.extra}개</span>}</div>}</div>{links.main&&<QR url={links.main}/>}</div>}</div><footer className="deck-foot"><span>{team}팀 · {deck.name.replaceAll('|',' ')}</span><span>{index+1} / 7</span></footer></>}</div></article>
+ }
+--- src/v3/deck-state.ts
++++ src/v3/deck-state.ts
+@@ -9,7 +9,7 @@
+  if(deck.slides.length!==6)return '발표 자료를 다시 만들어요.';
+  for(const [i,s] of deck.slides.entries()){
+   if(!s.title.trim()||size(s.title)>24)return `${i+1}단계 제목은 1~24자로 써요.`;
+-  if(s.lines.length>3||s.lines.some(l=>size(l)>34))return `${i+1}단계 글은 34자씩 세 줄까지 써요.`;
++  if(s.lines.length>3||s.lines.some(l=>size(l)>34))return `${i+1}단계 글은 한 줄에 34자 이내로, 세 줄까지 써요.`;
+  }
+  try{parseDeck(deck)}catch{return '긴 낱말은 띄어 쓰거나 짧게 고쳐요.'}
+  return '';
+@@ -17,7 +17,7 @@
+ export function deckPayload(deck:Deck,template:DeckTemplate,at=new Date().toISOString()){
+  const error=validateEditedDeck(deck);if(error)throw Error(error);
+  if(!deckTemplates.some(t=>t.id===template))throw Error('모양을 다시 골라요.');
+- const payload={deck,template,at};if(new TextEncoder().encode(JSON.stringify(payload)).length>19000)throw Error('발표 글을 조금 줄여요.');return payload;
++ const payload={deck,template,at};if(new TextEncoder().encode(JSON.stringify(payload)).length>19000)throw Error('발표 자료의 글을 조금 줄여요.');return payload;
+ }
+ export function readTeamDecks(rows:Record<string,any>[]):Record<number,TeamDeck>{
+  const out:Record<number,TeamDeck>={},dates:Record<number,bigint>={};
+--- src/v3/resume-kit.ts
++++ src/v3/resume-kit.ts
+@@ -14,7 +14,7 @@
+  ideasWaiting:'AI가 다섯 칸에 쓸 글을 추천하고 있어요. 10~20초쯤 걸려요…',
+  ideasDone:'AI가 추천한 글로 다섯 칸을 채웠어요. 팀원과 읽어 보고 우리 팀에 맞게 고쳐요.',
+  ideasFallback:'AI가 답하지 못해서 미리 준비한 예시로 채웠어요. 우리 팀에 맞게 고쳐요.',
+- ideasPreview:'예시로 다섯 칸을 채웠어요. 우리 팀에 맞게 고쳐요.',
++ ideasPreview:'예시 글로 다섯 칸을 채웠어요. 우리 팀에 맞게 고쳐요.',
+  ideasConfirm:'지금 다섯 칸에 쓴 글을 새 추천 글로 바꿀까요?',
+ } as const;
+ 

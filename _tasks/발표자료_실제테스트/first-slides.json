@@ -1,0 +1,117 @@
+[
+  {
+    "text": "9팀 발표\n준비물 알림장\n요일만 누르면 오늘 준비물이 크게 보여요\n기획 테스트학생",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "1 · 불편한 순간\n동생이 준비물을 자꾸 빠뜨려요\n아침마다 준비물을 놓쳐요\n엄마가 학교까지 가져다줘요\n알림장을 봐야 알 수 있어요\n9팀 · 준비물 알림장\n2 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "2 · 꼭 넣을 것\n두 가지만 넣기로 했어요\n1\n요일별 준비물 목록\n2\n다 챙겼어요 버튼\n3\n날씨 알려 주기는 빼기로 했어요\n9팀 · 준비물 알림장\n3 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "3 · 화면과 버튼\n첫 화면에서 요일을 골라요\n요일을 누르면 준비물이 크게 보여요\n→\n다 챙기면 챙겼어요 버튼을 눌러요\n→\n엄마 화면에 체크가 떠요\n9팀 · 준비물 알림장\n4 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "4 · AI와 만들고 고치기\nAI에게 다시 부탁했어요\n글씨가 작았어요\n→\n크게 바꿨어요\n요일 버튼 색이 같았어요\n→\n오늘만 빨갛게 바꿨어요\n9팀 · 준비물 알림장\n5 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "5 · 눌러 본 결과\n친구 팀이 눌러 봤어요\n요일을 누르면 준비물이 잘 나와요\n챙겼어요 버튼을 두 번 누르면 체크가 사라졌어요\n9팀 · 준비물 알림장\n6 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": []
+  },
+  {
+    "text": "6 · 우리 앱\n우리 팀의 선택\n동생이 혼자서도 쓸 수 있게 했어요\n버튼을 크게 하고 글을 적게 넣었어요\nalluser.kr/점검-1113c/\n팀원 페이지\nalluser.kr/점검-1113c/\n9팀 · 준비물 알림장\n7 / 7",
+    "rect": {
+      "x": 359.59375,
+      "y": 349.15625,
+      "width": 535.8125,
+      "height": 301.390625,
+      "top": 349.15625,
+      "right": 895.40625,
+      "bottom": 650.546875,
+      "left": 359.59375
+    },
+    "overflow": [],
+    "links": [
+      {
+        "href": "https://alluser.kr/%EC%A0%90%EA%B2%80-1113c/",
+        "target": "_blank"
+      },
+      {
+        "href": "https://alluser.kr/%EC%A0%90%EA%B2%80-1113c/",
+        "target": "_blank"
+      }
+    ],
+    "qr": "<img class=\"deck-qr\" alt=\"앱 주소 QR 코드\" src=\"data:image/png;base64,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\">"
+  }
+]

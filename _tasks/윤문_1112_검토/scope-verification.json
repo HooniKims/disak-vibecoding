@@ -1,0 +1,20 @@
+{
+  "source_files_changed": [
+    "happy-ai-platform/src/v3/resume-kit.ts"
+  ],
+  "copy_changes": 33,
+  "ideas": 20,
+  "unique_titles": 20,
+  "groups": {
+    "가족을 챙겨요": 5,
+    "집안일을 나눠요": 5,
+    "함께 시간을 보내요": 5,
+    "이웃과 친구를 도와요": 5
+  },
+  "field_count": 100,
+  "field_min_length": 12,
+  "field_max_length": 47,
+  "all_skip_fields_unchanged": true,
+  "groups_unchanged": true,
+  "only_recorded_text_changes": true
+}

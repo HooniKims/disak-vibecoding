@@ -1,0 +1,146 @@
+[
+  {
+    "step": 1,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "불편한 순간 찾기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 1,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "불편한 순간 찾기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 2,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "꼭 넣을 것 고르기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 2,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "꼭 넣을 것 고르기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 3,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "화면과 버튼 정하기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 3,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "화면과 버튼 정하기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 4,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "AI와 만들고 고치기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 4,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "AI와 만들고 고치기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 5,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "약속대로 되는지 눌러 보기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 5,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "약속대로 되는지 눌러 보기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 6,
+    "width": 1366,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "우리 앱과 선택 보여 주기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  },
+  {
+    "step": 6,
+    "width": 390,
+    "initial": {
+      "answered": false,
+      "input": ""
+    },
+    "title": "우리 앱과 선택 보여 주기",
+    "overflow": false,
+    "boxOverflow": false,
+    "buttonCount": 3
+  }
+]

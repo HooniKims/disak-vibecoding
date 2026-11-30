@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "12_strings": true,
+    "exact_text_preserved": true,
+    "placeholder_count": true,
+    "numeric_limits": true,
+    "functional_symbols_preserved": true,
+    "sentence_register": true,
+    "no_em_en_dash": true,
+    "single_summary": true,
+    "prior_artifacts_unchanged": true
+  },
+  "all_pass": true,
+  "characters_including_whitespace": 175,
+  "characters_without_whitespace": 127,
+  "line_lengths": [
+    5,
+    6,
+    13,
+    12,
+    6,
+    4,
+    14,
+    24,
+    16,
+    16,
+    22,
+    25
+  ],
+  "prior_artifact_hash_checks": {
+    "_tasks/발표자료2_확인자료/윤문/run-path.txt": true,
+    "_tasks/발표자료2_확인자료/윤문/final-copy.md": true,
+    "_tasks/발표자료2_확인자료/윤문/review.md": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/spell-helper-help.log": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/korean-spell-check-instruct.log": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/korean-humanizer-instruct.log": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/patina-hit-context.log": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/gates-execution.json": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/patina-local.json": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/copy-check.json": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/gates.json": true,
+    "_tasks/발표자료2_확인자료/윤문/logs/prepare.log": true
+  }
+}

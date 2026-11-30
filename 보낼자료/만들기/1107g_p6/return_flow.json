@@ -1,0 +1,51 @@
+{
+  "cancel": {
+    "log": [],
+    "ownKept": true,
+    "selectionKept": true
+  },
+  "mobile": {
+    "overflow": false,
+    "button": {
+      "x": 22.359375,
+      "y": 100.9921875,
+      "width": 189.359375,
+      "height": 49,
+      "top": 100.9921875,
+      "right": 211.71875,
+      "bottom": 149.9921875,
+      "left": 22.359375
+    }
+  },
+  "accepted": {
+    "log": [
+      {
+        "signOut": {
+          "scope": "local"
+        }
+      },
+      {
+        "navigate": "/classroom?teacher=1"
+      }
+    ],
+    "navigate": "/classroom?teacher=1",
+    "checks": [
+      {
+        "name": "local",
+        "ownRemoved": true,
+        "selectionRemoved": true,
+        "otherStudentKept": true,
+        "otherClassKept": true,
+        "unrelatedKept": true
+      },
+      {
+        "name": "session",
+        "ownRemoved": true,
+        "selectionRemoved": true,
+        "otherStudentKept": true,
+        "otherClassKept": true,
+        "unrelatedKept": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "states": [
+    {
+      "step": 4,
+      "promptCount": 1
+    },
+    {
+      "step": 5,
+      "promptCount": 0
+    },
+    {
+      "step": 6,
+      "promptCount": 0
+    }
+  ],
+  "save": [
+    {
+      "step": 2,
+      "disabled": false,
+      "value": "[1107c1 디자인] 2단계도 함께 정리해요.",
+      "summary": "우리 팀이 함께 정한 것 · 정리 도움 기획",
+      "guide": true
+    },
+    {
+      "step": 4,
+      "disabled": false,
+      "value": "[1107c1 디자인] 4단계도 함께 정리해요.",
+      "summary": "우리 팀이 함께 정한 것 · 정리 도움 개발",
+      "guide": true
+    },
+    {
+      "step": 6,
+      "disabled": false,
+      "value": "[1107c1 디자인] 6단계도 함께 정리해요.",
+      "summary": "우리 팀이 함께 정한 것 · 정리 도움 발표",
+      "guide": true
+    }
+  ],
+  "common": true
+}

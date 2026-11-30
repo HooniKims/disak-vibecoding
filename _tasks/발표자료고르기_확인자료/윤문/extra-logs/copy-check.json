@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "four_strings": true,
+    "only_approved_edits": true,
+    "name_preserved": true,
+    "first_and_fourth_unchanged": true,
+    "gate_body_matches": true,
+    "initial_fifteen_preserved": true
+  },
+  "all_pass": true
+}

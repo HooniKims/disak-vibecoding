@@ -1,0 +1,116 @@
+[
+  {
+    "view": "team",
+    "width": 1366,
+    "height": 768,
+    "pageWidth": 1351,
+    "overflow": false,
+    "cardOverflow": [
+      {
+        "class": "v3-card v3-team-sites",
+        "width": 243,
+        "scroll": 243
+      }
+    ],
+    "links": [
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ]
+  },
+  {
+    "view": "team",
+    "width": 390,
+    "height": 844,
+    "pageWidth": 375,
+    "overflow": false,
+    "cardOverflow": [
+      {
+        "class": "v3-card v3-team-sites",
+        "width": 336,
+        "scroll": 336
+      }
+    ],
+    "links": [
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ]
+  },
+  {
+    "view": "gallery",
+    "width": 1366,
+    "height": 768,
+    "pageWidth": 1351,
+    "overflow": false,
+    "cardOverflow": [
+      {
+        "class": "v3-card v3-team-sites",
+        "width": 1241,
+        "scroll": 1241
+      }
+    ],
+    "links": [
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ]
+  },
+  {
+    "view": "gallery",
+    "width": 390,
+    "height": 844,
+    "pageWidth": 375,
+    "overflow": false,
+    "cardOverflow": [
+      {
+        "class": "v3-card v3-team-sites",
+        "width": 336,
+        "scroll": 336
+      }
+    ],
+    "links": [
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ]
+  },
+  {
+    "view": "teacher",
+    "width": 1366,
+    "height": 768,
+    "pageWidth": 1351,
+    "overflow": false,
+    "cardOverflow": [],
+    "links": []
+  },
+  {
+    "view": "teacher",
+    "width": 390,
+    "height": 844,
+    "pageWidth": 375,
+    "overflow": false,
+    "cardOverflow": [],
+    "links": []
+  }
+]

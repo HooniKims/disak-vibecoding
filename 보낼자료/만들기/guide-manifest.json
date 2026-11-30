@@ -1,0 +1,62 @@
+[
+  {
+    "page": 8,
+    "scene": "01-join",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/01-join/006380.jpg",
+    "crop": false
+  },
+  {
+    "page": 9,
+    "scene": "02-write",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/02-write/007347.jpg",
+    "crop": false
+  },
+  {
+    "page": 10,
+    "scene": "03-comment",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/03-comment/003680.jpg",
+    "crop": true
+  },
+  {
+    "page": 10,
+    "scene": "04-friend",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/04-friend/011609.jpg",
+    "crop": true
+  },
+  {
+    "page": 11,
+    "scene": "05-teacher",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/05-teacher/016192.jpg",
+    "crop": false
+  },
+  {
+    "page": 12,
+    "scene": "06-projector",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/06-projector/010769.jpg",
+    "crop": false
+  },
+  {
+    "page": 12,
+    "scene": "08-stack",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/08-stack/005418.jpg",
+    "crop": false
+  },
+  {
+    "page": 13,
+    "scene": "09-gallery",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/09-gallery/010824.jpg",
+    "crop": false
+  },
+  {
+    "page": 14,
+    "scene": "10-book",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/10-book/019062.jpg",
+    "crop": false
+  },
+  {
+    "page": 15,
+    "scene": "11-helper",
+    "frame": "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/보낼자료/만들기/recordings/frames/11-helper/008538.jpg",
+    "crop": false
+  }
+]

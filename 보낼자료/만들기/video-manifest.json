@@ -1,0 +1,93 @@
+[
+  {
+    "scene": "01-join",
+    "source_ms": 9563,
+    "start": 3,
+    "duration": 9.663,
+    "caption": "hy.alluser.kr에 들어가 반 코드 1107을 넣고 내 이름을 골라요."
+  },
+  {
+    "scene": "01b-avatar",
+    "source_ms": 6895,
+    "start": 12.663,
+    "duration": 6.933,
+    "caption": "내 캐릭터를 고르고 우리 팀에 들어가요."
+  },
+  {
+    "scene": "02-write",
+    "source_ms": 7347,
+    "start": 19.596,
+    "duration": 7.447,
+    "caption": "우리 팀 공간에서 내 생각을 쓰고 저장해요."
+  },
+  {
+    "scene": "02b-topic",
+    "source_ms": 4402,
+    "start": 27.043,
+    "duration": 4.363,
+    "caption": "팀원이 쓴 불편 가운데 하나를 우리 팀 주제로 골라요."
+  },
+  {
+    "scene": "03-comment",
+    "source_ms": 6454,
+    "start": 31.406,
+    "duration": 6.336,
+    "caption": "팀 친구에게 한 줄 의견을 보내요."
+  },
+  {
+    "scene": "04-friend",
+    "source_ms": 11609,
+    "start": 37.742,
+    "duration": 11.609,
+    "caption": "친구 이름으로 들어가 보면 '나에게 온 의견'에 의견이 와 있어요."
+  },
+  {
+    "scene": "05-teacher",
+    "source_ms": 16192,
+    "start": 49.351,
+    "duration": 16.259,
+    "caption": "선생님 화면에서 '모두 공개'를 누르면 '우리 반 모아 보기'에 팀 글이 모여요."
+  },
+  {
+    "scene": "06-projector",
+    "source_ms": 10769,
+    "start": 65.61,
+    "duration": 10.869,
+    "caption": "큰 화면에서 HBM 장면을 고르고 '다음 ▶'을 눌러요."
+  },
+  {
+    "scene": "07-tap",
+    "source_ms": 19288,
+    "start": 76.479,
+    "duration": 19.388,
+    "caption": "내 기기에서 '층 올리기'를 눌러요."
+  },
+  {
+    "scene": "08-stack",
+    "source_ms": 5418,
+    "start": 95.867,
+    "duration": 5.518,
+    "caption": "누른 만큼 큰 화면의 층이 올라가요. 12층이 차면 옆에 다음 HBM을 쌓아요."
+  },
+  {
+    "scene": "09-gallery",
+    "source_ms": 10824,
+    "start": 101.385,
+    "duration": 10.919,
+    "caption": "우리 팀 앱 주소를 붙여 넣고 저장하면 QR 카드가 생겨요."
+  },
+  {
+    "scene": "10-book",
+    "source_ms": 19062,
+    "start": 112.304,
+    "duration": 19.138,
+    "caption": "선생님이 기록장을 만들면 학생이 확인하고 PDF로 받아요."
+  },
+  {
+    "scene": "11-helper",
+    "source_ms": 8538,
+    "start": 131.442,
+    "duration": 8.592,
+    "caption": "'도우미 켜기'로 글씨를 키우고 그림으로 골라요."
+  }
+]

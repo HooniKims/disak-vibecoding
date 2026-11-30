@@ -1,0 +1,1 @@
+export default function App(){ return <h1>우리 반 준비물</h1> }

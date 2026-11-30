@@ -1,0 +1,140 @@
+--- student-sites/src/autofix.js
++++ student-sites/src/autofix.js
+@@ -93,7 +93,7 @@
+     if (!match) match = unique(names.filter(n => path.posix.basename(n).normalize('NFC').toLowerCase() === path.posix.basename(clean).normalize('NFC').toLowerCase()));
+     if (!match) { lost(); return original; }
+     const replacement = urlPath(path.posix.relative(dir, match)) + suffix;
+-    if (replacement !== original) fixed(`${path.posix.basename(match)}를 찾아서 연결했어요.`);
++    if (replacement !== original) fixed(`${path.posix.basename(match)} 파일을 찾아서 연결했어요.`);
+     return replacement.replace(/&/g,'&amp;');
+   }
+   const css = (text, owner) => text.replace(/\/\*[\s\S]*?\*\/|url\(\s*(?:"([^"]*)"|'([^']*)'|([^\s)]*))\s*\)|@import\s+(?:"([^"]*)"|'([^']*)')|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'/gi, (all,a,b,c,d,e) => {
+@@ -151,14 +151,14 @@
+   function expand(batch, level = 0) {
+     const out = [];
+     for (const f of batch) {
+-      if (/[\x00-\x1f\x7f]/.test(f.name || '')) throw new HttpError(400, '파일 경로의 특수 문자를 확인해요.');
++      if (/[\x00-\x1f\x7f]/.test(f.name || '')) throw new HttpError(400, '파일 경로에 쓸 수 없는 특수 문자가 있어요. 파일과 폴더 이름을 확인해요.');
+       const name = normalizeName(f.name).split('/').map(p => p.trim()).join('/');
+       if (!name || isJunk(name)) continue;
+       safePath(name);
+       if (name !== normalizeName(f.name)) note('파일 이름 앞뒤의 빈칸을 지웠어요.');
+       if (/\.(7z|rar|alz|egg)$/i.test(name)) throw new HttpError(400,'압축 파일은 zip으로 다시 묶어 올려요.');
+       if (/\.zip$/i.test(name)) {
+-        if (level >= 2) throw new HttpError(400,'압축 안에 압축이 여러 겹 있어요. 한 폴더에 풀어 zip으로 다시 묶어 올려요.');
++        if (level >= 2) throw new HttpError(400,'압축 파일 안에 압축 파일이 여러 겹 있어요. 한 폴더에 풀어 zip으로 다시 묶어 올려요.');
+         const prefix = path.posix.dirname(name);
+         const children = extractZip(f.data).map(child => ({...child,name:prefix === '.' ? child.name : prefix+'/'+child.name}));
+         out.push(...expand(children,level+1));
+@@ -171,7 +171,7 @@
+   let files = expand(input);
+   const unique = new Map();
+   for (const file of files) {
+-    if (unique.has(file.name)) note('이름이 같은 파일은 나중에 올린 것으로 골랐어요.');
++    if (unique.has(file.name)) note('이름이 같은 파일 중 나중에 올린 파일을 골랐어요.');
+     unique.set(file.name,file);
+   }
+   files = [...unique.values()];
+@@ -187,7 +187,7 @@
+     if (!built.length) throw new HttpError(400,BUILD_MESSAGE);
+     const root = built.sort((a,b)=>a.name.split('/').length-b.name.split('/').length || a.name.localeCompare(b.name))[0].name.replace(/index\.html$/i,'');
+     sourceSkipped = files.filter(f=>!f.name.startsWith(root)).map(f=>f.name);
+-    note('빌드된 파일이 있는 폴더를 첫 화면으로 골랐어요.');
++    note('첫 화면은 바로 열 수 있는 웹페이지 파일이 든 폴더에서 골랐어요.');
+     files = files.filter(f=>f.name.startsWith(root)).map(f=>({...f,name:f.name.slice(root.length)}));
+   }
+   const extras = [];
+@@ -199,7 +199,7 @@
+     }
+     const answer = unwrapAnswer(text,ext(file.name));
+     if (answer) {
+-      text = answer.text; note('코드 바깥의 설명과 코드 울타리를 걷어 냈어요.');
++      text = answer.text; note('코드 앞뒤의 설명 글과 ``` 표시를 지웠어요.');
+       if (htmlFile(file.name) || ['txt','md',''].includes(ext(file.name))) {
+         const dir = path.posix.dirname(file.name);
+         for (const [langs, defaultName] of [[['css'],'style.css'],[['js','javascript'],'script.js']]) {
+@@ -215,14 +215,14 @@
+   files.push(...extras);
+   if (!files.some(f=>htmlFile(f.name))) {
+     const candidate = files.find(f=>['txt','md',''].includes(ext(f.name)) && /<!doctype\b|<html\b|<body\b/i.test(decodeText(f.data) || ''));
+-    if (candidate) { candidate.name = path.posix.join(path.posix.dirname(candidate.name),'index.html'); note('HTML 내용이 든 파일을 index.html로 바꿨어요.'); }
++    if (candidate) { candidate.name = path.posix.join(path.posix.dirname(candidate.name),'index.html'); note('HTML 내용이 든 파일의 이름을 index.html로 바꿨어요.'); }
+     else {
+       const assets = files.filter(f=>/\.(css|m?js)$/i.test(f.name));
+       if (assets.length) {
+         const css = assets.filter(f=>ext(f.name)==='css').map(f=>`<link rel="stylesheet" href="${urlPath(f.name)}">`).join('');
+         const js = assets.filter(f=>ext(f.name)!=='css').map(f=>`<script${ext(f.name)==='mjs'?' type="module"':''} src="${urlPath(f.name)}"></script>`).join('');
+         files.push({name:'index.html',data:Buffer.from(`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escape(slug)}</title>${css}</head><body>${js}</body></html>`)});
+-        note('첫 화면(index.html)을 만들어 줬어요.');
++        note('첫 화면 파일(index.html)을 만들었어요.');
+       }
+     }
+   }
+@@ -232,7 +232,7 @@
+     if (!htmlFile(file.name)) return file;
+     const before = decodeText(file.data); if (before === null) return file;
+     let after = structure(before);
+-    if (after !== before) note('화면의 기본 틀과 글자·화면 크기 설정을 채웠어요.');
++    if (after !== before) note('화면에 필요한 기본 틀과 글자·화면 크기 설정을 추가했어요.');
+     if (file.name === 'index.html') {
+       const css = classified.files.filter(f=>ext(f.name)==='css'), js = classified.files.filter(f=>/^(m?js)$/.test(ext(f.name)));
+       const markup = after.replace(/<!--[\s\S]*?-->/g,'');
+--- student-sites/src/upload/app.js
++++ student-sites/src/upload/app.js
+@@ -102,7 +102,7 @@
+       }
+     } else found.push(...fallback.map(file => ({name:file.name,file})));
+     add(found);
+-  } catch { say('폴더를 읽지 못했어요. 폴더 선택으로 다시 골라요.', true); }
++  } catch { say('폴더를 읽지 못했어요. [폴더 고르기]를 눌러 다시 골라요.', true); }
+   finally { $('submit').disabled = false; }
+   setMode('files');
+ });
+--- student-sites/src/upload/index.html
++++ student-sites/src/upload/index.html
+@@ -69,7 +69,7 @@
+ <a id="zip" class="ghost button">올린 파일 내려받기(zip)</a>
+ </div>
+ <p id="entry" class="hint"></p>
+-<div id="fixed" hidden><h3>자동으로 고친 것</h3><ul id="fixed-list"></ul></div>
++<div id="fixed" hidden><h3>자동으로 정리한 내용</h3><ul id="fixed-list"></ul></div>
+ <div id="missing" hidden><h3>찾지 못한 파일</h3><ul id="missing-list"></ul></div>
+ <div id="skipped" hidden>
+ <p class="hint">아래 파일은 빼고 올렸어요. 웹페이지에 쓸 수 없거나 첫 화면이 있는 폴더 밖에 있는 파일이에요.</p>
+--- happy-ai-platform/src/v3/StudentSitesUpload.tsx
++++ happy-ai-platform/src/v3/StudentSitesUpload.tsx
+@@ -20,7 +20,7 @@
+   }
+   return <section className={`sites-result ${published?'sites-published':''}`} aria-label="내 웹페이지 주소" aria-live="polite">
+     <p>{published?'올렸어요! 내 웹페이지를 열어 봐요.':'내 웹페이지 주소예요.'}</p>
+-    {published&&(['fixed','missing'] as const).map(key=>site[key]?.length?<div key={key}><h3>{key==='fixed'?'자동으로 고친 것':'찾지 못한 파일'}</h3><ul>{site[key]!.map((line,i)=><li key={i}>{line}</li>)}</ul></div>:null)}
++    {published&&(['fixed','missing'] as const).map(key=>site[key]?.length?<div key={key}><h3>{key==='fixed'?'자동으로 정리한 내용':'찾지 못한 파일'}</h3><ul>{site[key]!.map((line,i)=><li key={i}>{line}</li>)}</ul></div>:null)}
+     <a ref={link} className="sites-big-link" href={site.url} target="_blank" rel="noopener noreferrer">{site.url}</a>
+     <div className="sites-result-actions">
+       <FreshSiteLink className="v3-primary sites-open" href={site.url}>새로 올린 페이지 열기</FreshSiteLink>
+--- student-sites/test/server.test.js
++++ student-sites/test/server.test.js
+@@ -133,7 +133,7 @@
+   assert.equal(await (await call('/alice/')).text(), repairedPage('zip'));
+   // A zip may come with loose files; a zip made on macOS or Windows needs no clean-up.
+   const mixed = await upload('alice', { 'site.zip': zipSync({ '__MACOSX/._index.html': strToU8('junk'), 'img/a.png': strToU8('png') }), 'game.html': 'mixed', 'notes.docx': 'x' });
+-  assert.deepEqual(await mixed.json(), { url: 'https://alluser.kr/alice/', files: 3, entry: 'game.html', skipped: ['notes.docx'], fixed: ['화면의 기본 틀과 글자·화면 크기 설정을 채웠어요.'], missing: [] });
++  assert.deepEqual(await mixed.json(), { url: 'https://alluser.kr/alice/', files: 3, entry: 'game.html', skipped: ['notes.docx'], fixed: ['화면에 필요한 기본 틀과 글자·화면 크기 설정을 추가했어요.'], missing: [] });
+   assert.equal(await (await call('/alice/')).text(), repairedPage('mixed'));
+   assert.equal(await (await call('/alice/game.html')).text(), repairedPage('mixed'));
+   assert.equal(await (await call('/alice/img/a.png')).text(), 'png');
+--- happy-ai-platform/tests/student-sites.test.ts
++++ happy-ai-platform/tests/student-sites.test.ts
+@@ -301,9 +301,9 @@
+   const site=await client().upload('my-game',[file('style.css'),file('app.js')]);
+   assert.deepEqual(site.fixed,['첫 화면을 만들었어요.','<script>bad</script>']);assert.equal(site.missing?.length,1);
+   const html=renderToStaticMarkup(createElement(StudentSiteResult,{site,published:true}));
+-  assert.match(html,/자동으로 고친 것/);assert.match(html,/찾지 못한 파일/);assert.match(html,/&lt;script&gt;/);
+-  assert.doesNotMatch(renderToStaticMarkup(createElement(StudentSiteResult,{site,published:false})),/자동으로 고친 것|찾지 못한 파일/);
+-  assert.doesNotMatch(renderToStaticMarkup(createElement(StudentSiteResult,{site:{slug:site.slug,url:site.url,fixed:[],missing:[]},published:true})),/자동으로 고친 것|찾지 못한 파일/);
++  assert.match(html,/자동으로 정리한 내용/);assert.match(html,/찾지 못한 파일/);assert.match(html,/&lt;script&gt;/);
++  assert.doesNotMatch(renderToStaticMarkup(createElement(StudentSiteResult,{site,published:false})),/자동으로 정리한 내용|찾지 못한 파일/);
++  assert.doesNotMatch(renderToStaticMarkup(createElement(StudentSiteResult,{site:{slug:site.slug,url:site.url,fixed:[],missing:[]},published:true})),/자동으로 정리한 내용|찾지 못한 파일/);
+ });
+ test('sites: dropped nested folders read every batch, empty folders and mixed loose files survive',async()=>{
+   const entry=(name:string)=>({isFile:true,isDirectory:false,fullPath:'/'+name,file:(done:(file:File)=>void)=>done(file(name.split('/').at(-1)!))});

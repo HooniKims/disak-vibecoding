@@ -1,0 +1,111 @@
+[p2 "해피 패밀리 AI 챌린지 · 함께 만드는 교실" | space "1107h p2 배포본 오후 미리보기"(22): 2 managed, 0 untracked — p1 "해피 패밀리 AI 챌린지 · 함께 만드는 교실", p2* "해피 패밀리 AI 챌린지 · 함께 만드는 교실"]
+root
+  container
+    container
+      text "해피 패밀리 AI 챌린지"
+      text "다음 여정을 향해"
+      image
+    status
+      text "→"
+      text "선생님이 넘겨요"
+    container
+      iframe [ref=9]
+        root
+          container "YouTube 동영상 플레이어"
+            video [ref=12]
+            container [ref=21]
+              text "봅니다, 예"
+              text "HBM의 성능을 향상시키려면"
+          container
+            button "재생 컨트롤 숨기기" [ref=22, loc=css:button[aria-label="재생 컨트롤 숨기기"]]
+            container
+              container
+                container
+                  container
+                    anchor [ref=23, url=https://www.youtube.com/watch?v=u2DgXBmbaoo]
+                      text "SK하이닉스 메모리성장 드라마 '위대한 여정'"
+                    anchor [ref=24, loc=href:https://www.youtube.com/channel/UCltyil2FaQZZ4kUNinKkKmw, url=https://www.youtube.com/channel/UCltyil2FaQZZ4kUNinKkKmw]
+                      text "SK하이닉스 [SK hynix]"
+                  button [ref=25]
+                    image
+                container
+                  button "음소거" [ref=26, loc=css:button[aria-label="음소거"]]
+                    image "음소거"
+                      svg_root
+                  button "자막 사용 설정됨" [ref=27, loc=css:button[aria-label="자막 사용 설정됨"]]
+                    svg_root
+                  button "재생 설정" [ref=28, loc=css:button[aria-label="재생 설정"]]
+                    svg_root
+              container
+                button "10초 되감기" [ref=29, loc=css:button[aria-label="10초 되감기"]]
+                button "동영상 일시중지" [ref=30, loc=css:button[aria-label="동영상 일시중지"]]
+                  svg_root
+                button "10초 빨리 감기" [ref=31, loc=css:button[aria-label="10초 빨리 감기"]]
+              container
+                text "2:28"
+                text "/"
+                text "4:25"
+              button "전체 화면 열기" [ref=32, loc=css:button[aria-label="전체 화면 열기"]]
+                svg_root
+              slider "탐색 슬라이더" [ref=33, loc=role:slider[name="탐색 슬라이더"]]
+              container
+                container
+                  button "공유" [ref=34, loc=css:button[aria-label="공유"]]
+                    svg_root
+                  button "나중에 볼 동영상" [ref=35, loc=css:button[aria-label="나중에 볼 동영상"]]
+                    svg_root
+                container
+                  button "동영상 더보기" [ref=36, loc=css:button[aria-label="동영상 더보기"]]
+                    text "동영상 더보기"
+                    image
+                  anchor "YouTube에서 보기" [ref=37, loc=css:a[aria-label="YouTube에서 보기"], url=https://www.youtube.com/watch?v=u2DgXBmbaoo]
+                    image
+                      svg_root
+      paragraph
+        anchor [ref=10, loc=href:https://www.youtube.com/watch?v=u2DgXBmbaoo&t=140s, url=https://www.youtube.com/watch?v=u2DgXBmbaoo&t=140s]
+          text "SK하이닉스 공식"
+          text "·"
+          text "위대한 여정"
+        text "·"
+        text "2"
+        text ":"
+        text "20"
+        text "~"
+        text "4"
+        text ":"
+        text "25"
+      button [ref=11]
+        text "영상 건너뛰기"
+      text "영상 화면에서는 배경 음악이 멈춰요."
+    container
+      anchor [ref=1, loc=href:/preview, url=https://hy.alluser.kr/preview]
+        text "수업으로"
+      combobox "모션 장면 선택" [ref=2, loc=css:select[aria-label="모션 장면 선택"]]
+        text "다음 여정을 향해 · 125초"
+      button [ref=3]
+        text "재생"
+      container
+        text "0"
+        text "초 /"
+        text "125"
+        text "초"
+      button [ref=4]
+        text "◀ 이전"
+      button [ref=5]
+        text "눌러요"
+        text "다음 이야기로 ▶"
+      container
+        text "장면"
+        text "1"
+        text "/"
+        text "1"
+        text "· 이야기"
+        text "15"
+        text "/"
+        text "19"
+      button [ref=6]
+        text "소리 켜기"
+      button [ref=7]
+        text "동작 줄이기"
+  anchor [ref=8]
+    image

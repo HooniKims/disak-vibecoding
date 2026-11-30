@@ -1,0 +1,115 @@
+{
+  "initial": {
+    "tip": "내 역할은 기획친구의 선택도 함께 들어요.",
+    "selected": [
+      "기획"
+    ],
+    "buttons": [
+      {
+        "text": "기획",
+        "pressed": "true"
+      },
+      {
+        "text": "디자인",
+        "pressed": "false"
+      },
+      {
+        "text": "개발",
+        "pressed": "false"
+      },
+      {
+        "text": "발표",
+        "pressed": "false"
+      }
+    ],
+    "friends": []
+  },
+  "firstBlocked": {
+    "tip": "내 역할은 기획친구의 선택도 함께 들어요.",
+    "selected": [
+      "기획"
+    ],
+    "buttons": [
+      {
+        "text": "기획",
+        "pressed": "true"
+      },
+      {
+        "text": "디자인",
+        "pressed": "false"
+      },
+      {
+        "text": "개발",
+        "pressed": "false"
+      },
+      {
+        "text": "발표",
+        "pressed": "false"
+      }
+    ],
+    "friends": []
+  },
+  "all": {
+    "tip": "내 역할은 기획·디자인·개발·발표친구의 선택도 함께 들어요.",
+    "selected": [
+      "기획",
+      "디자인",
+      "개발",
+      "발표"
+    ],
+    "buttons": [
+      {
+        "text": "기획",
+        "pressed": "true"
+      },
+      {
+        "text": "디자인",
+        "pressed": "true"
+      },
+      {
+        "text": "개발",
+        "pressed": "true"
+      },
+      {
+        "text": "발표",
+        "pressed": "true"
+      }
+    ],
+    "friends": []
+  },
+  "boldAll": [
+    "기획",
+    "디자인",
+    "개발",
+    "발표"
+  ],
+  "final": {
+    "tip": "내 역할은 개발친구의 선택도 함께 들어요.",
+    "selected": [
+      "개발"
+    ],
+    "buttons": [
+      {
+        "text": "기획",
+        "pressed": "false"
+      },
+      {
+        "text": "디자인",
+        "pressed": "false"
+      },
+      {
+        "text": "개발",
+        "pressed": "true"
+      },
+      {
+        "text": "발표",
+        "pressed": "false"
+      }
+    ],
+    "friends": []
+  },
+  "boldFinal": [
+    "개발"
+  ],
+  "othersUnchanged": true
+}

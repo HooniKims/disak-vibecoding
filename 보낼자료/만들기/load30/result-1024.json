@@ -1,0 +1,115 @@
+{
+ "classId": "60fc3919-7827-4259-8265-8548c3a7c10e",
+ "startedAt": "2026-10-24T06:52:34.358Z",
+ "errors": [],
+ "teacherUserId": "30527286-03c1-4976-beee-58f81e989486",
+ "roster": 30,
+ "enter": {
+  "wallMs": 1656,
+  "entered": 30,
+  "latency": {
+   "n": 30,
+   "p50": 1099,
+   "p95": 1151,
+   "max": 1153
+  },
+  "subscribed": 30,
+  "subscribeLatency": {
+   "n": 30,
+   "p50": 329,
+   "p95": 373,
+   "max": 431
+  }
+ },
+ "save": {
+  "wallMs": 1757,
+  "ok": 90,
+  "expected": 90,
+  "latency": {
+   "n": 90,
+   "p50": 425,
+   "p95": 1403,
+   "max": 1570
+  }
+ },
+ "hbm": {
+  "wallMs": 12270,
+  "ok": 300,
+  "cooldown": 0,
+  "other": 0,
+  "latency": {
+   "n": 300,
+   "p50": 24,
+   "p95": 33,
+   "max": 88
+  },
+  "finalCount": 300,
+  "roomEventsPerStudent": {
+   "n": 30,
+   "p50": 173,
+   "p95": 173,
+   "max": 173
+  },
+  "signalsPerStudent": {
+   "n": 30,
+   "p50": 1,
+   "p95": 1,
+   "max": 1
+  }
+ },
+ "realtime": {
+  "teacherEvents": 0,
+  "studentEvents": {
+   "n": 30,
+   "p50": 173,
+   "p95": 185,
+   "max": 185
+  }
+ },
+ "workbook": {
+  "status": 200,
+  "ms": 14608,
+  "ok": 30,
+  "failed": 0,
+  "saved": 30,
+  "sample": [
+   {
+    "step": 1,
+    "summary": "버리는 날 아침에 무엇을 버릴지 헷갈려요."
+   }
+  ]
+ },
+ "anonUserIds": [
+  "2fecc621-f664-4319-b325-a9f9d5f70536",
+  "a8b360b9-65c5-426e-98d1-1235d50b8b56",
+  "209c2150-df24-4a85-901a-4aeb627c9c14",
+  "91a22ea4-c170-4710-95d9-cec86f563b28",
+  "70560479-128c-457e-a1b3-79c834d1fdef",
+  "fb135e7c-c6b4-444f-a065-6b7c4cc75276",
+  "db7733bb-adce-408a-b3a1-dc2481f220bc",
+  "e8ec46b7-c00a-46c3-b64b-a9488ac8368f",
+  "d7c51b86-f817-4c62-ae63-d5a576367957",
+  "9f318935-5aa7-4343-a959-fe7cefc1c1fd",
+  "e9300696-9867-4cf1-aa86-ce432921c643",
+  "4429467f-971c-4df5-9d26-3f8bc2159154",
+  "51611dd8-bde7-477e-ac29-4a75f7788647",
+  "631dc9b8-6c49-49ed-b277-af75dde192de",
+  "6d8e25e1-82dd-4a8f-bb34-d6070249b7e9",
+  "60add3f7-10e2-46e2-a9b3-dc13dbda6e2e",
+  "5f28676a-6f97-463a-9bba-60657857be27",
+  "15a3bf55-fe90-4b45-a7ca-67f12223ca03",
+  "f186a27d-a932-47d5-83d3-8e896d27ff51",
+  "f15d84cc-a561-4337-bdf4-342038c6014f",
+  "5da778ad-d6da-48f1-9e97-5e147355fc4d",
+  "9a7e7347-ee39-426a-8542-aa721d07f4ec",
+  "33e371df-4736-4a26-8445-1eaf4213940a",
+  "25bdd09a-0aeb-4d22-96c8-716af4bdc2dd",
+  "e6cc0ca9-ad1f-4b6b-ae42-6e043ee121e5",
+  "08a1c2c7-e016-4010-849d-59c1e29c2c3d",
+  "474fa634-d2f1-4c21-ac3d-602532d414b3",
+  "757eea80-c5af-4d61-a30a-0075ee1f37f6",
+  "b14c4595-d1fd-4390-81fd-550f7287c370",
+  "57ad9812-48b4-4259-a451-f9c27c165fe8"
+ ],
+ "finishedAt": "2026-10-24T06:53:16.611Z"
+}

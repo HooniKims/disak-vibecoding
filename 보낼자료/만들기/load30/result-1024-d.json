@@ -1,0 +1,421 @@
+{
+ "classId": "60fc3919-7827-4259-8265-8548c3a7c10e",
+ "startedAt": "2026-10-24T07:07:35.424Z",
+ "errors": [],
+ "teacherUserId": "1d7c3e61-d8a8-4eec-b031-a9aa92979420",
+ "roster": 30,
+ "enter": {
+  "wallMs": 1160,
+  "entered": 30,
+  "latency": {
+   "n": 30,
+   "p50": 662,
+   "p95": 753,
+   "max": 759
+  },
+  "subscribed": 30,
+  "subscribeLatency": {
+   "n": 30,
+   "p50": 316,
+   "p95": 329,
+   "max": 343
+  }
+ },
+ "save": {
+  "wallMs": 1800,
+  "ok": 90,
+  "expected": 90,
+  "latency": {
+   "n": 90,
+   "p50": 347,
+   "p95": 1493,
+   "max": 1670
+  }
+ },
+ "hbm": {
+  "wallMs": 12255,
+  "ok": 300,
+  "cooldown": 0,
+  "other": 0,
+  "latency": {
+   "n": 300,
+   "p50": 21,
+   "p95": 36,
+   "max": 124
+  },
+  "finalCount": 1200,
+  "roomEventsPerStudent": {
+   "n": 30,
+   "p50": 0,
+   "p95": 0,
+   "max": 0
+  },
+  "signalsPerStudent": {
+   "n": 30,
+   "p50": 11,
+   "p95": 11,
+   "max": 11
+  },
+  "projector": {
+   "reads": 16,
+   "sends": 10,
+   "minSendGapMs": 1000.1308749999989
+  },
+  "students": [
+   {
+    "id": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "name": "시험가온",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "name": "시험나래",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "name": "시험다온",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "55093697-c573-4d15-8508-386aae613d70",
+    "name": "시험라온",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "name": "시험마루",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "name": "시험바다",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "name": "시험새봄",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "name": "시험아라",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "name": "시험여울",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "name": "시험온유",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "name": "시험이든",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "name": "시험자람",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "name": "시험초롱",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "name": "시험하루",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "name": "시험해솔",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "name": "시험누리",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "name": "시험도담",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "name": "시험보라",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "name": "시험소담",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "name": "시험우주",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "name": "시험윤슬",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "name": "시험지음",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "name": "시험채움",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "name": "시험푸름",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "name": "시험한결",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "name": "시험해봄",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "name": "시험희망",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "name": "시험가람",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "name": "시험나은",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "name": "시험도윤",
+    "lastCount": 1200,
+    "lastBroadcastCount": 1200,
+    "broadcasts": 11,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   }
+  ]
+ },
+ "realtime": {
+  "teacherEvents": 0,
+  "teacherLast": 1200,
+  "teacherSignals": 12,
+  "teacherStatus": [
+   "SUBSCRIBED",
+   "CLOSED"
+  ],
+  "studentLastCount": {
+   "n": 30,
+   "p50": 1200,
+   "p95": 1200,
+   "max": 1200
+  },
+  "studentEvents": {
+   "n": 30,
+   "p50": 0,
+   "p95": 12,
+   "max": 12
+  }
+ },
+ "anonUserIds": [
+  "ef623fa6-3587-417d-ad98-44d10fa7ed8b",
+  "be5c4072-9ff5-4443-ad90-47b816f25aff",
+  "aebff78c-dd56-4af7-8867-9ba66428c68e",
+  "34ba3b6c-a01a-4427-a173-e1353460a3bd",
+  "d5082449-efb8-4a1a-bd67-5a2c633574fc",
+  "938af6c9-c4b2-4312-8633-38a8d1515588",
+  "3a450544-6c33-4eb8-ab0e-7b1466e18974",
+  "f64a0ada-f154-4597-bde2-19e9890a7808",
+  "ac9c841e-74dd-474a-aa85-83a79d7d6ea0",
+  "0c91459c-fd42-49a1-a7fd-607a3e6649c3",
+  "24e624e3-640c-4f18-bb1e-680bea6a4339",
+  "601dea7a-c029-4895-b87c-c0a42dacca3c",
+  "1792b1bf-283e-461b-96ca-8cf38c5d3255",
+  "d4a049c0-a9ae-490a-bcdd-f579f90724a1",
+  "fe7d17de-2453-4489-9a2e-fbca8e8088ee",
+  "3a2b3fb7-94ea-4437-beff-16cc68028fe0",
+  "5a0f5e7d-9dd6-4f69-afd6-7b6c3f3759d3",
+  "6f916fba-bc2f-4827-9afe-7c5cfde28995",
+  "81110591-ed74-4d52-b19d-d63e3e259e9a",
+  "7c8aefae-9f83-4b57-8d76-be7f959c5013",
+  "86cda242-9072-4c34-83cd-fd2bd2ccffde",
+  "f0117c88-e0dc-4238-829f-7846f40cdd6e",
+  "9ad22b3d-2525-4243-b00a-ad67bc34e669",
+  "37aac732-392f-4543-8179-1266317214d1",
+  "0ec92616-7bf4-4855-abc7-313849d37033",
+  "89b51d47-05e2-45ff-9f1d-fd56069ea293",
+  "9bb13270-a275-436b-950c-583122a47c5e",
+  "de722f76-70d9-4997-915a-95424da40038",
+  "7b79f30b-1be5-4208-9532-b43205a07d2d",
+  "64638bc8-cd9b-4fcf-8117-eed3140a186c"
+ ],
+ "finishedAt": "2026-10-24T07:08:02.525Z"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "python3",
+      "/Users/hoonikim/.codex/skills/humanize-korean/scripts/verify_gates.py",
+      "--before",
+      "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/_workspace/2026-11-14-007-622e/01_input.txt",
+      "--after",
+      "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/_workspace/2026-11-14-007-622e/final.md",
+      "--genre",
+      "essay",
+      "--json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "/Users/hoonikim/.npm/_npx/8058825fd5d17cc7/node_modules/@nomadamas/k-skill/bin/k-skill.js",
+      "instruct",
+      "korean-humanizer"
+    ],
+    "exit_code": 0,
+    "analytics_disabled": true
+  },
+  {
+    "command": [
+      "node",
+      "/Users/hoonikim/.npm/_npx/8058825fd5d17cc7/node_modules/@nomadamas/k-skill/bin/k-skill.js",
+      "instruct",
+      "korean-spell-check"
+    ],
+    "exit_code": 0,
+    "analytics_disabled": true
+  },
+  {
+    "command": [
+      "node",
+      "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/_workspace/2026-11-14-007-622e/patina-local-review.mjs"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python3",
+      "/Volumes/exDisk/AI-Work/261019_디싹_바이브코딩/_workspace/2026-11-14-007-622e/verify-revision.py"
+    ],
+    "exit_code": 0
+  }
+]

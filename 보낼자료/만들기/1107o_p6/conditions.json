@@ -1,0 +1,52 @@
+[
+  {
+    "name": "saved text",
+    "values": [
+      "[저장 글 유지]",
+      "",
+      ""
+    ],
+    "notice": "",
+    "api": []
+  },
+  {
+    "name": "draft text",
+    "values": [
+      "[초안 글 유지]",
+      "",
+      ""
+    ],
+    "notice": "",
+    "api": []
+  },
+  {
+    "name": "missing 1",
+    "values": [
+      "",
+      "",
+      ""
+    ],
+    "notice": "1~3단계 팀 기록을 먼저 저장하면 AI가 이 칸을 채워 줘요.",
+    "api": []
+  },
+  {
+    "name": "missing 2",
+    "values": [
+      "",
+      "",
+      ""
+    ],
+    "notice": "1~3단계 팀 기록을 먼저 저장하면 AI가 이 칸을 채워 줘요.",
+    "api": []
+  },
+  {
+    "name": "missing 3",
+    "values": [
+      "",
+      "",
+      ""
+    ],
+    "notice": "1~3단계 팀 기록을 먼저 저장하면 AI가 이 칸을 채워 줘요.",
+    "api": []
+  }
+]

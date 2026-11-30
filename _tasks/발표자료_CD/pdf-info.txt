@@ -1,0 +1,31 @@
+Title:           해피 패밀리 AI 챌린지 · 함께 만드는 교실
+Creator:         Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+Producer:        Skia/PDF m156
+CreationDate:    Fri Nov 13 22:51:09 2026 KST
+ModDate:         Fri Nov 13 22:51:09 2026 KST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           7
+Encrypted:       no
+Page    1 size:  906.96 x 510 pts
+Page    1 rot:   0
+Page    2 size:  906.96 x 510 pts
+Page    2 rot:   0
+Page    3 size:  906.96 x 510 pts
+Page    3 rot:   0
+Page    4 size:  906.96 x 510 pts
+Page    4 rot:   0
+Page    5 size:  906.96 x 510 pts
+Page    5 rot:   0
+Page    6 size:  906.96 x 510 pts
+Page    6 rot:   0
+Page    7 size:  906.96 x 510 pts
+Page    7 rot:   0
+File size:       456458 bytes
+Optimized:       no
+PDF version:     1.4

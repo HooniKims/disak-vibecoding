@@ -1,0 +1,300 @@
+[p1 "해피 패밀리 AI 챌린지 · 함께 만드는 교실" | space "전체테스트 1113"(48): 1 managed, 0 untracked — p1* "해피 패밀리 AI 챌린지 · 함께 만드는 교실"]
+root
+  container
+    anchor [ref=12, loc=href:/classroom?week=2, url=https://hy.alluser.kr/classroom?week=2]
+      text "행복한 AI 만들기"
+      text "우리의 선택이, 작품으로."
+    button [ref=13]
+      text "선생님 화면으로 돌아가기"
+    button [ref=14]
+      text "내 웹페이지 올리기"
+    button [ref=15]
+      text "도우미"
+      text "켜기"
+    anchor [ref=16, loc=href:/preview/motion?live, url=https://hy.alluser.kr/preview/motion?live]
+      text "선생님 프로젝터 화면 ↗"
+  container
+    button [ref=17]
+      text "게임·함께 만들기"
+    button [ref=18]
+      text "우리 팀 공간"
+    button [ref=19]
+      text "우리 반 모아 보기"
+    button [ref=20]
+      text "우리 앱 전시"
+    button [ref=21]
+      text "나의 기록장"
+    button [ref=22]
+      text "이야기 질문"
+  container
+    text "수업 주차"
+    combobox "수업 주차" [ref=23, loc=css:select[aria-label="수업 주차"]]
+      text "2주차"
+  container
+    text "선생님 화면을 봐요"
+    text "·"
+    text "선생님이 넘겨요"
+    paragraph
+      image
+      text "9"
+      text "팀 ·"
+      text "테스트학생"
+      text "의 생각"
+    button [ref=43]
+      text "내 캐릭터 바꾸기"
+    heading
+      text "우리 팀 공간"
+    paragraph
+      text "오늘은 내가 결정하고, 직접 확인해요."
+    container
+      container
+        button [ref=44]
+          text "1"
+          text "불편한 순간 찾기"
+          text "기획"
+          text "·"
+          text "생각을 남겨요"
+        button [ref=45]
+          text "2"
+          text "꼭 넣을 것 고르기"
+          text "기획"
+          text "·"
+          text "생각을 남겨요"
+        button [ref=46]
+          text "3"
+          text "화면과 버튼 정하기"
+          text "디자인"
+          text "·"
+          text "생각을 남겨요"
+        button [ref=47]
+          text "4"
+          container
+            text "AI와 만들고 고치기"
+            container
+              text "개발"
+              text "·"
+              text "생각을 남겨요"
+        button [ref=48]
+          text "5"
+          container
+            text "약속대로 되는지 눌러 보기"
+            container
+              text "모두"
+              text "·"
+              text "생각을 남겨요"
+        button [ref=49]
+          text "6"
+          container
+            text "우리 앱과 선택 보여 주기"
+            container
+              text "발표"
+              text "·"
+              text "생각을 남겨요"
+        container
+          text "내 역할은"
+          text "기획"
+          text "친구의 선택도 함께 들어요."
+        container
+          heading
+            text "내 역할 고르기"
+          paragraph
+            text "맡을 역할을 골라요. 여러 개 골라도 되고, 하나는 꼭 남겨요."
+          container
+            button [ref=50]
+              text "기획"
+              text "✓"
+            button [ref=51]
+              text "디자인"
+            button [ref=52]
+              text "개발"
+            button [ref=53]
+              text "발표"
+          status
+            text "내 역할을 바꿨어요 ✓"
+        container
+          container [ref=54]
+            text "역할은 이렇게 나눠요"
+          container
+            paragraph
+              text "기획"
+              text ":"
+              text "우리 팀이 풀 불편을 함께 고르도록 이야기를 이끌어요. 1·2단계 팀 기록을 챙겨요."
+            paragraph
+              text "디자인"
+              text ":"
+              text "화면에 무엇을 어디에 둘지 의견을 모아요. 3단계 팀 기록을 챙겨요."
+            paragraph
+              text "개발"
+              text ":"
+              text "AI에게 부탁하고 나온 화면을 확인해요. 4단계 팀 기록을 챙겨요."
+            paragraph
+              text "발표"
+              text ":"
+              text "우리 앱과 고른 이유를 소개해요. 6단계 팀 기록을 챙겨요."
+            paragraph
+              text "팀 기록은 누구나 쓸 수 있어요. 같이 이야기한 다음 한 사람이 '함께 쓰기'를 누르고 정리해요."
+      container
+        paragraph
+          text "1"
+          text "단계 · 정리 담당"
+          text "기획"
+        heading
+          text "불편한 순간 찾기"
+        paragraph
+          text "예:"
+          text "과제 날짜를 잊어 준비를 못 했어요."
+        container
+          container [ref=55]
+            text "주제가 안 떠오르면?"
+          container
+            paragraph
+              text "비슷하게 겪은 일이 있는지 떠올리고, 내 경험으로 바꿔 써요."
+            container
+              button [ref=56]
+                text "급식 줄이 어디서 시작하는지 헷갈려요."
+              button [ref=57]
+                text "과제 마감 날짜를 잊어버려요."
+              button [ref=58]
+                text "잃어버린 물건을 어디서 찾을지 몰라요."
+              button [ref=59]
+                text "체육복을 챙기는 날을 자꾸 잊어요."
+              button [ref=60]
+                text "방과 후 수업 교실을 찾기 어려워요."
+              button [ref=61]
+                text "동아리 신청 날짜와 자리를 놓쳐요."
+              button [ref=62]
+                text "수업 준비물을 빠뜨리고 와요."
+              button [ref=63]
+                text "바뀐 시간표를 늦게 확인해요."
+        status
+          text "저장한 기록을 보고 있어요."
+        group [ref=64]
+          container
+            text "내 생각"
+            text "언제 무엇이 불편했는지 한 장면으로 써요."
+            textbox [ref=65, loc=css:textarea[placeholder="예: 급식 줄이 길어서 점심시간이 짧아요."]]
+              text "점검1113 과제 마감 날짜를 잊어 준비를 못 했어요."
+          container
+            container
+              text "내가 결정한 것"
+              text "그 불편을 풀어 줄 앱을 한 줄로 써요."
+              textbox [ref=66, loc=css:input[placeholder="예: 줄 서는 순서를 알려 주는 앱"]]
+                text "점검1113 과제 날짜와 준비물을 보여 주는 앱"
+            container
+              text "그렇게 고른 이유"
+              text "왜 이 불편을 골랐는지 써요."
+              textbox [ref=67, loc=css:input[placeholder="예: 우리 반이 매일 겪는 일이에요."]]
+                text "점검1113 준비물을 미리 챙기고 싶어요."
+          container
+            container [ref=68]
+              text "✨"
+              text "AI 도움 받기"
+              text "닫기 ▴"
+            container
+              paragraph
+                text "무엇을 쓸지 막막하면 아래에서 하나를 골라 눌러요. AI가 대신 써 주지는 않아요. 내 생각을 떠올리도록 도와줘요."
+              container
+                container
+                  button [ref=69]
+                    text "무엇을 써야 할지 모르겠어요"
+                  text "AI가 질문을 하며 무엇을 쓸지 떠올리도록 도와줘요."
+                container
+                  button [ref=70]
+                    text "예시를 보여 줘요"
+                  text "다른 주제로 쓴 짧은 글을 예시로 보여 줘요."
+              container
+                button [ref=71]
+                  text "내 단어로 문장 만들기"
+                paragraph
+                  text "세 칸에 생각나는 단어만 써도 돼요. 누르면 AI가 문장으로 만들어 줘요."
+                status
+              container
+                text "궁금한 점을 직접 물어봐도 돼요"
+                textbox [ref=72, loc=css:input[placeholder="예: 우리 앱을 누가 쓸지 모르겠어요."]]
+                  text "무엇을 써야 할지 모르겠어요"
+              button [ref=73]
+                text "물어보기"
+              status
+              paragraph
+                text "지금 수업 단계는 불편한 순간 찾기예요. 어떤 순간에 무엇이 불편했는지 한 장면으로 써 볼까요? 그 불편을 풀어 줄 앱을 한 줄로 적어 볼까요? 왜 이 �..."
+              text "AI 답은 참고만 해요. 내 말로 바꿔 써요."
+          text "30초, 해 보이기"
+          paragraph
+            text "불편했던 장면을 말해요."
+          container
+            checkbox [ref=74]
+            text "내가 직접 해 봤어요."
+          container [ref=75]
+            text "입력을 도와받았나요?"
+          container
+            text "누가 도와줬는지, 내가 직접 확인했는지가 기록장 PDF에 남아요. 이름을 적었다면 아래에서 직접 확인해요."
+            container
+              text "입력 도우미 이름"
+              textbox [ref=76, loc=css:input[placeholder="예: 선생님"]]
+                text "예: 선생님"
+            container
+              checkbox [ref=77]
+              text "테스트학생"
+              text "이 내용을 직접 확인했어요."
+          container
+            checkbox [ref=78]
+            text "다 썼어요."
+            text "체크하고 저장하면 선생님의 '우리 반 모아 보기'에서 다 쓴 사람 수에 포함돼요."
+          button [ref=79]
+            text "내 기록 저장하기 ✓"
+        container
+          paragraph
+            text "1단계 마무리"
+          heading
+            text "우리 팀 주제 정하기"
+          paragraph
+            text "각자 쓴 불편을 읽고 함께 하나를 골라요. 기획 담당 친구가 눌러 우리 팀 주제로 정해요."
+          container
+            image
+            text "나 ·"
+            text "테스트학생"
+            paragraph
+              text "점검1113 과제 마감 날짜를 잊어 준비를 못 했어요."
+            button [ref=80]
+              text "우리 팀 주제예요"
+              text "✓"
+          text "우리 팀 주제"
+          paragraph
+            text "점검1113 과제 마감 날짜를 잊어 준비를 못 했어요."
+          text "우리 반 모아 보기에도 이 주제가 보여요. 내 글은 그대로 남아요."
+          button [ref=81]
+            text "눌러요"
+            text "2단계 · 꼭 넣을 것 고르기로 →"
+      container
+        container
+          heading
+            text "우리 팀 웹페이지"
+          paragraph
+            text "친구 페이지를 열어 눌러 보고, 이상한 곳이 있으면 그 친구에게 알려 줘요."
+          unordered_list
+            list_item
+              image
+              text "나 ·"
+              text "테스트학생"
+              text "아직 올리지 않았어요."
+        heading
+          text "친구의 생각"
+        heading
+          text "나에게 온 의견"
+        text "아직 받은 의견이 없어요."
+  container
+    text "코드는? AI가! 결정은? 내가!"
+    text "내 생각을 저장하고, 직접 확인해요."
+  container "약관 및 방침"
+    anchor [ref=41, loc=href:/terms, url=https://hy.alluser.kr/terms]
+      text "이용약관"
+    anchor [ref=42, loc=href:/privacy, url=https://hy.alluser.kr/privacy]
+      text "개인정보처리방침"
+    text "개인정보 보호책임자"
+    text "김형훈 교사"
+    text "("
+    text "등촌중학교"
+    text ") · 문의"
+    text "02-6380-8339"
+    text "·"
+    text "(메일 주소)"

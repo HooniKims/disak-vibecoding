@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "five_strings": true,
+    "exact_success": true,
+    "other_four_unchanged": true,
+    "gate_body_matches": true,
+    "backup_preserved": true
+  },
+  "all_pass": true
+}

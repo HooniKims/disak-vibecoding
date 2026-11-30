@@ -1,0 +1,154 @@
+[
+  {
+    "stage": "불편한 순간 찾기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  },
+  {
+    "stage": "꼭 넣을 것 고르기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      },
+      {
+        "status": 200,
+        "url": "https://hy.alluser.kr/assets/v3/avatars/15-laptop.webp"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_room"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  },
+  {
+    "stage": "화면과 버튼 정하기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  },
+  {
+    "stage": "AI와 만들고 고치기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  },
+  {
+    "stage": "약속대로 되는지 눌러 보기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_publication"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  },
+  {
+    "stage": "우리 앱과 선택 보여 주기",
+    "responses": [
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_students"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_workspace"
+      },
+      {
+        "status": 200,
+        "url": "https://lugztjdlibhhsfqteacp.supabase.co/rest/v1/v3_entries"
+      }
+    ],
+    "errors": [],
+    "logs": [],
+    "console": []
+  }
+]

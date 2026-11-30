@@ -1,0 +1,33 @@
+{
+  "unsafe": {
+    "links": [
+      "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link?v=1794031904508",
+      "https://example.org/1107k-nara?v=1794031904508"
+    ],
+    "rows": [
+      {
+        "text": "나 · 가온https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link ↗",
+        "linked": true
+      },
+      {
+        "text": "나래https://example.org/1107k-nara ↗",
+        "linked": true
+      },
+      {
+        "text": "다온아직 올리지 않았어요.",
+        "linked": false
+      },
+      {
+        "text": "라온아직 올리지 않았어요.",
+        "linked": false
+      }
+    ]
+  },
+  "beforeClick": 1794031904824,
+  "clicked": {
+    "url": "https://example.org/1107k-nara?v=1794031906181",
+    "v": "1794031906181",
+    "openerNull": true
+  },
+  "fresh": true
+}

@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "six_strings": true,
+    "only_approved_edit": true,
+    "numeric_values": true,
+    "terms_preserved": true,
+    "time_uncertainty": true,
+    "creation_condition": true,
+    "review_required": true,
+    "retry_and_negation": true,
+    "haeyo": true,
+    "one_summary": true,
+    "final_body_matches": true
+  },
+  "all_pass": true,
+  "before_chars_including_whitespace": 218,
+  "after_chars_including_whitespace": 217,
+  "after_chars_excluding_whitespace": 170,
+  "changed_items": [
+    4
+  ]
+}

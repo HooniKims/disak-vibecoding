@@ -1,0 +1,28 @@
+{
+  "info": {
+    "title": "품사 게임",
+    "description": "품사를 맞혀 보는 게임이에요.",
+    "button": "품사 게임 열기 ↗",
+    "href": "https://hoonikims.github.io/korean-Gweohon/",
+    "target": "_blank",
+    "rel": "noopener noreferrer",
+    "cardRect": {
+      "x": 61.3984375,
+      "y": 1561.5,
+      "width": 394.734375,
+      "height": 206.3984375,
+      "top": 1561.5,
+      "right": 456.1328125,
+      "bottom": 1767.8984375,
+      "left": 61.3984375
+    },
+    "overflow": false,
+    "cardIndex": 0
+  },
+  "opened": {
+    "url": "https://hoonikims.github.io/korean-Gweohon/",
+    "title": "품사 괴혼",
+    "hasContent": true,
+    "openerNull": true
+  }
+}

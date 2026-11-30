@@ -1,0 +1,34 @@
+{
+  "team": {
+    "links": [
+      "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link?v=1794031807606",
+      "https://example.org/1107k-nara?v=1794031807606"
+    ],
+    "self": true
+  },
+  "gallery": {
+    "input": "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link",
+    "links": [
+      "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link?v=1794031807654",
+      "https://example.org/1107k-nara?v=1794031807654"
+    ]
+  },
+  "teacher": {
+    "found": true,
+    "text": "1팀https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link ↗학생별 웹페이지가온 · https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link ↗나래 · https://example.org/1107k-nara ↗다온 · 아직 올리지 않았어요.라온 · 아직 올리지 않았어요.공개숨기기주제 힌트 끄기가온 · 기획기기 1개1팀2팀3팀4팀5팀6팀7팀8팀기기 해제기록 삭제나래 · 디자인기기 1개1팀2팀3팀4팀5팀6팀7팀8팀기기 해제기록 삭제다온 · 개발기기 0개1팀2팀3팀4팀5팀6팀7팀8팀기기 해제기록 삭제라온 · 발표기기 0개1팀2팀3팀4팀5팀6팀7팀8팀기기 해제기록 삭제",
+    "links": [
+      {
+        "text": "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link ↗",
+        "href": "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link?v=1794031807738"
+      },
+      {
+        "text": "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link ↗",
+        "href": "https://example.com/1107k-gaon-v2-long-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-linklong-link?v=1794031807739"
+      },
+      {
+        "text": "https://example.org/1107k-nara ↗",
+        "href": "https://example.org/1107k-nara?v=1794031807739"
+      }
+    ]
+  }
+}

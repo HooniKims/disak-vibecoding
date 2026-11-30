@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "15_strings": true,
+    "only_two_edits": true,
+    "numbers_preserved": true,
+    "name_preserved": true,
+    "teacher_priority_copy_preserved": true,
+    "checkmarks_preserved": true,
+    "other_13_unchanged": true,
+    "matches_gate_body": true
+  },
+  "all_pass": true
+}

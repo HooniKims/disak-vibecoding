@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "path": "/v3/games/reaction",
+      "title": "반응 속도 · 내가 만드는 첫 앱",
+      "heading": "반응 속도",
+      "buttons": [
+        "크게 보기",
+        "읽어 주기",
+        "소리 켜기",
+        "시작하기",
+        "내 부탁 복사하기",
+        "내 결정 남기기"
+      ],
+      "bodyPresent": true
+    },
+    {
+      "path": "/v3/games/mole",
+      "title": "두더지 잡기 · 내가 만드는 첫 앱",
+      "heading": "두더지 잡기",
+      "buttons": [
+        "크게 보기",
+        "읽어 주기",
+        "소리 켜기",
+        "·",
+        "·",
+        "·",
+        "·",
+        "·"
+      ],
+      "bodyPresent": true
+    },
+    {
+      "path": "/v3/games/dodge",
+      "title": "떨어지는 것 피하기 · 내가 만드는 첫 앱",
+      "heading": "떨어지는 것 피하기",
+      "buttons": [
+        "크게 보기",
+        "읽어 주기",
+        "소리 켜기",
+        "← 왼쪽",
+        "시작하기",
+        "오른쪽 →",
+        "내 부탁 복사하기",
+        "내 결정 남기기"
+      ],
+      "bodyPresent": true
+    },
+    {
+      "path": "/v3/games/number",
+      "title": "숫자 맞히기 · 내가 만드는 첫 앱",
+      "heading": "숫자 맞히기",
+      "buttons": [
+        "크게 보기",
+        "읽어 주기",
+        "소리 켜기",
+        "맞혀 보기",
+        "다시 하기",
+        "내 부탁 복사하기",
+        "내 결정 남기기"
+      ],
+      "bodyPresent": true
+    }
+  ],
+  "returned": {
+    "path": "/preview",
+    "view": "우리 팀 공간",
+    "preview": true
+  }
+}

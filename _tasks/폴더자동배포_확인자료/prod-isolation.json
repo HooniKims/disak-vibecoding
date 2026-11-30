@@ -1,0 +1,28 @@
+{
+ "probe": {
+  "status": "done",
+  "error": null
+ },
+ "probeResult": {
+  "id": "uid=10001(build) gid=10001(build)",
+  "ulimit_u": "256",
+  "proc1_environ": "ERR EACCES",
+  "docker_sock": "false",
+  "write_app": "ERR EROFS",
+  "work_list": "ERR EACCES",
+  "iptables_as_build": "iptables v1.8.13 (nf_tables): Could not fetch rule set generation id: Permission denied (you must be root)\nrc=4",
+  "gateway": "172.27.x.x",
+  "env_keys": "BASE_URL,BROWSERSLIST_IGNORE_OLD_DATA,CI,COLOR,EDITOR,GENERATE_SOURCEMAP,HOME,INIT_CWD,NEXT_TELEMETRY_DISABLED,NODE,NODE_ENV,NODE_OPTIONS,OLDPWD,PATH,PUBLIC_URL,PWD,SHLVL,TMPDIR,npm_command,npm_config",
+  "df_work": "tmpfs                      768         3       765   0% /work",
+  "mem_limit": "1610612736",
+  "internet": "BLOCKED TimeoutError",
+  "dsm_lan": "BLOCKED TimeoutError",
+  "npm_direct": "BLOCKED TimeoutError",
+  "relay": "HTTP 200",
+  "relay_put": "HTTP 403",
+  "web": "BLOCKED TimeoutError",
+  "gateway_dsm": "BLOCKED TimeoutError",
+  "gateway_8090": "BLOCKED TimeoutError",
+  "npm_admin": "BLOCKED TimeoutError"
+ }
+}

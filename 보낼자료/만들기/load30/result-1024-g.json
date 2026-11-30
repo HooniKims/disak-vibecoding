@@ -1,0 +1,2285 @@
+{
+ "classId": "60fc3919-7827-4259-8265-8548c3a7c10e",
+ "startedAt": "2026-10-24T07:27:21.798Z",
+ "errors": [],
+ "teacherUserId": "0ac476c1-eeb9-43b9-8c4c-ed68fd0dfbae",
+ "roster": 30,
+ "enter": {
+  "wallMs": 3812,
+  "entered": 30,
+  "latency": {
+   "n": 30,
+   "p50": 603,
+   "p95": 656,
+   "max": 657
+  },
+  "subscribed": 30,
+  "subscribeLatency": {
+   "n": 30,
+   "p50": 315,
+   "p95": 339,
+   "max": 341
+  }
+ },
+ "save": {
+  "wallMs": 3166,
+  "ok": 90,
+  "expected": 90,
+  "latency": {
+   "n": 90,
+   "p50": 275,
+   "p95": 1096,
+   "max": 1626
+  }
+ },
+ "hbm": {
+  "wallMs": 12254,
+  "ok": 300,
+  "cooldown": 0,
+  "other": 0,
+  "latency": {
+   "n": 300,
+   "p50": 21,
+   "p95": 36,
+   "max": 69
+  },
+  "finalCount": 1800,
+  "roomEventsPerStudent": {
+   "n": 30,
+   "p50": 0,
+   "p95": 0,
+   "max": 0
+  },
+  "signalsPerStudent": {
+   "n": 30,
+   "p50": 9,
+   "p95": 9,
+   "max": 9
+  },
+  "projector": {
+   "reads": 16,
+   "sends": 9,
+   "minSendGapMs": 1001.8282499999987
+  },
+  "students": [
+   {
+    "id": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "name": "시험가온",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "name": "시험나래",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "name": "시험다온",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "55093697-c573-4d15-8508-386aae613d70",
+    "name": "시험라온",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "name": "시험마루",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "name": "시험바다",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "name": "시험새봄",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "name": "시험아라",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "name": "시험여울",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "name": "시험온유",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "name": "시험이든",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "name": "시험자람",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "name": "시험초롱",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "name": "시험하루",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "name": "시험해솔",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "name": "시험누리",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "name": "시험도담",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "name": "시험보라",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "name": "시험소담",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "name": "시험우주",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "name": "시험윤슬",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "name": "시험지음",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "name": "시험채움",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "name": "시험푸름",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "name": "시험한결",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "name": "시험해봄",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "name": "시험희망",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "name": "시험가람",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "name": "시험나은",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   },
+   {
+    "id": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "name": "시험도윤",
+    "lastCount": 1800,
+    "lastBroadcastCount": 1800,
+    "broadcasts": 10,
+    "segment": "hbm",
+    "fallbackReads": 1,
+    "converged": true
+   }
+  ]
+ },
+ "realtime": {
+  "teacherEvents": 90,
+  "teacherLast": 1800,
+  "teacherSignals": 11,
+  "teacherStatus": [
+   "SUBSCRIBED",
+   "CLOSED"
+  ],
+  "studentLastCount": {
+   "n": 30,
+   "p50": 1800,
+   "p95": 1800,
+   "max": 1800
+  },
+  "studentEvents": {
+   "n": 30,
+   "p50": 0,
+   "p95": 0,
+   "max": 0
+  }
+ },
+ "teamVisibility": {
+  "basis": "successful save response -> first matching row seen by another teammate",
+  "expected": 168,
+  "observed": 168,
+  "latency": {
+   "n": 168,
+   "p50": 975,
+   "p95": 3810,
+   "max": 4646
+  },
+  "students": [
+   {
+    "id": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "name": "시험가온",
+    "team": 1,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1102,
+     "p95": 1437,
+     "max": 1437
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "name": "시험나래",
+    "team": 1,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1047,
+     "p95": 2211,
+     "max": 2211
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "name": "시험다온",
+    "team": 1,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1025,
+     "p95": 2974,
+     "max": 2974
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "55093697-c573-4d15-8508-386aae613d70",
+    "name": "시험라온",
+    "team": 1,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 3189,
+     "p95": 4458,
+     "max": 4458
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "name": "시험마루",
+    "team": 2,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 681,
+     "p95": 4574,
+     "max": 4574
+    },
+    "polls": 4,
+    "restReads": 20
+   },
+   {
+    "id": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "name": "시험바다",
+    "team": 2,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1075,
+     "p95": 1227,
+     "max": 1227
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "name": "시험새봄",
+    "team": 2,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 554,
+     "p95": 4646,
+     "max": 4646
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "name": "시험아라",
+    "team": 2,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 483,
+     "p95": 841,
+     "max": 841
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "name": "시험여울",
+    "team": 3,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1554,
+     "p95": 4122,
+     "max": 4122
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "name": "시험온유",
+    "team": 3,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 560,
+     "p95": 1250,
+     "max": 1250
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "name": "시험이든",
+    "team": 3,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1031,
+     "p95": 1299,
+     "max": 1299
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "name": "시험자람",
+    "team": 3,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 3329,
+     "p95": 3501,
+     "max": 3501
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "name": "시험초롱",
+    "team": 4,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1245,
+     "p95": 1799,
+     "max": 1799
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "name": "시험하루",
+    "team": 4,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1995,
+     "p95": 2277,
+     "max": 2277
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "name": "시험해솔",
+    "team": 4,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 624,
+     "p95": 3586,
+     "max": 3586
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "name": "시험누리",
+    "team": 4,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1532,
+     "p95": 3619,
+     "max": 3619
+    },
+    "polls": 4,
+    "restReads": 20
+   },
+   {
+    "id": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "name": "시험도담",
+    "team": 5,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1824,
+     "p95": 1917,
+     "max": 1917
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "name": "시험보라",
+    "team": 5,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1973,
+     "p95": 1996,
+     "max": 1996
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "name": "시험소담",
+    "team": 5,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1145,
+     "p95": 3780,
+     "max": 3780
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "name": "시험우주",
+    "team": 5,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1410,
+     "p95": 3074,
+     "max": 3074
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "name": "시험윤슬",
+    "team": 6,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 699,
+     "p95": 3865,
+     "max": 3865
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "name": "시험지음",
+    "team": 6,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1096,
+     "p95": 1281,
+     "max": 1281
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "name": "시험채움",
+    "team": 6,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1348,
+     "p95": 1571,
+     "max": 1571
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "name": "시험푸름",
+    "team": 6,
+    "expected": 6,
+    "observed": 6,
+    "missing": [],
+    "latency": {
+     "n": 6,
+     "p50": 1343,
+     "p95": 2155,
+     "max": 2155
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "name": "시험한결",
+    "team": 7,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 1046,
+     "p95": 2266,
+     "max": 2266
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "name": "시험해봄",
+    "team": 7,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 868,
+     "p95": 1125,
+     "max": 1125
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "name": "시험희망",
+    "team": 7,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 780,
+     "p95": 3596,
+     "max": 3596
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "name": "시험가람",
+    "team": 8,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 1097,
+     "p95": 1137,
+     "max": 1137
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "name": "시험나은",
+    "team": 8,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 975,
+     "p95": 1015,
+     "max": 1015
+    },
+    "polls": 5,
+    "restReads": 24
+   },
+   {
+    "id": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "name": "시험도윤",
+    "team": 8,
+    "expected": 4,
+    "observed": 4,
+    "missing": [],
+    "latency": {
+     "n": 4,
+     "p50": 3370,
+     "p95": 3447,
+     "max": 3447
+    },
+    "polls": 5,
+    "restReads": 24
+   }
+  ],
+  "samples": [
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 1,
+    "latencyMs": 1188.3988750000008,
+    "savedAtMs": 7958.761917,
+    "seenAtMs": 9147.160792
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 1,
+    "latencyMs": 1101.9814580000002,
+    "savedAtMs": 8045.179334,
+    "seenAtMs": 9147.160792
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 1,
+    "latencyMs": 1072.1958750000003,
+    "savedAtMs": 8074.964917,
+    "seenAtMs": 9147.160792
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 2,
+    "latencyMs": 726.1060420000013,
+    "savedAtMs": 8421.05475,
+    "seenAtMs": 9147.160792
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 2,
+    "latencyMs": 282.1960830000007,
+    "savedAtMs": 8864.964709,
+    "seenAtMs": 9147.160792
+   },
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "step": 2,
+    "latencyMs": 1437.3033340000002,
+    "savedAtMs": 9261.965125,
+    "seenAtMs": 10699.268459
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 1,
+    "latencyMs": 1111.1072919999997,
+    "savedAtMs": 7980.79275,
+    "seenAtMs": 9091.900042
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 1,
+    "latencyMs": 1046.720707999999,
+    "savedAtMs": 8045.179334,
+    "seenAtMs": 9091.900042
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 1,
+    "latencyMs": 1016.9351249999991,
+    "savedAtMs": 8074.964917,
+    "seenAtMs": 9091.900042
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 2,
+    "latencyMs": 670.845292,
+    "savedAtMs": 8421.05475,
+    "seenAtMs": 9091.900042
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 2,
+    "latencyMs": 839.4611249999998,
+    "savedAtMs": 8864.964709,
+    "seenAtMs": 9704.425834
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "step": 2,
+    "latencyMs": 2210.558709000001,
+    "savedAtMs": 10133.838375,
+    "seenAtMs": 12344.397084
+   },
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 1,
+    "latencyMs": 637.7527499999997,
+    "savedAtMs": 7958.761917,
+    "seenAtMs": 8596.514667
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 1,
+    "latencyMs": 615.7219169999998,
+    "savedAtMs": 7980.79275,
+    "seenAtMs": 8596.514667
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 1,
+    "latencyMs": 551.3353329999991,
+    "savedAtMs": 8045.179334,
+    "seenAtMs": 8596.514667
+   },
+   {
+    "writer": "55093697-c573-4d15-8508-386aae613d70",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 2,
+    "latencyMs": 1025.408375000001,
+    "savedAtMs": 8421.05475,
+    "seenAtMs": 9446.463125
+   },
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 2,
+    "latencyMs": 2973.954958999999,
+    "savedAtMs": 9261.965125,
+    "seenAtMs": 12235.920084
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "step": 2,
+    "latencyMs": 2102.081709,
+    "savedAtMs": 10133.838375,
+    "seenAtMs": 12235.920084
+   },
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 1,
+    "latencyMs": 344.4757499999996,
+    "savedAtMs": 7958.761917,
+    "seenAtMs": 8303.237667
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 1,
+    "latencyMs": 322.4449169999998,
+    "savedAtMs": 7980.79275,
+    "seenAtMs": 8303.237667
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 1,
+    "latencyMs": 228.27274999999918,
+    "savedAtMs": 8074.964917,
+    "seenAtMs": 8303.237667
+   },
+   {
+    "writer": "babfb9d9-2c87-4324-b5dc-6b151fa36274",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 2,
+    "latencyMs": 4457.578375000001,
+    "savedAtMs": 8864.964709,
+    "seenAtMs": 13322.543084
+   },
+   {
+    "writer": "e0486a31-4ff5-46c4-bb5d-383fa748eb0a",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 2,
+    "latencyMs": 4060.577959,
+    "savedAtMs": 9261.965125,
+    "seenAtMs": 13322.543084
+   },
+   {
+    "writer": "d8cf347f-ad8f-469a-bcdf-12ab5aed98a6",
+    "reader": "55093697-c573-4d15-8508-386aae613d70",
+    "step": 2,
+    "latencyMs": 3188.7047090000015,
+    "savedAtMs": 10133.838375,
+    "seenAtMs": 13322.543084
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 1,
+    "latencyMs": 690.8517909999991,
+    "savedAtMs": 7978.853959,
+    "seenAtMs": 8669.70575
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 1,
+    "latencyMs": 538.630165999999,
+    "savedAtMs": 8131.075584,
+    "seenAtMs": 8669.70575
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 2,
+    "latencyMs": 680.7454579999994,
+    "savedAtMs": 8830.976334,
+    "seenAtMs": 9511.721792
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 1,
+    "latencyMs": 630.1372919999994,
+    "savedAtMs": 8881.5845,
+    "seenAtMs": 9511.721792
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 2,
+    "latencyMs": 583.5890419999996,
+    "savedAtMs": 8928.13275,
+    "seenAtMs": 9511.721792
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "step": 2,
+    "latencyMs": 4573.888959,
+    "savedAtMs": 9416.99625,
+    "seenAtMs": 13990.885209
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 1,
+    "latencyMs": 1226.8517909999991,
+    "savedAtMs": 7978.853959,
+    "seenAtMs": 9205.70575
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 1,
+    "latencyMs": 1117.590165999999,
+    "savedAtMs": 8088.115584,
+    "seenAtMs": 9205.70575
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 1,
+    "latencyMs": 1074.630165999999,
+    "savedAtMs": 8131.075584,
+    "seenAtMs": 9205.70575
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 2,
+    "latencyMs": 374.7294159999983,
+    "savedAtMs": 8830.976334,
+    "seenAtMs": 9205.70575
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 2,
+    "latencyMs": 277.5729999999985,
+    "savedAtMs": 8928.13275,
+    "seenAtMs": 9205.70575
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "step": 2,
+    "latencyMs": 557.8572499999991,
+    "savedAtMs": 9188.942584,
+    "seenAtMs": 9746.799834
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 1,
+    "latencyMs": 554.1589999999997,
+    "savedAtMs": 7978.853959,
+    "seenAtMs": 8533.012959
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 1,
+    "latencyMs": 444.89737499999956,
+    "savedAtMs": 8088.115584,
+    "seenAtMs": 8533.012959
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 1,
+    "latencyMs": 301.896999999999,
+    "savedAtMs": 8881.5845,
+    "seenAtMs": 9183.4815
+   },
+   {
+    "writer": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 2,
+    "latencyMs": 255.3487499999992,
+    "savedAtMs": 8928.13275,
+    "seenAtMs": 9183.4815
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 2,
+    "latencyMs": 4646.218708,
+    "savedAtMs": 9188.942584,
+    "seenAtMs": 13835.161292
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "step": 2,
+    "latencyMs": 4418.1650420000005,
+    "savedAtMs": 9416.99625,
+    "seenAtMs": 13835.161292
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 1,
+    "latencyMs": 331.7834159999993,
+    "savedAtMs": 8088.115584,
+    "seenAtMs": 8419.899
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 1,
+    "latencyMs": 288.82341599999927,
+    "savedAtMs": 8131.075584,
+    "seenAtMs": 8419.899
+   },
+   {
+    "writer": "ecca87de-6739-4469-9a30-c7919f48fa6c",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 2,
+    "latencyMs": 841.2813749999987,
+    "savedAtMs": 8830.976334,
+    "seenAtMs": 9672.257709
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 1,
+    "latencyMs": 790.6732089999987,
+    "savedAtMs": 8881.5845,
+    "seenAtMs": 9672.257709
+   },
+   {
+    "writer": "2b11dc20-884c-4fed-be24-2f5b427f16be",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 2,
+    "latencyMs": 483.31512499999917,
+    "savedAtMs": 9188.942584,
+    "seenAtMs": 9672.257709
+   },
+   {
+    "writer": "9d2d733c-1257-4ec5-9962-c56f39095dee",
+    "reader": "cb5a39bf-a8c5-42fd-a3bc-3eda3dbd5fb7",
+    "step": 2,
+    "latencyMs": 255.26145899999938,
+    "savedAtMs": 9416.99625,
+    "seenAtMs": 9672.257709
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 1,
+    "latencyMs": 1554.3687499999996,
+    "savedAtMs": 7969.407125,
+    "seenAtMs": 9523.775875
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 1,
+    "latencyMs": 1383.0889159999997,
+    "savedAtMs": 8140.686959,
+    "seenAtMs": 9523.775875
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 1,
+    "latencyMs": 541.9241249999995,
+    "savedAtMs": 8981.85175,
+    "seenAtMs": 9523.775875
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 2,
+    "latencyMs": 250.06954099999894,
+    "savedAtMs": 9273.706334,
+    "seenAtMs": 9523.775875
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 2,
+    "latencyMs": 4121.733125000001,
+    "savedAtMs": 9833.190625,
+    "seenAtMs": 13954.92375
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "step": 2,
+    "latencyMs": 4110.752791000001,
+    "savedAtMs": 9844.170959,
+    "seenAtMs": 13954.92375
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 1,
+    "latencyMs": 501.5175419999996,
+    "savedAtMs": 7969.407125,
+    "seenAtMs": 8470.924667
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 1,
+    "latencyMs": 233.84412499999962,
+    "savedAtMs": 8237.080542,
+    "seenAtMs": 8470.924667
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 1,
+    "latencyMs": 1250.087125,
+    "savedAtMs": 8981.85175,
+    "seenAtMs": 10231.938875
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 2,
+    "latencyMs": 958.2325409999994,
+    "savedAtMs": 9273.706334,
+    "seenAtMs": 10231.938875
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 2,
+    "latencyMs": 560.3661250000005,
+    "savedAtMs": 9671.57275,
+    "seenAtMs": 10231.938875
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "step": 2,
+    "latencyMs": 398.74825000000055,
+    "savedAtMs": 9833.190625,
+    "seenAtMs": 10231.938875
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 1,
+    "latencyMs": 1299.073292000001,
+    "savedAtMs": 7969.407125,
+    "seenAtMs": 9268.480417
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 1,
+    "latencyMs": 1127.793458000001,
+    "savedAtMs": 8140.686959,
+    "seenAtMs": 9268.480417
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 1,
+    "latencyMs": 1031.399875000001,
+    "savedAtMs": 8237.080542,
+    "seenAtMs": 9268.480417
+   },
+   {
+    "writer": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 2,
+    "latencyMs": 906.1708749999998,
+    "savedAtMs": 9273.706334,
+    "seenAtMs": 10179.877209
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 2,
+    "latencyMs": 508.30445900000086,
+    "savedAtMs": 9671.57275,
+    "seenAtMs": 10179.877209
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "step": 2,
+    "latencyMs": 335.7062500000011,
+    "savedAtMs": 9844.170959,
+    "seenAtMs": 10179.877209
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 1,
+    "latencyMs": 789.335250000001,
+    "savedAtMs": 8140.686959,
+    "seenAtMs": 8930.022209
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 1,
+    "latencyMs": 692.941667000001,
+    "savedAtMs": 8237.080542,
+    "seenAtMs": 8930.022209
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 1,
+    "latencyMs": 660.9406670000008,
+    "savedAtMs": 8981.85175,
+    "seenAtMs": 9642.792417
+   },
+   {
+    "writer": "12a36212-f202-4d97-b415-1c8bbc65e58f",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 2,
+    "latencyMs": 3501.136375,
+    "savedAtMs": 9671.57275,
+    "seenAtMs": 13172.709125
+   },
+   {
+    "writer": "69e07e28-19a0-4b31-9209-23a3fbc0db76",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 2,
+    "latencyMs": 3339.5185,
+    "savedAtMs": 9833.190625,
+    "seenAtMs": 13172.709125
+   },
+   {
+    "writer": "0a7409cb-61d3-4053-9994-609568d2b25d",
+    "reader": "08de797f-9aff-4a63-ab4b-ac0880fbaee6",
+    "step": 2,
+    "latencyMs": 3328.5381660000003,
+    "savedAtMs": 9844.170959,
+    "seenAtMs": 13172.709125
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 1,
+    "latencyMs": 734.6336249999995,
+    "savedAtMs": 7954.168584,
+    "seenAtMs": 8688.802209
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 1,
+    "latencyMs": 600.2546669999992,
+    "savedAtMs": 8088.547542,
+    "seenAtMs": 8688.802209
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 1,
+    "latencyMs": 546.5277919999999,
+    "savedAtMs": 8142.274417,
+    "seenAtMs": 8688.802209
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 2,
+    "latencyMs": 1799.1175829999993,
+    "savedAtMs": 9076.354917,
+    "seenAtMs": 10875.4725
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 2,
+    "latencyMs": 1663.2605000000003,
+    "savedAtMs": 9212.212,
+    "seenAtMs": 10875.4725
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "step": 2,
+    "latencyMs": 1244.7009579999994,
+    "savedAtMs": 9630.771542,
+    "seenAtMs": 10875.4725
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 1,
+    "latencyMs": 309.1013329999996,
+    "savedAtMs": 7969.537292,
+    "seenAtMs": 8278.638625
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 1,
+    "latencyMs": 2276.529624999999,
+    "savedAtMs": 8088.547542,
+    "seenAtMs": 10365.077167
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 1,
+    "latencyMs": 2222.80275,
+    "savedAtMs": 8142.274417,
+    "seenAtMs": 10365.077167
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 2,
+    "latencyMs": 1288.722249999999,
+    "savedAtMs": 9076.354917,
+    "seenAtMs": 10365.077167
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 2,
+    "latencyMs": 734.305624999999,
+    "savedAtMs": 9630.771542,
+    "seenAtMs": 10365.077167
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "step": 2,
+    "latencyMs": 1994.6844170000004,
+    "savedAtMs": 10315.20825,
+    "seenAtMs": 12309.892667
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 1,
+    "latencyMs": 624.4431250000007,
+    "savedAtMs": 7954.168584,
+    "seenAtMs": 8578.611709
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 1,
+    "latencyMs": 609.0744170000007,
+    "savedAtMs": 7969.537292,
+    "seenAtMs": 8578.611709
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 1,
+    "latencyMs": 490.06416700000045,
+    "savedAtMs": 8088.547542,
+    "seenAtMs": 8578.611709
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 2,
+    "latencyMs": 239.55566700000054,
+    "savedAtMs": 9212.212,
+    "seenAtMs": 9451.767667
+   },
+   {
+    "writer": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 2,
+    "latencyMs": 3586.382916999999,
+    "savedAtMs": 9630.771542,
+    "seenAtMs": 13217.154459
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "step": 2,
+    "latencyMs": 2901.9462089999997,
+    "savedAtMs": 10315.20825,
+    "seenAtMs": 13217.154459
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 1,
+    "latencyMs": 1547.5257909999991,
+    "savedAtMs": 7954.168584,
+    "seenAtMs": 9501.694375
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 1,
+    "latencyMs": 1532.1570829999991,
+    "savedAtMs": 7969.537292,
+    "seenAtMs": 9501.694375
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 1,
+    "latencyMs": 1359.4199579999995,
+    "savedAtMs": 8142.274417,
+    "seenAtMs": 9501.694375
+   },
+   {
+    "writer": "a82edd93-26c3-405d-8606-c41746c6fc3e",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 2,
+    "latencyMs": 425.33945799999856,
+    "savedAtMs": 9076.354917,
+    "seenAtMs": 9501.694375
+   },
+   {
+    "writer": "8fb8940b-aaa8-4d5a-9e2c-23be0c47d83b",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 2,
+    "latencyMs": 289.4823749999996,
+    "savedAtMs": 9212.212,
+    "seenAtMs": 9501.694375
+   },
+   {
+    "writer": "f3b0db36-6ef7-4b26-8e20-d0da9e5b7eb4",
+    "reader": "3b3cbb1e-d4f5-49b1-9200-1439671f4476",
+    "step": 2,
+    "latencyMs": 3619.184875000001,
+    "savedAtMs": 10315.20825,
+    "seenAtMs": 13934.393125
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 1,
+    "latencyMs": 1846.1323330000005,
+    "savedAtMs": 7951.571084,
+    "seenAtMs": 9797.703417
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 1,
+    "latencyMs": 1823.9079170000005,
+    "savedAtMs": 7973.7955,
+    "seenAtMs": 9797.703417
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 2,
+    "latencyMs": 1028.1477080000004,
+    "savedAtMs": 8769.555709,
+    "seenAtMs": 9797.703417
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 2,
+    "latencyMs": 1013.5687500000004,
+    "savedAtMs": 8784.134667,
+    "seenAtMs": 9797.703417
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 1,
+    "latencyMs": 899.8978330000009,
+    "savedAtMs": 8897.805584,
+    "seenAtMs": 9797.703417
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "step": 2,
+    "latencyMs": 1917.044750000001,
+    "savedAtMs": 10421.87725,
+    "seenAtMs": 12338.922
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 1,
+    "latencyMs": 1995.6403330000003,
+    "savedAtMs": 7951.571084,
+    "seenAtMs": 9947.211417
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 1,
+    "latencyMs": 1977.9736670000002,
+    "savedAtMs": 7969.23775,
+    "seenAtMs": 9947.211417
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 1,
+    "latencyMs": 1973.4159170000003,
+    "savedAtMs": 7973.7955,
+    "seenAtMs": 9947.211417
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 2,
+    "latencyMs": 1177.6557080000002,
+    "savedAtMs": 8769.555709,
+    "seenAtMs": 9947.211417
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 2,
+    "latencyMs": 1163.0767500000002,
+    "savedAtMs": 8784.134667,
+    "seenAtMs": 9947.211417
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "step": 2,
+    "latencyMs": 966.036709,
+    "savedAtMs": 9922.282875,
+    "seenAtMs": 10888.319584
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 1,
+    "latencyMs": 444.13274999999976,
+    "savedAtMs": 7951.571084,
+    "seenAtMs": 8395.703834
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 1,
+    "latencyMs": 426.4660839999997,
+    "savedAtMs": 7969.23775,
+    "seenAtMs": 8395.703834
+   },
+   {
+    "writer": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 2,
+    "latencyMs": 1144.9232499999998,
+    "savedAtMs": 8769.555709,
+    "seenAtMs": 9914.478959
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 1,
+    "latencyMs": 1016.6733750000003,
+    "savedAtMs": 8897.805584,
+    "seenAtMs": 9914.478959
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 2,
+    "latencyMs": 3779.991458999999,
+    "savedAtMs": 9922.282875,
+    "seenAtMs": 13702.274334
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "step": 2,
+    "latencyMs": 3280.397084,
+    "savedAtMs": 10421.87725,
+    "seenAtMs": 13702.274334
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 1,
+    "latencyMs": 354.729292,
+    "savedAtMs": 7969.23775,
+    "seenAtMs": 8323.967042
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 1,
+    "latencyMs": 350.17154200000004,
+    "savedAtMs": 7973.7955,
+    "seenAtMs": 8323.967042
+   },
+   {
+    "writer": "b4363524-6bbd-4573-92c2-3675447f37a8",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 2,
+    "latencyMs": 1523.9085419999992,
+    "savedAtMs": 8784.134667,
+    "seenAtMs": 10308.043209
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 1,
+    "latencyMs": 1410.2376249999998,
+    "savedAtMs": 8897.805584,
+    "seenAtMs": 10308.043209
+   },
+   {
+    "writer": "c33bbace-5871-44ba-abf4-a70f7210a025",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 2,
+    "latencyMs": 385.7603339999987,
+    "savedAtMs": 9922.282875,
+    "seenAtMs": 10308.043209
+   },
+   {
+    "writer": "92f6dea5-b87f-4c6e-8039-7c4069e2591e",
+    "reader": "ac1b2aab-af16-4f9c-9df1-6c9ce28b4952",
+    "step": 2,
+    "latencyMs": 3074.4177500000005,
+    "savedAtMs": 10421.87725,
+    "seenAtMs": 13496.295
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 1,
+    "latencyMs": 655.2828330000002,
+    "savedAtMs": 8038.235334,
+    "seenAtMs": 8693.518167
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 1,
+    "latencyMs": 521.9056250000003,
+    "savedAtMs": 8171.612542,
+    "seenAtMs": 8693.518167
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 1,
+    "latencyMs": 298.6476249999996,
+    "savedAtMs": 8394.870542,
+    "seenAtMs": 8693.518167
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 2,
+    "latencyMs": 699.4923749999998,
+    "savedAtMs": 8764.716125,
+    "seenAtMs": 9464.2085
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 2,
+    "latencyMs": 3864.9801669999997,
+    "savedAtMs": 10061.235875,
+    "seenAtMs": 13926.216042
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "step": 2,
+    "latencyMs": 3809.5639580000006,
+    "savedAtMs": 10116.652084,
+    "seenAtMs": 13926.216042
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 1,
+    "latencyMs": 1280.8647499999997,
+    "savedAtMs": 8038.235334,
+    "seenAtMs": 9319.100084
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 1,
+    "latencyMs": 1147.4875419999998,
+    "savedAtMs": 8171.612542,
+    "seenAtMs": 9319.100084
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 1,
+    "latencyMs": 1095.6768339999999,
+    "savedAtMs": 8223.42325,
+    "seenAtMs": 9319.100084
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 2,
+    "latencyMs": 554.3839589999989,
+    "savedAtMs": 8764.716125,
+    "seenAtMs": 9319.100084
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 2,
+    "latencyMs": 309.2541249999995,
+    "savedAtMs": 9009.845959,
+    "seenAtMs": 9319.100084
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "step": 2,
+    "latencyMs": 636.9434170000004,
+    "savedAtMs": 10061.235875,
+    "seenAtMs": 10698.179292
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 1,
+    "latencyMs": 1571.1208749999996,
+    "savedAtMs": 8171.612542,
+    "seenAtMs": 9742.733417
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 1,
+    "latencyMs": 1519.3101669999996,
+    "savedAtMs": 8223.42325,
+    "seenAtMs": 9742.733417
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 1,
+    "latencyMs": 1347.862874999999,
+    "savedAtMs": 8394.870542,
+    "seenAtMs": 9742.733417
+   },
+   {
+    "writer": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 2,
+    "latencyMs": 978.0172919999986,
+    "savedAtMs": 8764.716125,
+    "seenAtMs": 9742.733417
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 2,
+    "latencyMs": 732.8874579999992,
+    "savedAtMs": 9009.845959,
+    "seenAtMs": 9742.733417
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "step": 2,
+    "latencyMs": 349.5443329999998,
+    "savedAtMs": 10116.652084,
+    "seenAtMs": 10466.196417
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 1,
+    "latencyMs": 442.6535410000006,
+    "savedAtMs": 8038.235334,
+    "seenAtMs": 8480.888875
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 1,
+    "latencyMs": 257.4656250000007,
+    "savedAtMs": 8223.42325,
+    "seenAtMs": 8480.888875
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 1,
+    "latencyMs": 1342.896166999999,
+    "savedAtMs": 8394.870542,
+    "seenAtMs": 9737.766709
+   },
+   {
+    "writer": "5fb9f42e-b6fd-48d2-8581-6e86ba2c112c",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 2,
+    "latencyMs": 727.9207499999993,
+    "savedAtMs": 9009.845959,
+    "seenAtMs": 9737.766709
+   },
+   {
+    "writer": "739ecc0b-a975-4d8d-9e88-34e9e7877fd1",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 2,
+    "latencyMs": 2155.4002089999994,
+    "savedAtMs": 10061.235875,
+    "seenAtMs": 12216.636084
+   },
+   {
+    "writer": "cbf4ce6b-1f2f-44c1-a02a-7aeded7452f0",
+    "reader": "8ab712a8-2fcd-47c4-b597-f1f8ba23a598",
+    "step": 2,
+    "latencyMs": 2099.9840000000004,
+    "savedAtMs": 10116.652084,
+    "seenAtMs": 12216.636084
+   },
+   {
+    "writer": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "reader": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "step": 1,
+    "latencyMs": 1045.9492499999997,
+    "savedAtMs": 8059.756334,
+    "seenAtMs": 9105.705584
+   },
+   {
+    "writer": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "reader": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "step": 2,
+    "latencyMs": 219.43124999999964,
+    "savedAtMs": 8886.274334,
+    "seenAtMs": 9105.705584
+   },
+   {
+    "writer": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "reader": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "step": 1,
+    "latencyMs": 1000.1566249999996,
+    "savedAtMs": 8899.2945,
+    "seenAtMs": 9899.451125
+   },
+   {
+    "writer": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "reader": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "step": 2,
+    "latencyMs": 2266.0799160000006,
+    "savedAtMs": 9862.835334,
+    "seenAtMs": 12128.91525
+   },
+   {
+    "writer": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "reader": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "step": 1,
+    "latencyMs": 1125.1105829999997,
+    "savedAtMs": 8059.756334,
+    "seenAtMs": 9184.866917
+   },
+   {
+    "writer": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "reader": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "step": 1,
+    "latencyMs": 401.1032919999998,
+    "savedAtMs": 8783.763625,
+    "seenAtMs": 9184.866917
+   },
+   {
+    "writer": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "reader": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "step": 2,
+    "latencyMs": 298.59258299999965,
+    "savedAtMs": 8886.274334,
+    "seenAtMs": 9184.866917
+   },
+   {
+    "writer": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "reader": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "step": 2,
+    "latencyMs": 867.9984169999989,
+    "savedAtMs": 9315.8765,
+    "seenAtMs": 10183.874917
+   },
+   {
+    "writer": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "reader": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "step": 1,
+    "latencyMs": 779.5747499999998,
+    "savedAtMs": 8783.763625,
+    "seenAtMs": 9563.338375
+   },
+   {
+    "writer": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "reader": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "step": 1,
+    "latencyMs": 664.0438749999994,
+    "savedAtMs": 8899.2945,
+    "seenAtMs": 9563.338375
+   },
+   {
+    "writer": "03f32fec-701b-40b5-95ed-2aa34020cc9b",
+    "reader": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "step": 2,
+    "latencyMs": 247.46187499999905,
+    "savedAtMs": 9315.8765,
+    "seenAtMs": 9563.338375
+   },
+   {
+    "writer": "62211319-ac95-49f3-8a19-f4c6e89e5b22",
+    "reader": "4fe3ca27-90bf-42ba-aae2-c36f33e41fc3",
+    "step": 2,
+    "latencyMs": 3595.7616660000003,
+    "savedAtMs": 9862.835334,
+    "seenAtMs": 13458.597
+   },
+   {
+    "writer": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "reader": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "step": 1,
+    "latencyMs": 1137.1127499999993,
+    "savedAtMs": 8036.15325,
+    "seenAtMs": 9173.266
+   },
+   {
+    "writer": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "reader": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "step": 1,
+    "latencyMs": 1096.5863749999999,
+    "savedAtMs": 8076.679625,
+    "seenAtMs": 9173.266
+   },
+   {
+    "writer": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "reader": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "step": 2,
+    "latencyMs": 642.7770409999994,
+    "savedAtMs": 8530.488959,
+    "seenAtMs": 9173.266
+   },
+   {
+    "writer": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "reader": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "step": 2,
+    "latencyMs": 814.7067079999997,
+    "savedAtMs": 9603.768959,
+    "seenAtMs": 10418.475667
+   },
+   {
+    "writer": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "reader": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "step": 1,
+    "latencyMs": 1015.1526669999994,
+    "savedAtMs": 8036.15325,
+    "seenAtMs": 9051.305917
+   },
+   {
+    "writer": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "reader": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "step": 1,
+    "latencyMs": 974.857,
+    "savedAtMs": 8076.448917,
+    "seenAtMs": 9051.305917
+   },
+   {
+    "writer": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "reader": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "step": 2,
+    "latencyMs": 520.8169579999994,
+    "savedAtMs": 8530.488959,
+    "seenAtMs": 9051.305917
+   },
+   {
+    "writer": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "reader": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "step": 2,
+    "latencyMs": 418.0046250000014,
+    "savedAtMs": 9526.902584,
+    "seenAtMs": 9944.907209
+   },
+   {
+    "writer": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "reader": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "step": 1,
+    "latencyMs": 233.13837500000045,
+    "savedAtMs": 8076.448917,
+    "seenAtMs": 8309.587292
+   },
+   {
+    "writer": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "reader": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "step": 1,
+    "latencyMs": 232.9076670000004,
+    "savedAtMs": 8076.679625,
+    "seenAtMs": 8309.587292
+   },
+   {
+    "writer": "9a5a2b32-7465-4fc0-99a2-8180f2e27f2a",
+    "reader": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "step": 2,
+    "latencyMs": 3446.922958000001,
+    "savedAtMs": 9526.902584,
+    "seenAtMs": 12973.825542
+   },
+   {
+    "writer": "d0aa2d36-d4ea-48db-8c59-f15617e2e240",
+    "reader": "0ac7af73-94aa-49ca-aa58-9b419bf89954",
+    "step": 2,
+    "latencyMs": 3370.0565829999996,
+    "savedAtMs": 9603.768959,
+    "seenAtMs": 12973.825542
+   }
+  ]
+ },
+ "polling": {
+  "readScope": "work tables, room fallback, projector; excludes auth, RPC writes, ground-truth and workbook",
+  "averageReadsPerSecond": 24.79127805556229,
+  "hbmReadRate": 21.301500658473923,
+  "studentPostgresSubscriptions": 0,
+  "studentVisibleIntervalMs": [
+   5000,
+   6000
+  ],
+  "restReads": 737,
+  "peakOneSecondReads": 82,
+  "teacherPollingFallback": false,
+  "teacherReads": 7
+ },
+ "systemMessages": [
+  {
+   "who": "teacher",
+   "status": "ok",
+   "ext": "postgres_changes",
+   "msg": "Subscribed to PostgreSQL"
+  }
+ ],
+ "system": {
+  "teacher|ok|Subscribed to PostgreSQL": 1
+ },
+ "anonUserIds": [
+  "a82f150f-60de-4050-a361-753febf1617a",
+  "ad4aa2b9-67e9-435f-9f06-82fcd9c295f9",
+  "8dfa57e5-5708-43fd-bf9d-0ca0b318bae9",
+  "de3e3bed-a26e-4cc9-bc33-ebe261b9d2a8",
+  "80f0bc5c-eab8-4fa8-b857-e9b34d16ab3b",
+  "f77a99b5-ed2d-460a-8731-d3db739b3788",
+  "c05aa0f8-f8e0-4082-ad71-77022015114d",
+  "d0bd22dc-fae8-4d3e-aaa9-4c5c0307a5ed",
+  "abfd123d-df39-4838-b842-cb694b795519",
+  "9044bae0-9f43-4a4e-8182-e8e56586bffa",
+  "c9be509f-f44e-4759-8a91-4df325c8ec5d",
+  "634f735b-3e77-42c0-b719-b84d79f8824c",
+  "8f90287b-00a6-417e-b197-6728e19f8b6a",
+  "6b3e1cb4-0ada-434a-befd-35bf12062087",
+  "233de4a1-7c1c-48d3-873e-236a767d85ce",
+  "46fdc41d-3479-4b27-a63d-d96b53cf1113",
+  "5b0ee6f0-fa00-4d43-bf23-30ded17b0a52",
+  "4a6fc6cd-082f-4ecd-9c2c-850676da6684",
+  "67dccb30-3503-4895-b0b2-d7ec787e8580",
+  "f5fe2a19-0a80-4880-8b70-35549549f7b4",
+  "65aedeb4-db7f-4d3a-9718-2069006ee481",
+  "0563b3c8-ad78-4b46-ba6a-92ad1ff54211",
+  "22eb7e4e-6569-41be-95e7-b4d7e245cb13",
+  "5e216005-1fdd-439b-8df8-a66202b615fb",
+  "c8899a02-bd19-4537-8f21-62c1e4604fd2",
+  "4f7442fd-aaca-4ce5-89cd-4e220b6dc346",
+  "96390172-a84f-4f1a-aff6-f9eadb7f6611",
+  "833d1ffb-c54f-4137-9390-c74ef77616c8",
+  "88a4c654-5b98-4fcd-b2b9-52f6f6157312",
+  "8e20d1c1-a424-49b5-ad07-ee609b3a319d"
+ ],
+ "finishedAt": "2026-10-24T07:27:53.081Z"
+}

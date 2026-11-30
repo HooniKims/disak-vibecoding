@@ -1,0 +1,122 @@
+[
+  {
+    "file": "red-cover.webp",
+    "bytes": 13646,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "red-body.webp",
+    "bytes": 11386,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "note-cover.webp",
+    "bytes": 22566,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "note-body.webp",
+    "bytes": 22656,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "chalk-cover.webp",
+    "bytes": 20956,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "chalk-body.webp",
+    "bytes": 22498,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "night-cover.webp",
+    "bytes": 11884,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "night-body.webp",
+    "bytes": 13528,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "mint-cover.webp",
+    "bytes": 22980,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "mint-body.webp",
+    "bytes": 10940,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "news-cover.webp",
+    "bytes": 116004,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "news-body.webp",
+    "bytes": 64254,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "poster-cover.webp",
+    "bytes": 21142,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "poster-body.webp",
+    "bytes": 14282,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "block-cover.webp",
+    "bytes": 16912,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "block-body.webp",
+    "bytes": 13052,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "peach-cover.webp",
+    "bytes": 13910,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "peach-body.webp",
+    "bytes": 16742,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "chip-cover.webp",
+    "bytes": 19618,
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "file": "chip-body.webp",
+    "bytes": 11234,
+    "width": 1600,
+    "height": 900
+  }
+]

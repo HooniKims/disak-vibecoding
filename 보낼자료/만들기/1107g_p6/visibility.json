@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "team": 1,
+      "count": 0
+    },
+    {
+      "team": 2,
+      "count": 0
+    },
+    {
+      "team": 3,
+      "count": 0
+    },
+    {
+      "team": 4,
+      "count": 0
+    },
+    {
+      "team": 5,
+      "count": 0
+    },
+    {
+      "team": 6,
+      "count": 0
+    }
+  ],
+  "staff": 0,
+  "nine": {
+    "count": 1,
+    "overflow": false,
+    "rect": {
+      "x": 805.65625,
+      "y": 39.1953125,
+      "width": 189.359375,
+      "height": 49,
+      "top": 39.1953125,
+      "right": 995.015625,
+      "bottom": 88.1953125,
+      "left": 805.65625
+    }
+  }
+}

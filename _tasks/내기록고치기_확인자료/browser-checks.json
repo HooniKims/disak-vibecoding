@@ -1,0 +1,41 @@
+{
+  "stages": [
+    {
+      "title": "불편한 순간 찾기",
+      "guide": true,
+      "card": true
+    },
+    {
+      "title": "꼭 넣을 것 고르기",
+      "guide": true,
+      "card": true
+    },
+    {
+      "title": "화면과 버튼 정하기",
+      "guide": true,
+      "card": true
+    },
+    {
+      "title": "AI와 만들고 고치기",
+      "guide": true,
+      "card": true
+    },
+    {
+      "title": "약속대로 되는지 눌러 보기",
+      "guide": true,
+      "card": true
+    },
+    {
+      "title": "우리 앱과 선택 보여 주기",
+      "guide": true,
+      "card": true
+    }
+  ],
+  "desktopWidth": 1440,
+  "mobileWidth": 390,
+  "cardFocus": true,
+  "commentFocus": true,
+  "proxyDetailsAutoOpen": true,
+  "combinedReasonVisible": true,
+  "blockersResolved": true
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "runId": "run-dU6GHV",
+  "mode": "rewrite",
+  "status": "verified",
+  "code": null,
+  "cliPath": "/Users/hoonikim/.agents/skills/patina/bin/patina.js",
+  "cliVersion": "patina 9.1.0",
+  "nodeVersion": "26.8.2",
+  "flags": [
+    "--verify",
+    "--format",
+    "json",
+    "--quiet",
+    "--no-interactive",
+    "--config-snapshot",
+    "<private-config>",
+    "--timeout-ms",
+    "599681",
+    "--max-retries",
+    "0",
+    "--",
+    "<private-input>"
+  ],
+  "selection": {
+    "requestedBackend": "codex-cli",
+    "backend": "codex-cli",
+    "backendSource": "config",
+    "requestedModel": "gpt-6.1-sol",
+    "model": "gpt-6.1-sol",
+    "modelSource": "config"
+  },
+  "invocationStarted": true,
+  "cliExitCode": 0,
+  "exitCode": 0,
+  "sourceHash": "85235066e5c4765abf3f910a2e3fa38a5f376b16578daf858bca8de3a6674b88",
+  "outputHash": "be184d4f2adf3b8f1c6ec04c361774c89d02fdff6c416eb8b55a3d6024c6e809",
+  "verification": {
+    "verified": true,
+    "mps": 100,
+    "fidelity": 100,
+    "retried": false,
+    "reason": "passed",
+    "mpsFloor": 70,
+    "fidelityFloor": 70,
+    "outputHash": "be184d4f2adf3b8f1c6ec04c361774c89d02fdff6c416eb8b55a3d6024c6e809"
+  },
+  "floors": {
+    "mps": 70,
+    "fidelity": 70
+  }
+}

@@ -1,0 +1,106 @@
+services:
+  student-sites:
+    build: .
+    container_name: student-sites
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    volumes:
+      - ./data:/app/data
+    environment:
+      SUPABASE_URL: ${SUPABASE_URL:?SUPABASE_URL is required}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:?SUPABASE_ANON_KEY is required}
+      UPLOAD_CODE: ${UPLOAD_CODE:-}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?ADMIN_TOKEN is required}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-https://hy.alluser.kr,http://localhost:5173}
+      # Folder auto-build: the web server only sends sources to the isolated builder below.
+      BUILDER_URL: http://student-builder:8091
+      BUILD_CONCURRENCY: ${BUILD_CONCURRENCY:-1}
+      BUILD_MAX_WAITING: ${BUILD_MAX_WAITING:-20}
+      BUILD_WAIT_SECONDS: ${BUILD_WAIT_SECONDS:-900}
+    networks:
+      - default
+      - build-net
+    init: true
+    stop_grace_period: 250s
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    pids_limit: 64
+
+  # Runs untrusted npm install/build. No volumes, no secrets, no Docker socket, no internet:
+  # build-net is internal, so the only way out is the read-only npm registry relay.
+  student-builder:
+    build:
+      context: .
+      dockerfile: builder/Dockerfile
+    container_name: student-builder
+    restart: unless-stopped
+    environment:
+      BUILDER_REGISTRY: http://student-registry:4873
+      BUILDER_CONCURRENCY: ${BUILD_CONCURRENCY:-1}
+      BUILDER_INSTALL_TIMEOUT_MS: "240000"
+      BUILDER_BUILD_TIMEOUT_MS: "180000"
+      BUILDER_HEAP_MB: "768"
+    networks:
+      - build-net
+    init: true
+    read_only: true
+    tmpfs:
+      - /work:size=768m,mode=0711,exec
+      - /tmp:size=64m
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+      # NET_ADMIN/NET_RAW stay with the root supervisor to install the build-uid firewall; build uids get no capabilities.
+      - NET_ADMIN
+      - NET_RAW
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1536m
+    # Synology kernel has no CFS quota (cpus: fails); a low CPU weight lets other services go first.
+    cpu_shares: 512
+    pids_limit: 256
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+  # GET-only relay to registry.npmjs.org; the builder's only route to packages.
+  student-registry:
+    build:
+      context: .
+      dockerfile: builder/Dockerfile
+    container_name: student-registry
+    restart: unless-stopped
+    command: ["node", "registry-proxy.js"]
+    user: "1000:1000"
+    environment:
+      REGISTRY_PUBLIC_URL: http://student-registry:4873
+    networks:
+      - default
+      - build-net
+    init: true
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    pids_limit: 64
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('net').connect(4873,'127.0.0.1').on('connect',()=>process.exit(0)).on('error',()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+networks:
+  build-net:
+    internal: true

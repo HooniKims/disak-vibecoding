@@ -1,0 +1,170 @@
+[
+  {
+    "file": "_tasks/발표그림_1114/team5/slide1.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      233,
+      240,
+      770,
+      784
+    ],
+    "minimum_margin_px": 233
+  },
+  {
+    "file": "_tasks/발표그림_1114/team5/slide2.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      172,
+      203,
+      859,
+      853
+    ],
+    "minimum_margin_px": 164
+  },
+  {
+    "file": "_tasks/발표그림_1114/team5/slide3.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      157,
+      228,
+      866,
+      802
+    ],
+    "minimum_margin_px": 157
+  },
+  {
+    "file": "_tasks/발표그림_1114/team5/slide4.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      119,
+      355,
+      901,
+      709
+    ],
+    "minimum_margin_px": 119
+  },
+  {
+    "file": "_tasks/발표그림_1114/team6/slide1.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      191,
+      172,
+      833,
+      866
+    ],
+    "minimum_margin_px": 157
+  },
+  {
+    "file": "_tasks/발표그림_1114/team6/slide2.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      168,
+      187,
+      850,
+      857
+    ],
+    "minimum_margin_px": 166
+  },
+  {
+    "file": "_tasks/발표그림_1114/team6/slide3.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      145,
+      231,
+      878,
+      836
+    ],
+    "minimum_margin_px": 145
+  },
+  {
+    "file": "_tasks/발표그림_1114/team6/slide4.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      188,
+      236,
+      834,
+      807
+    ],
+    "minimum_margin_px": 188
+  },
+  {
+    "file": "_tasks/발표그림_1114/team9/slide1.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      175,
+      229,
+      851,
+      808
+    ],
+    "minimum_margin_px": 172
+  },
+  {
+    "file": "_tasks/발표그림_1114/team9/slide2.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      139,
+      171,
+      873,
+      877
+    ],
+    "minimum_margin_px": 139
+  },
+  {
+    "file": "_tasks/발표그림_1114/team9/slide3.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      168,
+      274,
+      856,
+      812
+    ],
+    "minimum_margin_px": 167
+  },
+  {
+    "file": "_tasks/발표그림_1114/team9/slide4.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "subject_bounds_threshold230": [
+      165,
+      276,
+      858,
+      753
+    ],
+    "minimum_margin_px": 165
+  }
+]

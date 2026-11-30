@@ -1,0 +1,10 @@
+import {createApp} from '../../student-sites/src/server.js';
+import {readFile,mkdtemp} from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+const dataDir=await mkdtemp(path.join(os.tmpdir(),'shared-db-demo-'));
+const app=await createApp({dataDir,config:{supabaseUrl:'https://auth.invalid',anonKey:'fixture',adminToken:'fixture',allowedOrigins:[]},fetchImpl:async()=>{throw Error('No external requests in local demo')}});
+const html=(await readFile(new URL('./방명록_예시.html',import.meta.url),'utf8')).replace('src="https://alluser.kr/_db.js"','src="/_db.js"');
+await app.store.publish('방명록예시',{key:'fixture',student:true},[{name:'index.html',data:Buffer.from(html)}]);
+await new Promise(r=>app.server.listen(8097,'127.0.0.1',r));console.log('Shared store demo ready on localhost:8097');
+for(const signal of ['SIGTERM','SIGINT'])process.on(signal,()=>app.server.close(()=>process.exit(0)));

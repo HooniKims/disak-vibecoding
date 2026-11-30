@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "five_strings": true,
+    "only_approved_edit": true,
+    "numbers_preserved": true,
+    "terms_preserved": true,
+    "approximate_time": true,
+    "team_wording": true,
+    "conditional_action": true,
+    "no_all_fields_claim": true,
+    "haeyo": true,
+    "one_summary": true,
+    "body_matches": true
+  },
+  "all_pass": true,
+  "before_chars": 182,
+  "after_chars": 186,
+  "changed_items": [
+    2
+  ]
+}

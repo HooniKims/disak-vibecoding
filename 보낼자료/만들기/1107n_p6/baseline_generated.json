@@ -1,0 +1,32 @@
+{
+  "savedBefore": {
+    "text": "[기존 저장] 내가 적어 둔 생각",
+    "decision": "[기존 저장] 내가 고른 것",
+    "reason": "[기존 저장] 그렇게 고른 이유",
+    "done": true,
+    "checked": true,
+    "proxy": "",
+    "confirmed": false
+  },
+  "empty": {
+    "warning": true,
+    "results": 0,
+    "api": []
+  },
+  "keysBefore": [
+    "happy-v3-preview-5:preview-1107:1",
+    "v3-student:preview-1107:1:p0:draft%3Aentry%3A0"
+  ],
+  "generated": {
+    "values": [
+      "급식 줄",
+      "큰 버튼",
+      "누르기 쉬움"
+    ],
+    "results": [
+      "수행평가 마감을 잊어서 아침에야 알았어요.",
+      "우리 반 수행평가로 좁혔어요.",
+      "그래야 오늘 만들 수 있어요."
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "red",
+    "description": "white #ffffff, vivid red #ea002c ribbon far left and simple geometric corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area."
+  },
+  {
+    "id": "note",
+    "description": "cream #fbf6e9 notebook paper, very faint thin ruled lines, tiny spiral binding far left edge and masking tape and pencil geometric doodles only at corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "chalk",
+    "description": "uniform dark green #23423a chalkboard, subtle chalk dust texture, tiny chalk stars and geometric arrows at extreme corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "night",
+    "description": "uniform deep navy #151a33 night sky, tiny stars and small moon confined to topmost border, very low neighborhood rooftop silhouettes bottom 5%",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area."
+  },
+  {
+    "id": "mint",
+    "description": "pale mint #e6f5ef uniform background with flat elegant leaves and tiny potted plants at extreme right corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "news",
+    "description": "warm offwhite #f7f5f0 old newsprint paper texture, bold black straight rules along outer edges and empty geometric boxes at corners, absolutely no print or pseudo-text",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "poster",
+    "description": "uniform yellow #ffd23f background with bold cut paper geometric shapes in black red and blue at extreme corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "block",
+    "description": "very pale sky blue #f3f6ff background, small stacks of unbranded toy building blocks in blue yellow red at extreme right corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  },
+  {
+    "id": "peach",
+    "description": "uniform pale peach #fff1e6 background, delicate peach watercolor washes and soft circles at extreme corners only",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area."
+  },
+  {
+    "id": "chip",
+    "description": "uniform deep navy #151a33 background, tiny semiconductor chip illustrations and fine cyan circuit traces confined to extreme corners",
+    "common": "Use case: productivity-visual. Create ONE 16:9 landscape presentation {kind} background. {description}. Sophisticated clean illustration suitable for teenage school presentations, not childish. {density} CRITICAL keep x7%-93%, y10%-88% totally clear, uniformly colored, no objects there. All ornaments confined to outermost borders, especially rightmost corners. Smooth even background for highly legible later text. NO text, letters, numbers, logos, brands, handwriting, pseudo-writing, faces or watermark. Crisp shapes, no blur. Palette and illustration style consistent between cover and body.",
+    "cover": "Elegant restrained cover, decoration at most 12% total area.",
+    "body": "Extremely sparse, calm decoration covering at most 8% total area.",
+    "revision": "Edit this presentation background preserving its exact palette, texture and illustration style. Keep the top corner ornaments. Remove ALL ornaments, objects, borders, lines, pots, blocks, circuits, tape and shapes from the bottom 25% of the canvas, replacing seamlessly with the same plain background color/texture. Bottom quarter must be completely empty and uniformly calm from left to right, including corners. Preserve no text, no letters, no numbers, no logos. Wide 16:9 background."
+  }
+]

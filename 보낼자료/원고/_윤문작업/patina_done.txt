@@ -1,0 +1,2 @@
+p_안내서B1 exit 0
+p_안내서B2 exit 0

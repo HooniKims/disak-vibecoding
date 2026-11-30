@@ -1,0 +1,113 @@
+{
+ "classId": "60fc3919-7827-4259-8265-8548c3a7c10e",
+ "startedAt": "2026-10-24T06:54:20.723Z",
+ "errors": [],
+ "teacherUserId": "aa3ce8e9-884b-4770-891f-b476e82feee0",
+ "roster": 30,
+ "enter": {
+  "wallMs": 11623,
+  "entered": 30,
+  "latency": {
+   "n": 30,
+   "p50": 11100,
+   "p95": 11138,
+   "max": 11239
+  },
+  "subscribed": 30,
+  "subscribeLatency": {
+   "n": 30,
+   "p50": 319,
+   "p95": 340,
+   "max": 387
+  }
+ },
+ "save": {
+  "wallMs": 1984,
+  "ok": 90,
+  "expected": 90,
+  "latency": {
+   "n": 90,
+   "p50": 438,
+   "p95": 1385,
+   "max": 1910
+  }
+ },
+ "hbm": {
+  "wallMs": 12301,
+  "ok": 300,
+  "cooldown": 0,
+  "other": 0,
+  "latency": {
+   "n": 300,
+   "p50": 26,
+   "p95": 76,
+   "max": 237
+  },
+  "finalCount": 600,
+  "roomEventsPerStudent": {
+   "n": 30,
+   "p50": 301,
+   "p95": 301,
+   "max": 301
+  },
+  "signalsPerStudent": {
+   "n": 30,
+   "p50": 1,
+   "p95": 1,
+   "max": 1
+  }
+ },
+ "realtime": {
+  "teacherEvents": 421,
+  "teacherLast": 600,
+  "teacherStatus": [
+   "SUBSCRIBED",
+   "CLOSED"
+  ],
+  "studentLastCount": {
+   "n": 30,
+   "p50": 600,
+   "p95": 600,
+   "max": 600
+  },
+  "studentEvents": {
+   "n": 30,
+   "p50": 301,
+   "p95": 312,
+   "max": 312
+  }
+ },
+ "anonUserIds": [
+  "62533f6a-e880-49d7-8f2e-d509020b884b",
+  "457f42c8-7729-48a9-8947-21ecfb573693",
+  "8558be31-724f-4ca4-854f-7b723401bd9d",
+  "ca116b25-8baf-4d1a-a9f8-392a646b44c0",
+  "debffa23-07db-4353-a8c5-9cbfa57a36b4",
+  "a3d97d0a-7f5b-4130-8f91-f1271a4aac63",
+  "3fa2e994-0186-4e9f-9337-efb86990037e",
+  "6a846d03-6bc6-46b5-80df-bb6bb3afc58c",
+  "97223eca-a322-4b1a-9ed8-43855995086b",
+  "d5b0d846-ee9a-44a6-ad81-4286f7284e90",
+  "413d1226-4102-472a-bf24-3eb9cae0f19d",
+  "4fcf1f9e-b1fb-49fd-8c29-75fdc8aa7578",
+  "0eaaa855-a009-4e09-a716-63d429774f32",
+  "5b2daeb1-bbda-42ab-8cab-4591b3249296",
+  "df00bea9-e244-4364-a733-462ae7eedaf8",
+  "3265df5b-194c-4a21-8658-04bd8e56f09d",
+  "ccb0b9a0-d756-4508-a72c-2a7ac0e7f1ce",
+  "f6113957-1b71-4177-9175-37d6b7bfca8a",
+  "954d824e-86c8-433f-ad00-1d14feaf4aca",
+  "d5f5316b-e8ba-4d95-9460-c2db59eaf280",
+  "8d6ba562-80f4-412f-87cc-baa0e3b4d5ea",
+  "8725123a-b45e-420c-8c1d-1dfba85d6cda",
+  "9954c6f2-5dda-4f00-9830-45b9e18dc88d",
+  "98144af8-a90b-4dae-9625-09a228a2fcfa",
+  "b6c772cb-47d8-4a29-b303-e0b4a03dce3a",
+  "75b8a348-0176-4ff8-a79b-5e512fa66f9b",
+  "cf3f2a23-cd25-4ccf-8bb6-c27924c028a4",
+  "6ba17f78-937b-4b40-bbd9-41cef324393e",
+  "29065539-2d61-44df-a350-d7edd9c04640",
+  "0a111243-d863-49b3-b509-68c0cef9e72c"
+ ],
+ "finishedAt": "2026-10-24T06:54:56.698Z"
+}

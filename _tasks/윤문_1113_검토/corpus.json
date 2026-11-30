@@ -1,0 +1,382 @@
+[
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 10,
+    "text": "날짜를 누르면 준비물이 보여요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 10,
+    "text": "필요한 것을 함께 챙겨요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 24,
+    "text": "저장하고 있어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 26,
+    "text": "팀 발표 자료를 저장했어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 26,
+    "text": "저장하지 못했어요. 다시 눌러요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 28,
+    "text": "고친 글이 사라져요. 다시 만들까요?"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 28,
+    "text": "우리 팀 글로 발표 자료를 만들고 있어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 29,
+    "text": "잠시 뒤 다시 만들어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 29,
+    "text": "우리 팀 앱을 소개해요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 30,
+    "text": "AI가 바빠서 우리 팀 글을 그대로 넣었어요. 글자를 눌러 고쳐요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 31,
+    "text": "자료를 만들지 못했어요. 다시 눌러요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 37,
+    "text": "인쇄 창을 열지 못했어요. 다시 눌러요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 38,
+    "text": "${team}팀 발표 자료"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 39,
+    "text": "팀 발표 자료 열기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 39,
+    "text": "아직 만들지 않았어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 39,
+    "text": "발표 자료 만들기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 40,
+    "text": "모양을 고르고 우리 팀 글로 발표 자료를 만들어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 40,
+    "text": "${t.name} 모양"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 40,
+    "text": "만들고 있어요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 40,
+    "text": "다시 만들기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 40,
+    "text": "발표 자료 만들기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 44,
+    "text": "앞 장"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 44,
+    "text": "다음 장"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 44,
+    "text": "발표하기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 44,
+    "text": "PDF로 저장"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 44,
+    "text": "다시 저장"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 45,
+    "text": "${i+1}장 보기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "이 장의 글 고치기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "글을 고친 뒤 저장해요."
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "앱 이름 · 16자"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "한 줄 소개 · 34자"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "장 제목 · 24자"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "본문 ${i+1} · 34자"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "줄 더하기"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "고친 글 저장"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 58,
+    "text": "취소"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 64,
+    "text": "팀 발표"
+  },
+  {
+    "file": "src/v3/DeckMaker.tsx",
+    "line": 64,
+    "text": "발표 끝내기"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 9,
+    "text": "앱 주소 QR 코드"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "${index+1}장 ${title.replaceAll('|',' ')}"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "${team}팀 발표"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "아직 쓰지 않았어요."
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "아직 올린 주소가 없어요."
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "팀원 페이지"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "외"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "개"
+  },
+  {
+    "file": "src/v3/DeckSlide.tsx",
+    "line": 16,
+    "text": "팀 ·"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "불편한 순간"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "꼭 넣을 것"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "화면과 버튼"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "AI와 만들고 고치기"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "눌러 본 결과"
+  },
+  {
+    "file": "src/v3/deck-view.ts",
+    "line": 8,
+    "text": "우리 앱"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "빨간 띠"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "공책"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "칠판"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "밤하늘"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "민트"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "신문"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "포스터"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "블록"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "살구"
+  },
+  {
+    "file": "src/v3/deck-templates.ts",
+    "line": 1,
+    "text": "회로"
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 7,
+    "text": "앱 이름은 1~16자로 써요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 8,
+    "text": "한 줄 소개는 1~34자로 써요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 9,
+    "text": "발표 자료를 다시 만들어요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 11,
+    "text": "${i+1}단계 제목은 1~24자로 써요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 12,
+    "text": "${i+1}단계 글은 34자씩 세 줄까지 써요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 14,
+    "text": "긴 낱말은 띄어 쓰거나 짧게 고쳐요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 19,
+    "text": "모양을 다시 골라요."
+  },
+  {
+    "file": "src/v3/deck-state.ts",
+    "line": 20,
+    "text": "발표 글을 조금 줄여요."
+  },
+  {
+    "file": "src/v3/deck.ts",
+    "line": 17,
+    "text": "우리 팀 앱"
+  },
+  {
+    "file": "src/v3/deck.ts",
+    "line": 17,
+    "text": "우리 팀이 정한 것을 소개해요"
+  },
+  {
+    "file": "worker/ai-help.ts",
+    "line": 61,
+    "text": "아직 팀 기록이 없어요. 1단계부터 팀 기록을 써요."
+  },
+  {
+    "file": "src/v3/resume-kit.ts",
+    "line": 9,
+    "text": "4단계로 가서 [부탁 글 복사하기]를 눌러요."
+  },
+  {
+    "file": "src/v3/resume-kit.ts",
+    "line": 17,
+    "text": "예시로 다섯 칸을 채웠어요. 우리 팀에 맞게 고쳐요."
+  }
+]

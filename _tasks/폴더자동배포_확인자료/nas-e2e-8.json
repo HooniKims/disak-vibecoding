@@ -1,0 +1,46 @@
+{
+ "failedRebuild": {
+  "status": "failed",
+  "kept": true,
+  "error": "코드를 웹페이지로 만드는 중 오류가 났어요.",
+  "hint": "TypeScript 오류가 있어요. 자세히 보기의 파일 이름과 줄 번호를 보고 고쳐요.",
+  "tsLine": "src/About.tsx(1,7): error TS2322: Type 'number' is not assignable to type 'string'."
+ },
+ "sitePreserved": true,
+ "queueAccepted": [
+  [
+   202,
+   "queued",
+   1,
+   1
+  ],
+  [
+   202,
+   "installing",
+   0,
+   0
+  ],
+  [
+   202,
+   "queued",
+   2,
+   2
+  ]
+ ],
+ "queueFinal": [
+  "done",
+  "done",
+  "done"
+ ],
+ "queueSeconds": 64.285,
+ "queueTimeline": [
+  "queued#1,installing,queued#2",
+  "queued#1,building,queued#2",
+  "installing,done,queued#1",
+  "building,done,queued#1",
+  "publishing,done,queued#1",
+  "done,done,installing",
+  "done,done,building",
+  "done,done,done"
+ ]
+}

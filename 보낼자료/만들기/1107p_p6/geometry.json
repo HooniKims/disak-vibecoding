@@ -1,0 +1,95 @@
+[
+  {
+    "width": 1366,
+    "height": 768,
+    "open": {
+      "minLeft": 18,
+      "minRight": 18,
+      "bad": [],
+      "pageOverflow": false,
+      "bodyPadding": "16px 18px",
+      "border": "2px solid rgb(244, 119, 37)",
+      "bg": "rgb(244, 119, 37)",
+      "openMark": "\"닫기 ▴\""
+    },
+    "closed": {
+      "open": false,
+      "background": "rgb(244, 119, 37)",
+      "color": "rgb(255, 255, 255)",
+      "font": "800",
+      "size": "19px",
+      "before": "\"✨\"",
+      "after": "\"열기 ▾\"",
+      "display": "flex"
+    },
+    "hover": "rgb(217, 98, 26)",
+    "focus": {
+      "focus": true,
+      "background": "rgb(217, 98, 26)",
+      "outline": "rgb(237, 115, 0) solid 3px",
+      "offset": "4px"
+    }
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "open": {
+      "minLeft": 18,
+      "minRight": 18,
+      "bad": [],
+      "pageOverflow": false,
+      "bodyPadding": "16px 18px",
+      "border": "2px solid rgb(244, 119, 37)",
+      "bg": "rgb(217, 98, 26)",
+      "openMark": "\"닫기 ▴\""
+    },
+    "closed": {
+      "open": false,
+      "background": "rgb(217, 98, 26)",
+      "color": "rgb(255, 255, 255)",
+      "font": "800",
+      "size": "19px",
+      "before": "\"✨\"",
+      "after": "\"열기 ▾\"",
+      "display": "flex"
+    },
+    "hover": "rgb(217, 98, 26)",
+    "focus": {
+      "focus": true,
+      "background": "rgb(217, 98, 26)",
+      "outline": "rgb(237, 115, 0) solid 3px",
+      "offset": "4px"
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "open": {
+      "minLeft": 18,
+      "minRight": 18,
+      "bad": [],
+      "pageOverflow": false,
+      "bodyPadding": "16px 18px",
+      "border": "2px solid rgb(244, 119, 37)",
+      "bg": "rgb(217, 98, 26)",
+      "openMark": "\"닫기 ▴\""
+    },
+    "closed": {
+      "open": false,
+      "background": "rgb(217, 98, 26)",
+      "color": "rgb(255, 255, 255)",
+      "font": "800",
+      "size": "19px",
+      "before": "\"✨\"",
+      "after": "\"열기 ▾\"",
+      "display": "flex"
+    },
+    "hover": "rgb(217, 98, 26)",
+    "focus": {
+      "focus": true,
+      "background": "rgb(217, 98, 26)",
+      "outline": "rgb(237, 115, 0) solid 3px",
+      "offset": "4px"
+    }
+  }
+]

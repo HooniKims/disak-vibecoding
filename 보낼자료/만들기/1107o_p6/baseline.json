@@ -1,0 +1,1539 @@
+{
+  "key": "happy-v3-preview-5:preview-1107:1",
+  "state": {
+    "people": [
+      {
+        "id": "p0",
+        "name": "가온",
+        "team": 1,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p1",
+        "name": "나래",
+        "team": 1,
+        "role": "디자인",
+        "grade": "초5"
+      },
+      {
+        "id": "p2",
+        "name": "다온",
+        "team": 1,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p3",
+        "name": "라온",
+        "team": 1,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p4",
+        "name": "마루",
+        "team": 2,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p5",
+        "name": "바다",
+        "team": 2,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p6",
+        "name": "새봄",
+        "team": 2,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p7",
+        "name": "아라",
+        "team": 2,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p8",
+        "name": "여울",
+        "team": 3,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p9",
+        "name": "온유",
+        "team": 3,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p10",
+        "name": "이든",
+        "team": 3,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p11",
+        "name": "자람",
+        "team": 3,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p12",
+        "name": "초롱",
+        "team": 4,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p13",
+        "name": "하루",
+        "team": 4,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p14",
+        "name": "해솔",
+        "team": 4,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p15",
+        "name": "누리",
+        "team": 4,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p16",
+        "name": "도담",
+        "team": 5,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p17",
+        "name": "보라",
+        "team": 5,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p18",
+        "name": "소담",
+        "team": 5,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p19",
+        "name": "우주",
+        "team": 5,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p20",
+        "name": "윤슬",
+        "team": 6,
+        "role": "기획",
+        "grade": "중1"
+      },
+      {
+        "id": "p21",
+        "name": "지음",
+        "team": 6,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p22",
+        "name": "채움",
+        "team": 6,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p23",
+        "name": "푸름",
+        "team": 6,
+        "role": "발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p24",
+        "name": "한결",
+        "team": 7,
+        "role": "기획·발표",
+        "grade": "중1"
+      },
+      {
+        "id": "p25",
+        "name": "해봄",
+        "team": 7,
+        "role": "디자인",
+        "grade": "중1"
+      },
+      {
+        "id": "p26",
+        "name": "희망",
+        "team": 7,
+        "role": "개발",
+        "grade": "중1"
+      },
+      {
+        "id": "p27",
+        "name": "가람",
+        "team": 8,
+        "role": "기획·발표",
+        "grade": "초5"
+      },
+      {
+        "id": "p28",
+        "name": "나은",
+        "team": 8,
+        "role": "디자인",
+        "grade": "초5"
+      },
+      {
+        "id": "p29",
+        "name": "도윤",
+        "team": 8,
+        "role": "개발",
+        "grade": "중1"
+      }
+    ],
+    "entries": {
+      "p0:0": {
+        "text": "수행평가 마감을 잊어서 아침에야 알았어요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p0:1": {
+        "text": "과목·과제·날짜 추가는 꼭 넣어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p0:2": {
+        "text": "위에 입력 칸 3개, 아래에 목록이에요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p0:3": {
+        "text": "보내기 전: 날짜순으로 정렬될 거예요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p0:4": {
+        "text": "과제 3개 넣기 → 10/23이 맨 위, 같음 ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p0:5": {
+        "text": "마감 가까운 것을 맨 위에 빨갛게 보여 줘요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:0": {
+        "text": "알림장에 적어도 어디 적었는지 못 찾아요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:1": {
+        "text": "마감이 가까운 순서로 보여 줘요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:2": {
+        "text": "날짜는 달력에서 고르게 바꿨어요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:3": {
+        "text": "글씨를 크게 해 달라고 부탁했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:4": {
+        "text": "3일 남은 과제가 빨간색인지 봤어요. ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p1:5": {
+        "text": "날짜를 달력으로 바꾼 이유를 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:0": {
+        "text": "과목마다 마감이 달라서 헷갈려요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:1": {
+        "text": "3일 안 남은 건 빨간색이면 좋겠어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:2": {
+        "text": "[추가]를 누르면 목록에 한 줄 생겨요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:3": {
+        "text": "완료한 건 맨 아래로 고쳐 달라고 했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:4": {
+        "text": "이름 없이 추가 → 빈 줄이 나왔어요. ❌",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p2:5": {
+        "text": "같은 날짜 문제는 아직 남았다고 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p3:0": {
+        "text": "친구가 마감 날 아침에 급하게 물어봤어요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": false,
+        "checked": false
+      },
+      "p3:1": {
+        "text": "친구와 공유하기는 나중에 해요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": false,
+        "checked": false
+      },
+      "p3:2": {
+        "text": "[완료]를 누르면 줄이 그어져요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": false,
+        "checked": false
+      },
+      "p3:3": {
+        "text": "코드에서 3을 2로 바꿔 봤어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": false,
+        "checked": false
+      },
+      "p3:4": {
+        "text": "같은 날짜 2개 → 하나가 사라졌어요. ❌",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": false,
+        "checked": false
+      },
+      "p3:5": {
+        "text": "친구가 직접 과제 3개를 넣어 보게 해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": false,
+        "checked": false
+      },
+      "p4:0": {
+        "text": "버리는 날 아침에 무슨 요일인지 헷갈려요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p4:1": {
+        "text": "오늘 버리는 것을 크게 보여 줘요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p4:2": {
+        "text": "맨 위에 오늘 요일과 버릴 것이에요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p4:3": {
+        "text": "보내기 전: 오늘 버릴 것이 크게 보일 거예요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p4:4": {
+        "text": "요일 바꾸기 → 버릴 것이 바뀜 ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p4:5": {
+        "text": "오늘 버릴 것을 첫 화면에 크게 보여 줘요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:0": {
+        "text": "엘리베이터 안내문 글씨가 너무 작아요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:1": {
+        "text": "요일표를 한눈에 보이게 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:2": {
+        "text": "종류마다 색을 다르게 정했어요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:3": {
+        "text": "색 이름을 정해서 부탁했어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:4": {
+        "text": "멀리서도 글씨가 보이는지 봤어요. ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p5:5": {
+        "text": "종류별 색을 정한 이유를 말해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:0": {
+        "text": "페트병 내는 요일을 매번 물어봐요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:1": {
+        "text": "헷갈리는 물건 찾기를 넣어요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:2": {
+        "text": "[물건 검색]을 누르면 요일이 나와요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:3": {
+        "text": "검색이 안 돼서 다시 부탁했어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:4": {
+        "text": "없는 물건 검색 → 빈 화면이 나왔어요. ❌",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p6:5": {
+        "text": "동네마다 규칙이 다를 수 있다고 말해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p7:0": {
+        "text": "할머니가 요일을 몰라 다시 들고 오셨어요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p7:1": {
+        "text": "사진으로 알아보기는 나중에 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": false,
+        "checked": false
+      },
+      "p7:2": {
+        "text": "없는 물건이면 안내 문장이 나와요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p7:3": {
+        "text": "요일표 순서를 바꿔 봤어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": false,
+        "checked": false
+      },
+      "p7:4": {
+        "text": "'페트'로만 검색 → 못 찾았어요. ❌",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": false,
+        "checked": false
+      },
+      "p7:5": {
+        "text": "친구가 직접 물건을 찾아보게 해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": false,
+        "checked": false
+      },
+      "p8:0": {
+        "text": "마지막에 나갈 때 전등 끄는 걸 잊어요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p8:1": {
+        "text": "전등·에어컨·창문 체크 목록을 넣어요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p8:2": {
+        "text": "체크 칸 3개와 버튼 하나예요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p8:3": {
+        "text": "보내기 전: 3개 다 체크해야 초록이 될 거예요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p8:4": {
+        "text": "3개 체크 → 초록 화면이 나왔어요. ✅",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p8:5": {
+        "text": "다 끄면 초록 화면으로 알려 줘요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:0": {
+        "text": "에어컨이 켜진 채로 주말을 보냈어요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:1": {
+        "text": "다 끄면 '완료'가 크게 떠요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:2": {
+        "text": "다 끄면 화면이 초록으로 바뀌어요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:3": {
+        "text": "초록 화면을 말로 설명해서 부탁했어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:4": {
+        "text": "초록색이 잘 보이는지 봤어요. ✅",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p9:5": {
+        "text": "초록을 고른 이유를 말해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:0": {
+        "text": "누가 마지막에 나갔는지 몰라요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:1": {
+        "text": "오늘 누가 체크했는지 남겨요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:2": {
+        "text": "[모두 껐어요]를 누르면 시간이 남아요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:3": {
+        "text": "시간이 안 남아서 다시 부탁했어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:4": {
+        "text": "하나만 체크하고 완료 → 그냥 됐어요. ❌",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p10:5": {
+        "text": "실제로 껐는지는 사람이 봐야 한다고 말해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p11:0": {
+        "text": "당번이 바뀌면 할 일을 헷갈려요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": false,
+        "checked": false
+      },
+      "p11:1": {
+        "text": "센서 자동 확인은 나중에 해요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": false,
+        "checked": false
+      },
+      "p11:2": {
+        "text": "하나라도 빠지면 버튼이 안 눌려요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": false,
+        "checked": false
+      },
+      "p11:3": {
+        "text": "체크 목록에 '칠판'을 더해 봤어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": false,
+        "checked": false
+      },
+      "p11:4": {
+        "text": "새로고침 → 기록이 사라졌어요. ❌",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": false,
+        "checked": false
+      },
+      "p11:5": {
+        "text": "친구가 직접 체크해 보게 해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p12:0": {
+        "text": "수행평가 마감을 잊어서 아침에야 알았어요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p12:1": {
+        "text": "과목·과제·날짜 추가는 꼭 넣어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p12:2": {
+        "text": "위에 입력 칸 3개, 아래에 목록이에요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p12:3": {
+        "text": "보내기 전: 날짜순으로 정렬될 거예요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p12:4": {
+        "text": "과제 3개 넣기 → 10/23이 맨 위, 같음 ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p12:5": {
+        "text": "마감 가까운 것을 맨 위에 빨갛게 보여 줘요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:0": {
+        "text": "알림장에 적어도 어디 적었는지 못 찾아요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:1": {
+        "text": "마감이 가까운 순서로 보여 줘요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:2": {
+        "text": "날짜는 달력에서 고르게 바꿨어요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:3": {
+        "text": "글씨를 크게 해 달라고 부탁했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:4": {
+        "text": "3일 남은 과제가 빨간색인지 봤어요. ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p13:5": {
+        "text": "날짜를 달력으로 바꾼 이유를 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:0": {
+        "text": "과목마다 마감이 달라서 헷갈려요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:1": {
+        "text": "3일 안 남은 건 빨간색이면 좋겠어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:2": {
+        "text": "[추가]를 누르면 목록에 한 줄 생겨요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:3": {
+        "text": "완료한 건 맨 아래로 고쳐 달라고 했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:4": {
+        "text": "이름 없이 추가 → 빈 줄이 나왔어요. ❌",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p14:5": {
+        "text": "같은 날짜 문제는 아직 남았다고 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p15:0": {
+        "text": "친구가 마감 날 아침에 급하게 물어봤어요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": false,
+        "checked": false
+      },
+      "p15:1": {
+        "text": "친구와 공유하기는 나중에 해요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": false,
+        "checked": false
+      },
+      "p15:2": {
+        "text": "[완료]를 누르면 줄이 그어져요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": false,
+        "checked": false
+      },
+      "p15:3": {
+        "text": "코드에서 3을 2로 바꿔 봤어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": false,
+        "checked": false
+      },
+      "p15:4": {
+        "text": "같은 날짜 2개 → 하나가 사라졌어요. ❌",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": false,
+        "checked": false
+      },
+      "p15:5": {
+        "text": "친구가 직접 과제 3개를 넣어 보게 해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": false,
+        "checked": false
+      },
+      "p16:0": {
+        "text": "버리는 날 아침에 무슨 요일인지 헷갈려요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p16:1": {
+        "text": "오늘 버리는 것을 크게 보여 줘요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p16:2": {
+        "text": "맨 위에 오늘 요일과 버릴 것이에요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p16:3": {
+        "text": "보내기 전: 오늘 버릴 것이 크게 보일 거예요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p16:4": {
+        "text": "요일 바꾸기 → 버릴 것이 바뀜 ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p16:5": {
+        "text": "오늘 버릴 것을 첫 화면에 크게 보여 줘요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:0": {
+        "text": "엘리베이터 안내문 글씨가 너무 작아요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:1": {
+        "text": "요일표를 한눈에 보이게 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:2": {
+        "text": "종류마다 색을 다르게 정했어요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:3": {
+        "text": "색 이름을 정해서 부탁했어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:4": {
+        "text": "멀리서도 글씨가 보이는지 봤어요. ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p17:5": {
+        "text": "종류별 색을 정한 이유를 말해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:0": {
+        "text": "페트병 내는 요일을 매번 물어봐요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:1": {
+        "text": "헷갈리는 물건 찾기를 넣어요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:2": {
+        "text": "[물건 검색]을 누르면 요일이 나와요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:3": {
+        "text": "검색이 안 돼서 다시 부탁했어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:4": {
+        "text": "없는 물건 검색 → 빈 화면이 나왔어요. ❌",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p18:5": {
+        "text": "동네마다 규칙이 다를 수 있다고 말해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p19:0": {
+        "text": "할머니가 요일을 몰라 다시 들고 오셨어요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p19:1": {
+        "text": "사진으로 알아보기는 나중에 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": false,
+        "checked": false
+      },
+      "p19:2": {
+        "text": "없는 물건이면 안내 문장이 나와요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p19:3": {
+        "text": "요일표 순서를 바꿔 봤어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": false,
+        "checked": false
+      },
+      "p19:4": {
+        "text": "'페트'로만 검색 → 못 찾았어요. ❌",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": false,
+        "checked": false
+      },
+      "p19:5": {
+        "text": "친구가 직접 물건을 찾아보게 해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": false,
+        "checked": false
+      },
+      "p20:0": {
+        "text": "마지막에 나갈 때 전등 끄는 걸 잊어요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p20:1": {
+        "text": "전등·에어컨·창문 체크 목록을 넣어요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p20:2": {
+        "text": "체크 칸 3개와 버튼 하나예요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p20:3": {
+        "text": "보내기 전: 3개 다 체크해야 초록이 될 거예요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p20:4": {
+        "text": "3개 체크 → 초록 화면이 나왔어요. ✅",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p20:5": {
+        "text": "다 끄면 초록 화면으로 알려 줘요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:0": {
+        "text": "에어컨이 켜진 채로 주말을 보냈어요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:1": {
+        "text": "다 끄면 '완료'가 크게 떠요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:2": {
+        "text": "다 끄면 화면이 초록으로 바뀌어요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:3": {
+        "text": "초록 화면을 말로 설명해서 부탁했어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:4": {
+        "text": "초록색이 잘 보이는지 봤어요. ✅",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p21:5": {
+        "text": "초록을 고른 이유를 말해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:0": {
+        "text": "누가 마지막에 나갔는지 몰라요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:1": {
+        "text": "오늘 누가 체크했는지 남겨요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:2": {
+        "text": "[모두 껐어요]를 누르면 시간이 남아요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:3": {
+        "text": "시간이 안 남아서 다시 부탁했어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:4": {
+        "text": "하나만 체크하고 완료 → 그냥 됐어요. ❌",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p22:5": {
+        "text": "실제로 껐는지는 사람이 봐야 한다고 말해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p23:0": {
+        "text": "당번이 바뀌면 할 일을 헷갈려요.",
+        "decision": "우리 교실 당번 일로 좁혔어요.",
+        "reason": "매일 겪는 일이라 확인하기 쉬워요.",
+        "done": false,
+        "checked": false
+      },
+      "p23:1": {
+        "text": "센서 자동 확인은 나중에 해요.",
+        "decision": "센서 연결은 뺐어요.",
+        "reason": "오늘은 사람이 확인하는 것부터 해요.",
+        "done": false,
+        "checked": false
+      },
+      "p23:2": {
+        "text": "하나라도 빠지면 버튼이 안 눌려요.",
+        "decision": "버튼을 맨 아래에 크게 둬요.",
+        "reason": "다 확인한 뒤에 누르게 하려고요.",
+        "done": false,
+        "checked": false
+      },
+      "p23:3": {
+        "text": "체크 목록에 '칠판'을 더해 봤어요.",
+        "decision": "로그인은 넣지 말라고 했어요.",
+        "reason": "이름 같은 개인정보는 필요 없어요.",
+        "done": false,
+        "checked": false
+      },
+      "p23:4": {
+        "text": "새로고침 → 기록이 사라졌어요. ❌",
+        "decision": "하나만 체크하면 막히게 고쳐요.",
+        "reason": "약속과 다르게 완료되면 안 돼요.",
+        "done": false,
+        "checked": false
+      },
+      "p23:5": {
+        "text": "친구가 직접 체크해 보게 해요.",
+        "decision": "센서 대신 사람 확인을 골랐어요.",
+        "reason": "오늘 만들 수 있는 방법이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p24:0": {
+        "text": "수행평가 마감을 잊어서 아침에야 알았어요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p24:1": {
+        "text": "과목·과제·날짜 추가는 꼭 넣어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p24:2": {
+        "text": "위에 입력 칸 3개, 아래에 목록이에요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p24:3": {
+        "text": "보내기 전: 날짜순으로 정렬될 거예요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p24:4": {
+        "text": "과제 3개 넣기 → 10/23이 맨 위, 같음 ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p24:5": {
+        "text": "마감 가까운 것을 맨 위에 빨갛게 보여 줘요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:0": {
+        "text": "알림장에 적어도 어디 적었는지 못 찾아요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:1": {
+        "text": "마감이 가까운 순서로 보여 줘요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:2": {
+        "text": "날짜는 달력에서 고르게 바꿨어요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:3": {
+        "text": "글씨를 크게 해 달라고 부탁했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:4": {
+        "text": "3일 남은 과제가 빨간색인지 봤어요. ✅",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p25:5": {
+        "text": "날짜를 달력으로 바꾼 이유를 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:0": {
+        "text": "과목마다 마감이 달라서 헷갈려요.",
+        "decision": "우리 반 수행평가로 좁혔어요.",
+        "reason": "그래야 오늘 만들 수 있어요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:1": {
+        "text": "3일 안 남은 건 빨간색이면 좋겠어요.",
+        "decision": "푸시 알림은 뺐어요.",
+        "reason": "오늘은 잊지 않게 보이기만 해도 돼요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:2": {
+        "text": "[추가]를 누르면 목록에 한 줄 생겨요.",
+        "decision": "날짜를 달력에서 골라요.",
+        "reason": "10/3, 10월 3일이 섞여 순서가 꼬였어요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:3": {
+        "text": "완료한 건 맨 아래로 고쳐 달라고 했어요.",
+        "decision": "바꾼 곳만 알려 달라고 했어요.",
+        "reason": "어디가 바뀌었는지 알고 싶어서요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:4": {
+        "text": "이름 없이 추가 → 빈 줄이 나왔어요. ❌",
+        "decision": "빈칸 안내를 먼저 고쳐요.",
+        "reason": "친구들이 제일 자주 할 실수예요.",
+        "done": true,
+        "checked": true
+      },
+      "p26:5": {
+        "text": "같은 날짜 문제는 아직 남았다고 말해요.",
+        "decision": "알림 대신 보이기에 집중했어요.",
+        "reason": "한 화면 앱으로도 문제가 풀려요.",
+        "done": true,
+        "checked": true
+      },
+      "p27:0": {
+        "text": "할머니가 요일을 몰라 다시 들고 오셨어요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p27:1": {
+        "text": "사진으로 알아보기는 나중에 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": false,
+        "checked": false
+      },
+      "p27:2": {
+        "text": "없는 물건이면 안내 문장이 나와요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": false,
+        "checked": false
+      },
+      "p27:3": {
+        "text": "요일표 순서를 바꿔 봤어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": false,
+        "checked": false
+      },
+      "p27:4": {
+        "text": "'페트'로만 검색 → 못 찾았어요. ❌",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": false,
+        "checked": false
+      },
+      "p27:5": {
+        "text": "친구가 직접 물건을 찾아보게 해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": false,
+        "checked": false
+      },
+      "p28:0": {
+        "text": "버리는 날 아침에 무슨 요일인지 헷갈려요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p28:1": {
+        "text": "오늘 버리는 것을 크게 보여 줘요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p28:2": {
+        "text": "맨 위에 오늘 요일과 버릴 것이에요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p28:3": {
+        "text": "보내기 전: 오늘 버릴 것이 크게 보일 거예요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p28:4": {
+        "text": "요일 바꾸기 → 버릴 것이 바뀜 ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p28:5": {
+        "text": "오늘 버릴 것을 첫 화면에 크게 보여 줘요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:0": {
+        "text": "엘리베이터 안내문 글씨가 너무 작아요.",
+        "decision": "우리 아파트 분리수거로 좁혔어요.",
+        "reason": "가족이 매주 겪는 일이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:1": {
+        "text": "요일표를 한눈에 보이게 해요.",
+        "decision": "사진으로 알아보기는 뺐어요.",
+        "reason": "오늘 만들기엔 너무 어려워요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:2": {
+        "text": "종류마다 색을 다르게 정했어요.",
+        "decision": "검색 칸을 맨 위에 둬요.",
+        "reason": "제일 많이 쓸 버튼이에요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:3": {
+        "text": "색 이름을 정해서 부탁했어요.",
+        "decision": "물건 목록은 우리가 직접 적었어요.",
+        "reason": "AI가 쓴 규칙이 우리 동네와 달랐어요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:4": {
+        "text": "멀리서도 글씨가 보이는지 봤어요. ✅",
+        "decision": "없는 물건 안내부터 고쳐요.",
+        "reason": "빈 화면이면 고장 난 줄 알아요.",
+        "done": true,
+        "checked": true
+      },
+      "p29:5": {
+        "text": "종류별 색을 정한 이유를 말해요.",
+        "decision": "출처를 화면 아래에 적었어요.",
+        "reason": "규칙이 바뀌면 확인할 수 있게요.",
+        "done": true,
+        "checked": true
+      }
+    },
+    "comments": [],
+    "published": [],
+    "hidden": [],
+    "devices": {
+      "p0": [
+        {
+          "device": "59bbfc5e-5e38-4d35-bf65-1ea9b95269cd",
+          "at": 1794036407160
+        }
+      ]
+    },
+    "locks": {},
+    "urls": {
+      "1": "/v3/examples/deadline.html"
+    },
+    "siteUrls": {},
+    "alerts": [],
+    "books": 0,
+    "bookEdits": {},
+    "activities": {
+      "team1:0": "중학생이 과목마다 마감이 달라서 잊어버리는 순간을 풀어요.",
+      "team1:1": "꼭: 과제 추가 · 날짜순 · 3일 남으면 빨간색. 나중에: 푸시 알림 · 공유.",
+      "team1:2": "[추가]를 누르면 목록에 한 줄 생기고 칸이 비워져요. 빈칸이면 안내가 나와요.",
+      "team1:3": "보내기 전에 \"날짜순으로 보일 거예요\"라고 먼저 말해요. 로그인은 만들지 말라고 해요.",
+      "team1:4": "빈칸으로 추가해 보고, 같은 날짜 2개도 넣어 봐요.",
+      "team1:5": "알림이 없으니 하루 한 번 열어 봐야 한다고 말해요.",
+      "team2:0": "우리 아파트에서 버리는 날 아침에 무엇을 버릴지 헷갈리는 순간을 풀어요.",
+      "team2:1": "꼭: 오늘 버릴 것 크게 · 요일표 · 물건 찾기. 나중에: 사진으로 알아보기.",
+      "team2:2": "[물건 검색]을 누르면 버리는 요일과 방법이 나와요.",
+      "team2:3": "물건 목록은 우리가 직접 적어서 줘요. 바뀐 곳만 알려 달라고 해요.",
+      "team2:4": "없는 물건을 검색하면 안내가 나오는지 눌러 봐요.",
+      "team2:5": "동네마다 규칙이 다를 수 있어서 출처를 화면 아래에 적어요.",
+      "team3:0": "교실 당번이 마지막에 나갈 때 전등·에어컨을 잊는 순간을 풀어요.",
+      "team3:1": "꼭: 전등·에어컨·창문 체크 · 다 끄면 완료 · 누가 체크했는지. 나중에: 센서.",
+      "team3:2": "[모두 껐어요]를 누르면 초록 화면이 되고 시간이 남아요.",
+      "team3:3": "\"3개 다 체크해야 초록이 될 거예요\"라고 먼저 말해요. 이름은 받지 말라고 해요.",
+      "team3:4": "하나만 체크하고 [모두 껐어요]를 누르면 막히는지 봐요.",
+      "team3:5": "정말 껐는지는 사람이 눈으로 봐야 한다고 말해요.",
+      "team4:0": "중학생이 과목마다 마감이 달라서 잊어버리는 순간을 풀어요.",
+      "team4:1": "꼭: 과제 추가 · 날짜순 · 3일 남으면 빨간색. 나중에: 푸시 알림 · 공유.",
+      "team4:2": "[추가]를 누르면 목록에 한 줄 생기고 칸이 비워져요. 빈칸이면 안내가 나와요.",
+      "team5:0": "우리 아파트에서 버리는 날 아침에 무엇을 버릴지 헷갈리는 순간을 풀어요.",
+      "team5:1": "꼭: 오늘 버릴 것 크게 · 요일표 · 물건 찾기. 나중에: 사진으로 알아보기.",
+      "team5:2": "[물건 검색]을 누르면 버리는 요일과 방법이 나와요.",
+      "team5:3": "물건 목록은 우리가 직접 적어서 줘요. 바뀐 곳만 알려 달라고 해요.",
+      "team6:0": "교실 당번이 마지막에 나갈 때 전등·에어컨을 잊는 순간을 풀어요.",
+      "team6:1": "꼭: 전등·에어컨·창문 체크 · 다 끄면 완료 · 누가 체크했는지. 나중에: 센서.",
+      "team6:2": "[모두 껐어요]를 누르면 초록 화면이 되고 시간이 남아요.",
+      "team6:3": "\"3개 다 체크해야 초록이 될 거예요\"라고 먼저 말해요. 이름은 받지 말라고 해요.",
+      "team6:4": "하나만 체크하고 [모두 껐어요]를 누르면 막히는지 봐요.",
+      "team7:0": "중학생이 과목마다 마감이 달라서 잊어버리는 순간을 풀어요.",
+      "team7:1": "꼭: 과제 추가 · 날짜순 · 3일 남으면 빨간색. 나중에: 푸시 알림 · 공유.",
+      "team7:2": "[추가]를 누르면 목록에 한 줄 생기고 칸이 비워져요. 빈칸이면 안내가 나와요.",
+      "team8:0": "우리 아파트에서 버리는 날 아침에 무엇을 버릴지 헷갈리는 순간을 풀어요.",
+      "team8:1": "꼭: 오늘 버릴 것 크게 · 요일표 · 물건 찾기. 나중에: 사진으로 알아보기.",
+      "team8:2": "[물건 검색]을 누르면 버리는 요일과 방법이 나와요.",
+      "team8:3": "물건 목록은 우리가 직접 적어서 줘요. 바뀐 곳만 알려 달라고 해요.",
+      "p0:avatar": "8"
+    },
+    "questions": {}
+  }
+}

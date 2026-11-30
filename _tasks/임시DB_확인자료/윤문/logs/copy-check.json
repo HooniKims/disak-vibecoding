@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "14_strings": true,
+    "only_approved_edits": true,
+    "limits_preserved": true,
+    "numbers_preserved": true,
+    "code_preserved": true,
+    "privacy_and_access": true,
+    "title_button_preserved": true,
+    "haeyo": true,
+    "final_body_matches": true
+  },
+  "all_pass": true,
+  "before_chars": 425,
+  "after_chars": 431,
+  "changed_items": [
+    3,
+    7
+  ]
+}

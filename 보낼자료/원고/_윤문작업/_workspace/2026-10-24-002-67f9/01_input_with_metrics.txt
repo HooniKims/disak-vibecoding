@@ -1,0 +1,45 @@
+[정량 사전 점수 v2.0 — v1.6 8지표(KatFish baseline) + v2.0 카운트형]
+risk_band: low  (score 0)
+route_hint: light  (권고 — 사용자·오케스트레이터가 무시 가능)
+route_reason: 카운트형 티 0건(라우터가 세는 항목 기준) · risk_band low — 단일 콜·최소 파이프라인 권장. 카운터 밖 티는 monolith 가 룰북으로 잡는다
+genre: essay
+char_count: 632
+
+[v1.6 지표]
+- comma_inclusion_rate: 0.07  (z=-1.13 vs essay 인간 baseline)
+- comma_usage_rate: 0.07  (z=-1.49 vs essay 인간 baseline)
+- ending_comma_rate: 0.00  (z=-0.52 vs essay 인간 baseline)
+- comma_segment_length: 10.25  (n/a vs essay 인간 baseline)
+- conclusion_pivot_count: 0
+- safe_balance_count: 0
+- hanja_nominalizer_density: 0.000  (z=-2.00 vs essay 인간 baseline)
+- lexical_diversity: 0.82  (z=+3.39 vs essay 인간 baseline)
+
+[v2.0 카운트형 지표 — 원값 / baseline calibration 전 z-score 해석 보류]
+- double_passive_count (이중 피동, 본진 A-8): 0
+- by_passive_count (~에 의해 피동, 본진 A-9): 0
+- pronoun_density (인칭 대명사 밀도, 본진 A-16): 0.000
+- have_make_literal_count (have/make 직역, 본진 A-7): 0
+- double_particle_count (이중 조사 결합, 본진 A-19): 0
+- relative_clause_nesting (관형절 3중+ 중첩 문장 수, 본진 A-18): 0
+- deul_overuse_rate ('-들' 남용률, 본진 A-17 hold): 0.000
+- 카운트 > 0 지표는 해당 본진 ID 처방(quick-rules.md·taxonomy)과 교차 확인 후 윤문할 것.
+
+[근거 사용 가이드]
+- 위 점수는 *근거 보조*다. 단독 판정 금지(보고서 명시).
+- z>1.0 지표는 quick-rules.md S1·S2 패턴과 교차 확인 후 윤문할 것.
+- ending_comma_rate가 ★ S1 트리거인 경우 C-11(연결어미 뒤 쉼표) 우선 손질.
+- conclusion_pivot 매치 토큰은 D-1·H-1 처방 적용 대상.
+
+[원문 시작]
+- 영상(2분 30초)을 먼저 보시면 체험할 때 덜 헤매요.
+| 04_플랫폼_체험_영상.mp4 | 체험 순서를 2분 30초 영상으로 | 휴대폰·컴퓨터 |
+- 버튼이 '저장했어요 ✓'로 바뀌면 잘된 거예요.
+- 아래 '우리 팀 주제 정하기'에서 팀원이 쓴 불편 가운데 하나를 팀 주제로 골라요. 막히면 '주제가 안 떠오르면?'을 열어 보세요.
+- 메뉴에서 '우리 반 모아 보기'를 누르면 팀별 글과 '다 썼어요' 인원이 나와요. 맨 위에는 내 글과 팀 주제가 '나' 표시와 함께 보여요.
+- 오른쪽 위 '큰 화면 ↗'(프로젝터 화면)을 새 탭으로 열고 아래 목록에서 '층을 쌓고 길을 넓혀요' → '재생' → '다음 ▶'을 눌러요.
+- 위쪽 띠가 차례를 알려 줘요. '선생님이 넘겨요'는 설명 장면, '지금 내 노트북에서 눌러요'는 학생이 누르는 장면이에요.
+- 큰 화면 탭으로 돌아오면 누른 만큼 층이 올라가 있어요. 12층이 차면 옆에 두 번째 HBM이 쌓이고 '우리 반이 쌓은 층' 숫자는 계속 올라가요.
+- 시작 카드: 수업 플랫폼 2분 30초 체험 / 해피 패밀리 AI 챌린지 · 중등 / hy-ai.vercel.app
+- 08-stack: 누른 만큼 큰 화면의 층이 올라가요. 12층이 차면 옆에 다음 HBM을 쌓아요.
+[원문 끝]

@@ -1,0 +1,19 @@
+{
+  "name": "student-sites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.js",
+    "test": "SHARED_DB=1 node --test"
+  },
+  "dependencies": {
+    "busboy": "1.6.0"
+  },
+  "devDependencies": {
+    "fflate": "0.8.2"
+  }
+}

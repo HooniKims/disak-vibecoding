@@ -1,0 +1,10 @@
+{
+  "first": {
+    "index.html": true,
+    "style.css": true
+  },
+  "second": {
+    "index.html": true,
+    "style.css": true
+  }
+}
